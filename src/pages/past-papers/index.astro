@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers, GROUPS, OCR_MATERIALS, FIRST_SERIES } from '../../lib/data';
+const sat = allPapers.filter((p) => p.kind === 'exam');
+const mo = (s) => Number(s.split(' ')[1]) * 12 + ['June', 'October', 'November'].indexOf(s.split(' ')[0]);
+const seriesList = [...new Set(sat.map((p) => p.series))].sort((a, b) => mo(b) - mo(a));
+const cell = (series, spec, n) => sat.find((p) => p.series === series && p.spec === spec && Number(p.paperNo) === n);
+const latest = seriesList[0];
+const nums = [1, 2, 3, 4, 5, 6, 7];
+const short = (i) => GROUPS[i][1].replace(' thought', '');
+---
+<Base title={`OCR A-level Religious Studies past papers (H573 and AS H173) ${FIRST_SERIES.split(' ')[1]}–${latest.split(' ')[1]} with question-by-question tables`} description={`Every OCR A-level Religious Studies (H573) and AS (H173) paper from ${FIRST_SERIES} to ${latest}: each essay question with its topic, mark scheme, levels of response and examiner's comment.`} context="past-papers">
+  <h1>OCR A-level Religious Studies past papers</h1>
+  <p>Every H573 and H173 series from {FIRST_SERIES} to {latest}: {sat.length} papers. Each paper page lists every question with its topic and essay style, and shows the questions with their mark schemes and examiner's comments. There were no summer exams in 2020 or 2021; the autumn series held instead are included where OCR has published them.</p>
+  <p><a class="btn" href={OCR_MATERIALS} rel="noopener">OCR's own papers, mark schemes and reports</a></p>
+  <h2>A level (H573)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{nums.map((n) => <th>0{n} {short(n - 1)}</th>)}</tr></thead>
+    <tbody>{seriesList.map((s) => <tr><td>{s}</td>{nums.map((n) => { const p = cell(s, 'H573', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>0{n}</a> : '—'}</td>; })}</tr>)}</tbody>
+  </table></div>
+  <ul>{GROUPS.map((g, i) => <li><strong>H573/0{i + 1}</strong>: {g[0]}</li>)}</ul>
+  <p class="muted">Students sit 01, 02 and one of 03 to 07. Each paper: four 40-mark essays, answer three, 2 hours, 120 marks.</p>
+  <h2 id="as">AS (H173)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Series</th>{nums.map((n) => <th>0{n} {short(n - 1)}</th>)}</tr></thead>
+    <tbody>{seriesList.filter((s) => nums.some((n) => cell(s, 'H173', n))).map((s) => <tr><td>{s}</td>{nums.map((n) => { const p = cell(s, 'H173', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>0{n}</a> : '—'}</td>; })}</tr>)}</tbody>
+  </table></div>
+  <p class="muted">Each AS paper: three 30-mark essays, answer two, 1 hour 15 minutes, 60 marks. A dash means the paper was not sat in that series or OCR has not published it. We do not hold a mark scheme for the June 2023 AS Buddhist thought paper, so that paper shows questions only. The June 2026 papers will be added when OCR releases them to the public.</p>
+</Base>

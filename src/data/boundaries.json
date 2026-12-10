@@ -1,0 +1,99 @@
+{
+  "source": "OCR's overall grade boundaries for A Level Religious Studies (H573), out of 360: three 120-mark papers added together with no weighting. June 2026 is from OCR's AS and A Level grade boundaries document for that series. June 2022 to June 2025 are as compiled by Save My Exams from OCR's documents and not yet checked by us against OCR's own PDFs; OCR lists a boundary for each option, and in June 2023 one option differed slightly from the rest (the figures here are the ones for all other options).",
+  "alevel": [
+    {
+      "series": "June 2026",
+      "max": 360,
+      "A*": 295,
+      "A": 254,
+      "B": 212,
+      "C": 170,
+      "D": 129,
+      "E": 88
+    },
+    {
+      "series": "June 2025",
+      "max": 360,
+      "A*": 298,
+      "A": 259,
+      "B": 214,
+      "C": 169,
+      "D": 124,
+      "E": 79
+    },
+    {
+      "series": "June 2024",
+      "max": 360,
+      "A*": 295,
+      "A": 251,
+      "B": 207,
+      "C": 163,
+      "D": 119,
+      "E": 76
+    },
+    {
+      "series": "June 2023",
+      "max": 360,
+      "A*": 301,
+      "A": 255,
+      "B": 208,
+      "C": 161,
+      "D": 114,
+      "E": 67
+    },
+    {
+      "series": "June 2022",
+      "max": 360,
+      "A*": 283,
+      "A": 243,
+      "B": 195,
+      "C": 148,
+      "D": 101,
+      "E": 54
+    }
+  ],
+  "asSource": "OCR's overall grade boundaries for AS Level Religious Studies (H173), out of 180: three 60-mark papers. From OCR's June 2026 grade boundaries document.",
+  "as": [
+    {
+      "series": "June 2026",
+      "max": 180,
+      "A": 137,
+      "B": 119,
+      "C": 102,
+      "D": 85,
+      "E": 68
+    }
+  ],
+  "components": {
+    "series": "June 2026",
+    "rows": [
+      [
+        "01 Philosophy of religion",
+        102,
+        87,
+        73,
+        59,
+        45,
+        31
+      ],
+      [
+        "02 Religion and ethics",
+        98,
+        85,
+        71,
+        57,
+        43,
+        29
+      ],
+      [
+        "03 to 07 Developments in religious thought (each)",
+        95,
+        82,
+        68,
+        54,
+        41,
+        28
+      ]
+    ]
+  }
+}

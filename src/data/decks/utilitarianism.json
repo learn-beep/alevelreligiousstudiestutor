@@ -1,0 +1,37 @@
+{
+ "topic": "utilitarianism",
+ "name": "Utilitarianism",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Utility",
+   "definition": "Usefulness in producing happiness or pleasure and avoiding pain: the measure of a right action.",
+   "examiner": "State the principle of utility as the greatest happiness for the greatest number, and note that it is about consequences only."
+  },
+  {
+   "term": "Hedonic calculus",
+   "definition": "Bentham’s seven criteria for measuring pleasure: intensity, duration, certainty, propinquity, fecundity, purity and extent.",
+   "examiner": "You gain more from using two or three criteria on an example than from listing all seven."
+  },
+  {
+   "term": "Act utilitarianism",
+   "definition": "Apply the principle of utility to each individual act: do whatever produces the most happiness in this situation.",
+   "examiner": "Associated with Bentham. Strength: flexible. Weakness: can justify injustice to a minority and is hard to calculate."
+  },
+  {
+   "term": "Rule utilitarianism",
+   "definition": "Follow the rules that, if generally kept, produce the greatest happiness.",
+   "examiner": "Associated with Mill. Distinguish strong rule utilitarianism (never break the rule) from weak (break it when the outcome clearly demands)."
+  },
+  {
+   "term": "Higher and lower pleasures",
+   "definition": "Mill’s distinction between pleasures of the mind and pleasures of the body, with the former worth more.",
+   "examiner": "Mill is answering the charge that Bentham’s theory is fit only for swine: quality matters as well as quantity."
+  },
+  {
+   "term": "Teleological and consequentialist",
+   "definition": "Rightness depends on the end or outcome of an act, not on the act itself or the motive.",
+   "examiner": "Contrast with Kant, for whom consequences are irrelevant to moral worth."
+  }
+ ]
+}

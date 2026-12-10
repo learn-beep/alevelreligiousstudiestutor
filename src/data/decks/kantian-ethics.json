@@ -1,0 +1,42 @@
+{
+ "topic": "kantian-ethics",
+ "name": "Kantian ethics",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Good will",
+   "definition": "The only thing good without qualification: a will that acts from duty, not from inclination or for results.",
+   "examiner": "Start an explanation of Kant here; everything else follows from acting for the sake of duty."
+  },
+  {
+   "term": "Duty",
+   "definition": "Acting out of respect for the moral law, because it is right, whatever the consequences or one’s feelings.",
+   "examiner": "Distinguish acting in accordance with duty (the shopkeeper who is honest for profit) from acting from duty."
+  },
+  {
+   "term": "Hypothetical imperative",
+   "definition": "A command that applies only if you want a certain end: if you want X, do Y.",
+   "examiner": "Kant says these are not moral commands. Use the contrast to define the categorical imperative."
+  },
+  {
+   "term": "Categorical imperative",
+   "definition": "An unconditional command of reason that applies to everyone whatever they want.",
+   "examiner": "Know the three formulations in the specification: universal law, persons as ends, and the kingdom of ends."
+  },
+  {
+   "term": "Universal law",
+   "definition": "Act only on a maxim that you could at the same time will to become a universal law.",
+   "examiner": "Explain the test as a contradiction test, using an example such as the lying promise."
+  },
+  {
+   "term": "Persons as ends",
+   "definition": "Always treat humanity, in yourself or others, never merely as a means but always also as an end.",
+   "examiner": "The word merely matters: we use people as means all the time, but may not treat them only as tools."
+  },
+  {
+   "term": "The three postulates",
+   "definition": "Freedom, immortality and God: what practical reason must assume for morality to make sense.",
+   "examiner": "Link them to the summum bonum: virtue should be rewarded with happiness, which does not happen in this life."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+  "series": "Summer 2027",
+  "source": "OCR's final examination timetable for June 2027 (AS and A Level)",
+  "alevel": [
+    {
+      "code": "H573/01",
+      "name": "Philosophy of religion",
+      "date": "2027-05-27",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/02",
+      "name": "Religion and ethics",
+      "date": "2027-06-08",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/03",
+      "name": "Developments in Christian thought",
+      "date": "2027-06-16",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/04",
+      "name": "Developments in Islamic thought",
+      "date": "2027-06-16",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/05",
+      "name": "Developments in Jewish thought",
+      "date": "2027-06-16",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/06",
+      "name": "Developments in Buddhist thought",
+      "date": "2027-06-16",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    },
+    {
+      "code": "H573/07",
+      "name": "Developments in Hindu thought",
+      "date": "2027-06-16",
+      "session": "Morning",
+      "length": "2 hours",
+      "marks": 120
+    }
+  ],
+  "as": [
+    {
+      "code": "H173/01",
+      "name": "Philosophy of religion",
+      "date": "2027-05-14",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/02",
+      "name": "Religion and ethics",
+      "date": "2027-05-20",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/03",
+      "name": "Developments in Christian thought",
+      "date": "2027-05-25",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/04",
+      "name": "Developments in Islamic thought",
+      "date": "2027-05-25",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/05",
+      "name": "Developments in Jewish thought",
+      "date": "2027-05-25",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/06",
+      "name": "Developments in Buddhist thought",
+      "date": "2027-05-25",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    },
+    {
+      "code": "H173/07",
+      "name": "Developments in Hindu thought",
+      "date": "2027-05-25",
+      "session": "Morning",
+      "length": "1 hour 15 minutes",
+      "marks": 60
+    }
+  ],
+  "asNote": "AS marks do not count towards the A level. Students sit Philosophy of religion, Religion and ethics and one Developments in religious thought paper; the five religious thought papers are timetabled together."
+}

@@ -1,0 +1,2504 @@
+[
+{
+"slug": "ancient-philosophical-influences",
+"name": "Ancient philosophical influences: Plato and Aristotle",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.1.1",
+"option": null,
+"statements": [
+"1.1.1"
+],
+"statementText": {
+"1.1.1": "Ancient philosophical influences: the philosophical views of Plato, in relation to: understanding of reality; the Forms; the analogy of the cave; the philosophical views of Aristotle, in relation to: understanding of reality; the four causes; the Prime Mover"
+},
+"statementShort": {
+"1.1.1": "Ancient philosophical influences"
+},
+"asStatements": [
+"1.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"1.1.1": "AS and A level"
+},
+"parts": 8,
+"marks": 280,
+"essays": 8,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "soul-mind-and-body",
+"name": "Soul, mind and body",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.1.2",
+"option": null,
+"statements": [
+"1.1.2"
+],
+"statementText": {
+"1.1.2": "Soul, mind and body: the philosophical language of soul, mind and body in the thinking of Plato and Aristotle; metaphysics of consciousness, including: substance dualism; materialism"
+},
+"statementShort": {
+"1.1.2": "Soul, mind and body"
+},
+"asStatements": [
+"1.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"1.1.2": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "teleological-and-cosmological-arguments",
+"name": "Arguments based on observation: teleological and cosmological",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.2.1",
+"option": null,
+"statements": [
+"1.2.1"
+],
+"statementText": {
+"1.2.1": "Arguments based on observation: the teleological argument; the cosmological argument; challenges to arguments from observation"
+},
+"statementShort": {
+"1.2.1": "Arguments based on observation"
+},
+"asStatements": [
+"1.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"1.2.1": "AS and A level"
+},
+"parts": 9,
+"marks": 320,
+"essays": 9,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "ontological-argument",
+"name": "Arguments based on reason: the ontological argument",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.2.2",
+"option": null,
+"statements": [
+"1.2.2"
+],
+"statementText": {
+"1.2.2": "Arguments based on reason: the ontological argument"
+},
+"statementShort": {
+"1.2.2": "Arguments based on reason"
+},
+"asStatements": [
+"1.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"1.2.2": "AS and A level"
+},
+"parts": 5,
+"marks": 170,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "religious-experience",
+"name": "Religious experience",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.3.1",
+"option": null,
+"statements": [
+"1.3.1"
+],
+"statementText": {
+"1.3.1": "Religious experience: the nature and influence of religious experience, including: mystical experience; conversion experience; different ways in which individual religious experiences can be understood"
+},
+"statementShort": {
+"1.3.1": "Religious experience"
+},
+"asStatements": [
+"1.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"1.3.1": "AS and A level"
+},
+"parts": 9,
+"marks": 320,
+"essays": 9,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "problem-of-evil",
+"name": "The problem of evil",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.3.2",
+"option": null,
+"statements": [
+"1.3.2"
+],
+"statementText": {
+"1.3.2": "The problem of evil: the problem of evil and suffering: different presentations; theodicies that propose some justification or reason for divine action or inaction in the face of evil"
+},
+"statementShort": {
+"1.3.2": "The problem of evil"
+},
+"asStatements": [
+"1.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"1.3.2": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "nature-of-god",
+"name": "The nature or attributes of God",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.4.1",
+"option": null,
+"statements": [
+"1.4.1"
+],
+"statementText": {
+"1.4.1": "The nature or attributes of God: developments in the understanding of: omnipotence; omniscience; (omni)benevolence; eternity; free will"
+},
+"statementShort": {
+"1.4.1": "The nature or attributes of God"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"1.4.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "religious-language",
+"name": "Religious language: negative, analogical or symbolic",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.5.1",
+"option": null,
+"statements": [
+"1.5.1"
+],
+"statementText": {
+"1.5.1": "Religious language: Negative, Analogical or Symbolic: the apophatic way – the via negativa; cataphatic way – the via positiva; symbol"
+},
+"statementShort": {
+"1.5.1": "Religious language: Negative, Analogical or Symbolic"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"1.5.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "religious-language-twentieth-century",
+"name": "Twentieth-century perspectives on religious language",
+"group": "Philosophy of religion",
+"strand": "Philosophy of religion",
+"paper": "Philosophy of religion",
+"code": "1.6.1",
+"option": null,
+"statements": [
+"1.6.1"
+],
+"statementText": {
+"1.6.1": "Twentieth- century perspectives and philosophical comparisons: logical positivism; Wittgenstein’s views on language games and forms of life; discussion about the factual quality of religious language in the falsification symposium"
+},
+"statementShort": {
+"1.6.1": "Twentieth- century perspectives and philosophical comparisons"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"1.6.1": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Philosophy of religion"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "natural-law",
+"name": "Natural law",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.1.1",
+"option": null,
+"statements": [
+"2.1.1"
+],
+"statementText": {
+"2.1.1": "Natural Law: Aquinas’ natural law, including: telos; the four tiers of law; the precepts"
+},
+"statementShort": {
+"2.1.1": "Natural Law"
+},
+"asStatements": [
+"2.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"2.1.1": "AS and A level"
+},
+"parts": 10,
+"marks": 360,
+"essays": 10,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "situation-ethics",
+"name": "Situation ethics",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.1.2",
+"option": null,
+"statements": [
+"2.1.2"
+],
+"statementText": {
+"2.1.2": "Situation Ethics: Fletcher’s situation ethics, including: agape; the six propositions; the four working principles; conscience"
+},
+"statementShort": {
+"2.1.2": "Situation Ethics"
+},
+"asStatements": [
+"2.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"2.1.2": "AS and A level"
+},
+"parts": 8,
+"marks": 270,
+"essays": 8,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "kantian-ethics",
+"name": "Kantian ethics",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.2.1",
+"option": null,
+"statements": [
+"2.2.1"
+],
+"statementText": {
+"2.2.1": "Kantian Ethics: Kantian ethics, including: duty; the hypothetical imperative; the categorical imperative and its three formulations; the three postulates"
+},
+"statementShort": {
+"2.2.1": "Kantian Ethics"
+},
+"asStatements": [
+"2.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"2.2.1": "AS and A level"
+},
+"parts": 8,
+"marks": 290,
+"essays": 8,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "utilitarianism",
+"name": "Utilitarianism",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.2.2",
+"option": null,
+"statements": [
+"2.2.2"
+],
+"statementText": {
+"2.2.2": "Utilitarianism: Utilitarianism, including: utility; the hedonic calculus; act utilitarianism; rule utilitarianism"
+},
+"statementShort": {
+"2.2.2": "Utilitarianism"
+},
+"asStatements": [
+"2.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"2.2.2": "AS and A level"
+},
+"parts": 8,
+"marks": 290,
+"essays": 8,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "euthanasia",
+"name": "Euthanasia",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.3.1",
+"option": null,
+"statements": [
+"2.3.1"
+],
+"statementText": {
+"2.3.1": "Euthanasia: Key ideas, including: sanctity of life; quality of life; voluntary euthanasia; non-voluntary euthanasia"
+},
+"statementShort": {
+"2.3.1": "Euthanasia"
+},
+"asStatements": [
+"2.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"2.3.1": "AS and A level"
+},
+"parts": 9,
+"marks": 320,
+"essays": 9,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "business-ethics",
+"name": "Business ethics",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.3.2",
+"option": null,
+"statements": [
+"2.3.2"
+],
+"statementText": {
+"2.3.2": "Business Ethics: Key ideas, including: corporate social responsibility; whistle-blowing; good ethics is good business; globalisation"
+},
+"statementShort": {
+"2.3.2": "Business Ethics"
+},
+"asStatements": [
+"2.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"2.3.2": "AS and A level"
+},
+"parts": 7,
+"marks": 250,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "meta-ethics",
+"name": "Meta-ethical theories",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.4.1",
+"option": null,
+"statements": [
+"2.4.1"
+],
+"statementText": {
+"2.4.1": "Meta-ethical theories: naturalism; intuitionism; emotivism"
+},
+"statementShort": {
+"2.4.1": "Meta-ethical theories"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"2.4.1": "A level only"
+},
+"parts": 6,
+"marks": 240,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "conscience",
+"name": "Conscience",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.5.1",
+"option": null,
+"statements": [
+"2.5.1"
+],
+"statementText": {
+"2.5.1": "Conscience: Aquinas’ theological approach; Freud’s psychological approach"
+},
+"statementShort": {
+"2.5.1": "Conscience"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"2.5.1": "A level only"
+},
+"parts": 5,
+"marks": 200,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "sexual-ethics",
+"name": "Sexual ethics",
+"group": "Religion and ethics",
+"strand": "Religion and ethics",
+"paper": "Religion and ethics",
+"code": "2.6.1",
+"option": null,
+"statements": [
+"2.6.1"
+],
+"statementText": {
+"2.6.1": "Sexual Ethics: consideration of the following areas of sexual ethics: premarital and extramarital sex; homosexuality; the influence of developments in religious beliefs and practices on debates about the morality, legality and tolerability of these areas of sexual ethics; application of the following theories to these areas of sexual ethics: natural law; situation ethics; Kantian ethics; utilitarianism"
+},
+"statementShort": {
+"2.6.1": "Sexual Ethics"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"2.6.1": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Religion and ethics"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "augustine-human-nature",
+"name": "Augustine’s teaching on human nature",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.1.1",
+"option": null,
+"statements": [
+"3.1.1"
+],
+"statementText": {
+"3.1.1": "Augustine’s Teaching on Human Nature: Human relationships pre- and post-Fall; Original Sin and its effects on the will and human societies; God’s grace"
+},
+"statementShort": {
+"3.1.1": "Augustine’s Teaching on Human Nature"
+},
+"asStatements": [
+"3.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"3.1.1": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "death-and-the-afterlife",
+"name": "Death and the afterlife",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.1.2",
+"option": null,
+"statements": [
+"3.1.2"
+],
+"statementText": {
+"3.1.2": "Death and the Afterlife: Christian teaching on: heaven; hell; purgatory; election"
+},
+"statementShort": {
+"3.1.2": "Death and the Afterlife"
+},
+"asStatements": [
+"3.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"3.1.2": "AS and A level"
+},
+"parts": 7,
+"marks": 240,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "knowledge-of-gods-existence",
+"name": "Knowledge of God’s existence",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.2.1",
+"option": null,
+"statements": [
+"3.2.1"
+],
+"statementText": {
+"3.2.1": "Knowledge of God’s Existence: Natural knowledge of God’s existence: as an innate human sense of the divine; as seen in the order of creation; Revealed knowledge of God’s existence: through faith and God’s grace; revealed knowledge of God in Jesus Christ"
+},
+"statementShort": {
+"3.2.1": "Knowledge of God’s Existence"
+},
+"asStatements": [
+"3.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"3.2.1": "AS and A level"
+},
+"parts": 7,
+"marks": 240,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "person-of-jesus-christ",
+"name": "The person of Jesus Christ",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.2.2",
+"option": null,
+"statements": [
+"3.2.2"
+],
+"statementText": {
+"3.2.2": "The person of Jesus Christ: Jesus Christ’s authority as: the Son of God; a teacher of wisdom; a liberator"
+},
+"statementShort": {
+"3.2.2": "The person of Jesus Christ"
+},
+"asStatements": [
+"3.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"3.2.2": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "christian-moral-principles",
+"name": "Christian moral principles",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.3.1",
+"option": null,
+"statements": [
+"3.3.1"
+],
+"statementText": {
+"3.3.1": "Christian moral principles: The diversity of Christian moral reasoning and practices and sources of ethics, including: the Bible as the only authority for Christian ethical practices; Bible, Church and reason as the sources of Christian ethical practices; love (agape) as the only Christian ethical principle which governs Christian practices"
+},
+"statementShort": {
+"3.3.1": "Christian moral principles"
+},
+"asStatements": [
+"3.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"3.3.1": "AS and A level"
+},
+"parts": 6,
+"marks": 200,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "christian-moral-action-bonhoeffer",
+"name": "Christian moral action: Bonhoeffer",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.3.2",
+"option": null,
+"statements": [
+"3.3.2"
+],
+"statementText": {
+"3.3.2": "Christian moral action: The teaching and example of Dietrich Bonhoeffer on: duty to God and duty to the State; Church as community and source of spiritual discipline; the cost of discipleship"
+},
+"statementShort": {
+"3.3.2": "Christian moral action"
+},
+"asStatements": [
+"3.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"3.3.2": "AS and A level"
+},
+"parts": 5,
+"marks": 170,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "religious-pluralism-and-theology",
+"name": "Religious pluralism and theology",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.4.1",
+"option": null,
+"statements": [
+"3.4.1"
+],
+"statementText": {
+"3.4.1": "Religious pluralism and theology: The teaching of contemporary Christian theology of religion on: exclusivism; inclusivism; pluralism"
+},
+"statementShort": {
+"3.4.1": "Religious pluralism and theology"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.4.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "religious-pluralism-and-society",
+"name": "Religious pluralism and society",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.4.2",
+"option": null,
+"statements": [
+"3.4.2"
+],
+"statementText": {
+"3.4.2": "Religious pluralism and society: the development of contemporary multi-faith societies; Christian responses to, including: responses of Christian communities to inter-faith dialogue; the scriptural reasoning movement"
+},
+"statementShort": {
+"3.4.2": "Religious pluralism and society"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.4.2": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "gender-and-society",
+"name": "Gender and society",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.5.1",
+"option": null,
+"statements": [
+"3.5.1"
+],
+"statementText": {
+"3.5.1": "Gender and society: The effects of changing views of gender and gender roles on Christian thought and practice, including: Christian teaching on the roles of men and women in the family and society; Christian responses to contemporary secular views about the roles of men and women in the family and society"
+},
+"statementShort": {
+"3.5.1": "Gender and society"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.5.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "gender-and-theology",
+"name": "Gender and theology",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.5.2",
+"option": null,
+"statements": [
+"3.5.2"
+],
+"statementText": {
+"3.5.2": "Gender and theology: The reinterpretation of God by feminist theologians, including: the teaching of Rosemary Radford Ruether and Mary Daly on gender and its implications for the Christian idea of God"
+},
+"statementShort": {
+"3.5.2": "Gender and theology"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.5.2": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "secularism",
+"name": "The challenge of secularism",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.6.1",
+"option": null,
+"statements": [
+"3.6.1"
+],
+"statementText": {
+"3.6.1": "The Challenge of Secularism: The rise of secularism and secularisation, and the views that: God is an illusion and the result of wish fulfilment; Christianity should play no part in public life"
+},
+"statementShort": {
+"3.6.1": "The Challenge of Secularism"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.6.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "liberation-theology-and-marx",
+"name": "Liberation theology and Marx",
+"group": "Developments in Christian thought",
+"strand": "Developments in Christian thought",
+"paper": "Developments in Christian thought",
+"code": "3.6.2",
+"option": null,
+"statements": [
+"3.6.2"
+],
+"statementText": {
+"3.6.2": "Liberation Theology and Marx: The relationship of liberation theology and Marx, including: Marx’s teaching on alienation and exploitation; liberation theology’s use of Marx to analyse social sin; liberation theology’s teaching on the ‘preferential option for the poor’"
+},
+"statementShort": {
+"3.6.2": "Liberation Theology and Marx"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"3.6.2": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Christian thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-prophecy-and-revelation",
+"name": "Prophecy and Revelation (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.1.1",
+"option": null,
+"statements": [
+"4.1.1"
+],
+"statementText": {
+"4.1.1": "Prophecy and Revelation: The Muslim view of prophecy (nubuwwa) and revelation (wahy); Key prophets of the Abrahamic tradition: Ibrahim (Abraham); Musa (Moses); Isa (Jesus); The Prophet Muhammad (pbuh)"
+},
+"statementShort": {
+"4.1.1": "Prophecy and Revelation"
+},
+"asStatements": [
+"4.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"4.1.1": "AS and A level"
+},
+"parts": 7,
+"marks": 250,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-tradition",
+"name": "Tradition (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.1.2",
+"option": null,
+"statements": [
+"4.1.2"
+],
+"statementText": {
+"4.1.2": "Tradition: Hadith and Sira as sources for the life of the Prophet Muhammad; The formation of the Sunni and Shi’a traditions, and their differing views on leadership and religious authority following the death of the prophet Muhammad"
+},
+"statementShort": {
+"4.1.2": "Tradition"
+},
+"asStatements": [
+"4.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"4.1.2": "AS and A level"
+},
+"parts": 3,
+"marks": 110,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-god-is-one",
+"name": "God is One (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.2.1",
+"option": null,
+"statements": [
+"4.2.1"
+],
+"statementText": {
+"4.2.1": "God is One: The existence and oneness of God, including: theological arguments in the Qur’an; interpretation of the anthropomorphic descriptions of God as in the Qur’an"
+},
+"statementShort": {
+"4.2.1": "God is One"
+},
+"asStatements": [
+"4.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"4.2.1": "AS and A level"
+},
+"parts": 5,
+"marks": 170,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-human-destiny",
+"name": "Human Destiny (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.2.2",
+"option": null,
+"statements": [
+"4.2.2"
+],
+"statementText": {
+"4.2.2": "Human Destiny: Qur’anic teachings on the meaning of human existence; The afterlife; Divine will and human action"
+},
+"statementShort": {
+"4.2.2": "Human Destiny"
+},
+"asStatements": [
+"4.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"4.2.2": "AS and A level"
+},
+"parts": 2,
+"marks": 70,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-sharia",
+"name": "The Shari’a (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.3.1",
+"option": null,
+"statements": [
+"4.3.1"
+],
+"statementText": {
+"4.3.1": "The Shari’a: The Shari’a as an ideal; The Shari’a in practice, including: Islamic law (fiqh) as an interpretive effort (ijtihad); Ijtihad in practice"
+},
+"statementShort": {
+"4.3.1": "The Shari’a"
+},
+"asStatements": [
+"4.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"4.3.1": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-sufism",
+"name": "Sufism (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.3.2",
+"option": null,
+"statements": [
+"4.3.2"
+],
+"statementText": {
+"4.3.2": "Sufism: Islamic spirituality; Sufism theory; practice"
+},
+"statementShort": {
+"4.3.2": "Sufism"
+},
+"asStatements": [
+"4.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"4.3.2": "AS and A level"
+},
+"parts": 4,
+"marks": 150,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "islam-science-and-philosophy",
+"name": "Science and Philosophy (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.4.1",
+"option": null,
+"statements": [
+"4.4.1"
+],
+"statementText": {
+"4.4.1": "Science and Philosophy: the Islamic contribution to science; a comparison of the views of al-Ghazali and Ibn Rushd (Averroes) on the adoption of science and philosophy"
+},
+"statementShort": {
+"4.4.1": "Science and Philosophy"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.4.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-gender-equality",
+"name": "Gender Equality (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.4.2",
+"option": null,
+"statements": [
+"4.4.2"
+],
+"statementText": {
+"4.4.2": "Gender Equality: spiritual equality of the genders according to the Shari’a and early Muslim tradition; Islamic law and cultural norms in relation to gender, including: traditional views; modern feminism"
+},
+"statementShort": {
+"4.4.2": "Gender Equality"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.4.2": "A level only"
+},
+"parts": 5,
+"marks": 200,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-tolerance",
+"name": "Tolerance (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.5.1",
+"option": null,
+"statements": [
+"4.5.1"
+],
+"statementText": {
+"4.5.1": "Tolerance: tolerance of non- Muslims according to the Qur’an; religious freedom in Muslim society: non-Muslim minorities; apostasy"
+},
+"statementShort": {
+"4.5.1": "Tolerance"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.5.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-justice-and-liberation",
+"name": "Justice and Liberation (Islam)",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.5.2",
+"option": null,
+"statements": [
+"4.5.2"
+],
+"statementText": {
+"4.5.2": "Justice and Liberation: justice and liberation in the Qur’an and Sunna:; justice in Islamic law and ethics:; contemporary approaches to social liberation in Islam: Ali Shari’ati; Abdal Hakim Murad"
+},
+"statementShort": {
+"4.5.2": "Justice and Liberation"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.5.2": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-and-the-state",
+"name": "Islam and the State",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.6.1",
+"option": null,
+"statements": [
+"4.6.1"
+],
+"statementText": {
+"4.6.1": "Islam and the State: religion and the state in pre-modern Islam; secularisation and the state in modern Islam"
+},
+"statementShort": {
+"4.6.1": "Islam and the State"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.6.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "islam-in-europe",
+"name": "Islam in Europe",
+"group": "Developments in Islamic thought",
+"strand": "Developments in Islamic thought",
+"paper": "Developments in Islamic thought",
+"code": "4.6.2",
+"option": null,
+"statements": [
+"4.6.2"
+],
+"statementText": {
+"4.6.2": "Islam in Europe: Islamic teachings on life as a religious minority; integration"
+},
+"statementShort": {
+"4.6.2": "Islam in Europe"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"4.6.2": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Islamic thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-oral-and-written-law",
+"name": "Jewish Oral and Written Law",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.1.1",
+"option": null,
+"statements": [
+"5.1.1"
+],
+"statementText": {
+"5.1.1": "Jewish Oral and Written Law: Introduction to Jewish oral and written sources; The Babylonian Talmud; Pirkei Avot chapter 1"
+},
+"statementShort": {
+"5.1.1": "Jewish Oral and Written Law"
+},
+"asStatements": [
+"5.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"5.1.1": "AS and A level"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-covenant-in-the-torah",
+"name": "Covenant in the Torah",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.1.2",
+"option": null,
+"statements": [
+"5.1.2"
+],
+"statementText": {
+"5.1.2": "Covenant in the Torah: The Abrahamic Covenant (Genesis 12:1–3, 7; 15:1–21; 17:1–21); The Mosaic Covenant (Exodus 19:1–20:20)"
+},
+"statementShort": {
+"5.1.2": "Covenant in the Torah"
+},
+"asStatements": [
+"5.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"5.1.2": "AS and A level"
+},
+"parts": 4,
+"marks": 150,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-maimonides",
+"name": "Maimonides: Jewish Theologian and Philosopher",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.2.1",
+"option": null,
+"statements": [
+"5.2.1"
+],
+"statementText": {
+"5.2.1": "Maimonides: Jewish Theologian and Philosopher: Maimonides’ 13 Principles of Faith (Commentary on the Mishnah, Sanhedrin 10): Principles 1–5 (Conception of G-d); Principles 6–9 (Revelation); Principles 10–13 (G-d’s relationship with man)"
+},
+"statementShort": {
+"5.2.1": "Maimonides: Jewish Theologian and Philosopher"
+},
+"asStatements": [
+"5.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"5.2.1": "AS and A level"
+},
+"parts": 1,
+"marks": 40,
+"essays": 1,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-suffering-and-hope",
+"name": "Suffering and hope (Judaism)",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.2.2",
+"option": null,
+"statements": [
+"5.2.2"
+],
+"statementText": {
+"5.2.2": "Suffering and hope: Suffering (a study of Job 1–4, 38 and 42); Messianic Hope"
+},
+"statementShort": {
+"5.2.2": "Suffering and hope"
+},
+"asStatements": [
+"5.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"5.2.2": "AS and A level"
+},
+"parts": 3,
+"marks": 110,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-halakhah",
+"name": "Halakhah",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.3.1",
+"option": null,
+"statements": [
+"5.3.1"
+],
+"statementText": {
+"5.3.1": "Halakhah: Halakhah in relation to food, including: kashrut (general); meat, dairy, parve; shehitah; Halakhah in relation to business ethics, including: loans; deception; Halakhah in relation to sex, including: sex as mitzvoth; niddah; ‘prohibited’ sexual acts or relations"
+},
+"statementShort": {
+"5.3.1": "Halakhah"
+},
+"asStatements": [
+"5.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"5.3.1": "AS and A level"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-conversion",
+"name": "Conversion (Judaism)",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.3.2",
+"option": null,
+"statements": [
+"5.3.2"
+],
+"statementText": {
+"5.3.2": "Conversion: The process of conversion to Judaism as outlined within the Shulkhan Arukh; Responses within modern Judaism to conversion"
+},
+"statementShort": {
+"5.3.2": "Conversion"
+},
+"asStatements": [
+"5.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"5.3.2": "AS and A level"
+},
+"parts": 3,
+"marks": 110,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "judaism-haskalah-and-emancipation",
+"name": "The Jewish Haskalah and Jewish Emancipation",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.4.1",
+"option": null,
+"statements": [
+"5.4.1"
+],
+"statementText": {
+"5.4.1": "The Jewish Haskalah and Jewish Emancipation: the European enlightenment and the Jewish Haskalah, including: the origins of Haskalah: Moses Mendelssohn; the development of Haskalah; emancipation (Jews as citizens)"
+},
+"statementShort": {
+"5.4.1": "The Jewish Haskalah and Jewish Emancipation"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.4.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-zionism",
+"name": "Zionism",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.4.2",
+"option": null,
+"statements": [
+"5.4.2"
+],
+"statementText": {
+"5.4.2": "Zionism: Political Zionism (Theodor Herzl); Cultural Zionism (Asher Ginzberg/Ahad Ha’am); Modern Zionism"
+},
+"statementShort": {
+"5.4.2": "Zionism"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.4.2": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-israel-and-the-promised-land",
+"name": "State of Israel and the Biblical Promised Land",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.5.1",
+"option": null,
+"statements": [
+"5.5.1"
+],
+"statementText": {
+"5.5.1": "State of Israel and the Biblical Promised Land: the significance of the concept of the Land of Israel for Judaism; the State of Israel; differences between the Promised Land and the State of Israel"
+},
+"statementShort": {
+"5.5.1": "State of Israel and the Biblical Promised Land"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.5.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-rethinking-women",
+"name": "Rethinking Women: Jewish Feminism",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.5.2",
+"option": null,
+"statements": [
+"5.5.2"
+],
+"statementText": {
+"5.5.2": "Rethinking Women: Jewish Feminism: an introduction to Jewish Feminism; rethinking women within Torah; rethinking women in marriage"
+},
+"statementShort": {
+"5.5.2": "Rethinking Women: Jewish Feminism"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.5.2": "A level only"
+},
+"parts": 5,
+"marks": 200,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-post-holocaust-theology",
+"name": "Post-Holocaust theology",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.6.1",
+"option": null,
+"statements": [
+"5.6.1"
+],
+"statementText": {
+"5.6.1": "Post-Holocaust theology: the responses of theologians and thinkers to the Holocaust, including: the Refutation or ‘Death’ of G-d (Richard Rubenstein); the 614th Commandment (Emile Fackenheim); Churban (Ignaz Maybaum); Hidden G-d (Hester Panim) (Eliezer Berkovitz)"
+},
+"statementShort": {
+"5.6.1": "Post-Holocaust theology"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.6.1": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "judaism-chagall",
+"name": "Chagall: art as resistance",
+"group": "Developments in Jewish thought",
+"strand": "Developments in Jewish thought",
+"paper": "Developments in Jewish thought",
+"code": "5.6.2",
+"option": null,
+"statements": [
+"5.6.2"
+],
+"statementText": {
+"5.6.2": "Chagall: art as resistance: life of Chagall; the art of Chagall as a depiction of Jewish life, Jewish persecution and Jewish resistance, as depicted in: The Fiddler (1913); The Praying Jew (The Rabbi of Vitebsk) (1914); Solitude (1933); White Crucifixion (1938)"
+},
+"statementShort": {
+"5.6.2": "Chagall: art as resistance"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"5.6.2": "A level only"
+},
+"parts": 1,
+"marks": 40,
+"essays": 1,
+"mcq": 0,
+"papers": [
+"Developments in Jewish thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-the-buddha",
+"name": "The Buddha",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.1.1",
+"option": null,
+"statements": [
+"6.1.1"
+],
+"statementText": {
+"6.1.1": "The Buddha: Siddhartha’s life; the Buddha’s intellectual context"
+},
+"statementShort": {
+"6.1.1": "The Buddha"
+},
+"asStatements": [
+"6.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"6.1.1": "AS and A level"
+},
+"parts": 6,
+"marks": 200,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-taking-refuge",
+"name": "Taking Refuge (Buddhism)",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.1.2",
+"option": null,
+"statements": [
+"6.1.2"
+],
+"statementText": {
+"6.1.2": "Taking Refuge: the Three Refuges/ Jewels: Buddha; Dhamma/Dharma; Sangha/Samgha"
+},
+"statementShort": {
+"6.1.2": "Taking Refuge"
+},
+"asStatements": [
+"6.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"6.1.2": "AS and A level"
+},
+"parts": 3,
+"marks": 100,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-samsara",
+"name": "Samsara (Buddhism)",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.2.1",
+"option": null,
+"statements": [
+"6.2.1"
+],
+"statementText": {
+"6.2.1": "Samsara: samsara and the six realms of existence; how these relate to: punabbhava/punarbhava (rebirth); the three fires/poisons; kamma/karma; paticcasamuppada/ pratityasamutpada (dependent origination)"
+},
+"statementShort": {
+"6.2.1": "Samsara"
+},
+"asStatements": [
+"6.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"6.2.1": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-the-three-marks-of-existence",
+"name": "The Three Marks of Existence (Buddhism)",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.2.2",
+"option": null,
+"statements": [
+"6.2.2"
+],
+"statementText": {
+"6.2.2": "The Three Marks of Existence: anicca/anitya (impermanence); dukkha/duhkha (suffering); anatta/anatman (no self)"
+},
+"statementShort": {
+"6.2.2": "The Three Marks of Existence"
+},
+"asStatements": [
+"6.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"6.2.2": "AS and A level"
+},
+"parts": 3,
+"marks": 100,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-four-noble-truths",
+"name": "Four Noble Truths (Buddhism)",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.3.1",
+"option": null,
+"statements": [
+"6.3.1"
+],
+"statementText": {
+"6.3.1": "Four Noble Truths: the Four Noble Truths: dukkha/duhkha (suffering); tanha/trishna (craving); nibbana/nirvana; magga/marga (path)"
+},
+"statementShort": {
+"6.3.1": "Four Noble Truths"
+},
+"asStatements": [
+"6.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"6.3.1": "AS and A level"
+},
+"parts": 10,
+"marks": 340,
+"essays": 10,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-meditation",
+"name": "Meditation (Buddhism)",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.3.2",
+"option": null,
+"statements": [
+"6.3.2"
+],
+"statementText": {
+"6.3.2": "Meditation: methods of meditation; the aims and results of meditation"
+},
+"statementShort": {
+"6.3.2": "Meditation"
+},
+"asStatements": [
+"6.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"6.3.2": "AS and A level"
+},
+"parts": 3,
+"marks": 90,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "buddhism-mahayana",
+"name": "The Development of Mahayana Buddhism",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.4.1",
+"option": null,
+"statements": [
+"6.4.1"
+],
+"statementText": {
+"6.4.1": "The Development of Mahayana Buddhism: the development of Mahayana Buddhism; the bodhisattva ideal and its significance; the trikaya (three bodies of the Buddha)"
+},
+"statementShort": {
+"6.4.1": "The Development of Mahayana Buddhism"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.4.1": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-madhyamaka-and-prajnaparamita",
+"name": "Madhyamaka and Prajnaparamita",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.4.2",
+"option": null,
+"statements": [
+"6.4.2"
+],
+"statementText": {
+"6.4.2": "Madhyamaka and Prajnaparamita: Madhyamaka philosophy and prajnaparamita (perfection of wisdom); the following with reference to the ideas of Nagarjuna: sunyata/sunnata (emptiness); two truths; samsara and nirvana/nibbana"
+},
+"statementShort": {
+"6.4.2": "Madhyamaka and Prajnaparamita"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.4.2": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-in-the-far-east",
+"name": "Buddhism in the Far East",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.5.1",
+"option": null,
+"statements": [
+"6.5.1"
+],
+"statementText": {
+"6.5.1": "Buddhism in the Far East: Zen Buddhism; Pure Land Buddhism"
+},
+"statementShort": {
+"6.5.1": "Buddhism in the Far East"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.5.1": "A level only"
+},
+"parts": 5,
+"marks": 200,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-in-the-west",
+"name": "Buddhism in the West",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.5.2",
+"option": null,
+"statements": [
+"6.5.2"
+],
+"statementText": {
+"6.5.2": "Buddhism in the West: the spread of Buddhism to the West; Buddhism in popular culture; Western ‘inculturation’"
+},
+"statementShort": {
+"6.5.2": "Buddhism in the West"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.5.2": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-engaged-buddhism-and-activism",
+"name": "Engaged Buddhism and Activism",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.6.1",
+"option": null,
+"statements": [
+"6.6.1"
+],
+"statementText": {
+"6.6.1": "Engaged Buddhism and Activism: Engaged Buddhism; Buddhism and social activism"
+},
+"statementShort": {
+"6.6.1": "Engaged Buddhism and Activism"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.6.1": "A level only"
+},
+"parts": 4,
+"marks": 160,
+"essays": 4,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "buddhism-and-gender",
+"name": "Buddhism and Gender",
+"group": "Developments in Buddhist thought",
+"strand": "Developments in Buddhist thought",
+"paper": "Developments in Buddhist thought",
+"code": "6.6.2",
+"option": null,
+"statements": [
+"6.6.2"
+],
+"statementText": {
+"6.6.2": "Buddhism and Gender: Buddhist responses to the issue of gender equality, including: female attainment of awakening; the issue of female monasticism"
+},
+"statementShort": {
+"6.6.2": "Buddhism and Gender"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"6.6.2": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Buddhist thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-development-and-diversity",
+"name": "Development and Diversity (Hinduism)",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.1.1",
+"option": null,
+"statements": [
+"7.1.1"
+],
+"statementText": {
+"7.1.1": "Development and Diversity: the Indus Valley civilisation and its connection with the origins of Hinduism; the significance of the Vedic period; the development of theistic traditions, including: Vaishnaivism; Shaivism; Shaktism"
+},
+"statementShort": {
+"7.1.1": "Development and Diversity"
+},
+"asStatements": [
+"7.1.1"
+],
+"aLevelOnly": false,
+"levels": {
+"7.1.1": "AS and A level"
+},
+"parts": 7,
+"marks": 250,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-wisdom-and-authority",
+"name": "Wisdom and authority (Hinduism)",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.1.2",
+"option": null,
+"statements": [
+"7.1.2"
+],
+"statementText": {
+"7.1.2": "Wisdom and authority: the mutliplicity of Hindu Scriptures; the importance and role of holy persons, including: ascetics or mendicants (Sadhus/Sadhvi); practitioners of Yoga (Yogis/Yoginis); teachers (Gurus or Swamis); renunciates (Sannyasi)"
+},
+"statementShort": {
+"7.1.2": "Wisdom and authority"
+},
+"asStatements": [
+"7.1.2"
+],
+"aLevelOnly": false,
+"levels": {
+"7.1.2": "AS and A level"
+},
+"parts": 7,
+"marks": 250,
+"essays": 7,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-brahman-and-the-self",
+"name": "Brahman and the Self",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.2.1",
+"option": null,
+"statements": [
+"7.2.1"
+],
+"statementText": {
+"7.2.1": "Brahman and the Self: ways of conceptualising Brahman and the existence of Brahman; the relationship of Brahman, atman (self) and samsara (cycle of birth, death and rebirth)"
+},
+"statementShort": {
+"7.2.1": "Brahman and the Self"
+},
+"asStatements": [
+"7.2.1"
+],
+"aLevelOnly": false,
+"levels": {
+"7.2.1": "AS and A level"
+},
+"parts": 3,
+"marks": 100,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-samsara-and-karma",
+"name": "Samsara and Karma (Hinduism)",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.2.2",
+"option": null,
+"statements": [
+"7.2.2"
+],
+"statementText": {
+"7.2.2": "Samsara and Karma: the cycle of birth and death (samsara), including: liberation from samsara through surrender and grace; karma, samsara and liberation, including: aspects of karma; karma in relation to samsara"
+},
+"statementShort": {
+"7.2.2": "Samsara and Karma"
+},
+"asStatements": [
+"7.2.2"
+],
+"aLevelOnly": false,
+"levels": {
+"7.2.2": "AS and A level"
+},
+"parts": 6,
+"marks": 210,
+"essays": 6,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-dharma",
+"name": "The Concept of Dharma",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.3.1",
+"option": null,
+"statements": [
+"7.3.1"
+],
+"statementText": {
+"7.3.1": "The Concept of Dharma: dharma and adharma; dharma in the context of righteous living"
+},
+"statementShort": {
+"7.3.1": "The Concept of Dharma"
+},
+"asStatements": [
+"7.3.1"
+],
+"aLevelOnly": false,
+"levels": {
+"7.3.1": "AS and A level"
+},
+"parts": 2,
+"marks": 70,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-living-in-accordance-with-dharma",
+"name": "Living in Accordance with Dharma",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.3.2",
+"option": null,
+"statements": [
+"7.3.2"
+],
+"statementText": {
+"7.3.2": "Living in Accordance with Dharma: varnashramadharma and righteous living according to traditional Hindu virtues; the virtues of: non-violence; detachment; self-restraint"
+},
+"statementShort": {
+"7.3.2": "Living in Accordance with Dharma"
+},
+"asStatements": [
+"7.3.2"
+],
+"aLevelOnly": false,
+"levels": {
+"7.3.2": "AS and A level"
+},
+"parts": 5,
+"marks": 170,
+"essays": 5,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "AS and A level"
+},
+{
+"slug": "hinduism-vedanta",
+"name": "Vedanta",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.4.1",
+"option": null,
+"statements": [
+"7.4.1"
+],
+"statementText": {
+"7.4.1": "Vedanta: the origins and focus of Vedanta; the significance of Vedanta for Hinduism; different schools of Vedanta: the Advaita Vedanta of Sankara; the Vishishtadvaita Vedanta of Ramanuja; the Dvaita Vedanta of Madhva"
+},
+"statementShort": {
+"7.4.1": "Vedanta"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.4.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-as-religion",
+"name": "Hinduism as ‘religion’",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.4.2",
+"option": null,
+"statements": [
+"7.4.2"
+],
+"statementText": {
+"7.4.2": "Hinduism as ‘Religion’: origins of the term ‘Hinduism’; criticisms of the concept of religion in relation to Hinduism"
+},
+"statementShort": {
+"7.4.2": "Hinduism as ‘Religion’"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.4.2": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-and-india",
+"name": "Hinduism and India",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.5.1",
+"option": null,
+"statements": [
+"7.5.1"
+],
+"statementText": {
+"7.5.1": "Hinduism and India: Hinduism and India, including: India as a holy land for Hindu traditions; Hindutva; diversity of religions in India and attitudes of Hindus towards these; religion and the law"
+},
+"statementShort": {
+"7.5.1": "Hinduism and India"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.5.1": "A level only"
+},
+"parts": 2,
+"marks": 80,
+"essays": 2,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-and-the-west",
+"name": "Hinduism and the West",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.5.2",
+"option": null,
+"statements": [
+"7.5.2"
+],
+"statementText": {
+"7.5.2": "Hinduism and the West: Western understandings of Hinduism and being a Hindu in the West, including; Hinduism outside India; practising traditional Hinduism outside India and in a non-Hindu society; influence of Vivekananda, Ramakrishna and Gandhi"
+},
+"statementShort": {
+"7.5.2": "Hinduism and the West"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.5.2": "A level only"
+},
+"parts": 1,
+"marks": 40,
+"essays": 1,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-equality-and-discrimination",
+"name": "Hinduism, Equality and Discrimination",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.6.1",
+"option": null,
+"statements": [
+"7.6.1"
+],
+"statementText": {
+"7.6.1": "Hinduism, Equality and Discrimination: Hindu understandings of issues relating to equality and discrimination, including: dalits and the issue of untouchabilty; the traditional roles of men and women in Hinduism"
+},
+"statementShort": {
+"7.6.1": "Hinduism, Equality and Discrimination"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.6.1": "A level only"
+},
+"parts": 3,
+"marks": 120,
+"essays": 3,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+},
+{
+"slug": "hinduism-and-social-reform",
+"name": "Hinduism and Social Reform",
+"group": "Developments in Hindu thought",
+"strand": "Developments in Hindu thought",
+"paper": "Developments in Hindu thought",
+"code": "7.6.2",
+"option": null,
+"statements": [
+"7.6.2"
+],
+"statementText": {
+"7.6.2": "Hinduism and Social Reform: attempts at reform, including: feminism and womens’ movements; dalit movements and networks"
+},
+"statementShort": {
+"7.6.2": "Hinduism and Social Reform"
+},
+"asStatements": [],
+"aLevelOnly": true,
+"levels": {
+"7.6.2": "A level only"
+},
+"parts": 1,
+"marks": 40,
+"essays": 1,
+"mcq": 0,
+"papers": [
+"Developments in Hindu thought"
+],
+"asOrA": "A level only"
+}
+]

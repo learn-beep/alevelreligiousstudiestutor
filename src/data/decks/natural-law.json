@@ -1,0 +1,42 @@
+{
+ "topic": "natural-law",
+ "name": "Natural law",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Telos",
+   "definition": "The end or purpose towards which a thing is directed. For Aquinas, human beings have a God-given purpose that reason can discover.",
+   "examiner": "Link it to Aristotle: Aquinas takes the idea of purpose from him and gives it a Christian end, union with God."
+  },
+  {
+   "term": "The four tiers of law",
+   "definition": "Eternal law (God’s ordering of the universe), divine law (revealed in scripture), natural law (known by reason) and human law (made by societies).",
+   "examiner": "Be exact about the order and say how each lower tier depends on the one above it; human law that contradicts natural law is, for Aquinas, not properly law."
+  },
+  {
+   "term": "Synderesis",
+   "definition": "The innate principle that good is to be done and pursued and evil avoided: the starting point of practical reason.",
+   "examiner": "Do not confuse it with conscience. Synderesis is the principle; conscientia is the act of applying it to a case."
+  },
+  {
+   "term": "Primary precepts",
+   "definition": "The basic goods that follow from the key precept: preservation of life, reproduction, education, living in an ordered society and worship of God.",
+   "examiner": "They are fixed and general. Give all five when asked, then show how secondary precepts are derived from them."
+  },
+  {
+   "term": "Secondary precepts",
+   "definition": "More specific rules worked out by reason from the primary precepts, such as do not steal.",
+   "examiner": "They are where flexibility lies: Aquinas accepts that secondary precepts may change in particular circumstances."
+  },
+  {
+   "term": "Doctrine of double effect",
+   "definition": "An act with a good and a bad effect may be permitted if the act itself is good or neutral, the bad effect is foreseen but not intended, and the good is proportionate.",
+   "examiner": "Use it when applying natural law to euthanasia: pain relief that shortens life is the standard example."
+  },
+  {
+   "term": "Real and apparent goods",
+   "definition": "A real good genuinely fulfils human nature; an apparent good only seems to, because reason has been used wrongly.",
+   "examiner": "Useful for explaining how, on Aquinas’ account, people can do wrong while aiming at something they take to be good."
+  }
+ ]
+}

@@ -1,0 +1,4327 @@
+[
+{
+"code": "1.1",
+"title": "Philosophical Language and Thought",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "ancient-philosophical-influences",
+"statements": [
+{
+"id": "1.1.1",
+"short": "Ancient philosophical influences",
+"text": "Ancient philosophical influences: the philosophical views of Plato, in relation to: understanding of reality; the Forms; the analogy of the cave; the philosophical views of Aristotle, in relation to: understanding of reality; the four causes; the Prime Mover",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the philosophical views of Plato, in relation to: understanding of reality; the Forms; the analogy of the cave",
+"i": [
+"Plato’s reliance on reason as opposed to the senses",
+"the nature of the Forms; hierarchy of the Forms",
+"details of the analogy, its purpose and relation to the theory of the Forms"
+]
+},
+{
+"k": "b",
+"t": "the philosophical views of Aristotle, in relation to: understanding of reality; the four causes; the Prime Mover",
+"i": [
+"Aristotle’s use of teleology",
+"material, formal, efficient and final causes",
+"the nature of Aristotle’s Prime Mover and connections between this and the final cause"
+]
+},
+{
+"k": "c",
+"t": "Discuss: comparison and evaluation of Plato’s Form of the Good and Aristotle’s Prime Mover",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: comparison and evaluation of Plato’s reliance on reason (rationalism) and Aristotle’s use of the senses (empiricism) in their attempts to make sense of reality",
+"i": []
+}
+],
+"page": 13,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ancient-philosophical-influences"
+]
+},
+{
+"id": "1.1.2",
+"short": "Soul, mind and body",
+"text": "Soul, mind and body: the philosophical language of soul, mind and body in the thinking of Plato and Aristotle; metaphysics of consciousness, including: substance dualism; materialism",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the philosophical language of soul, mind and body in the thinking of Plato and Aristotle",
+"i": [
+"Plato’s view of the soul as the essential and immaterial part of a human, temporarily united with the body",
+"Aristotle’s view of the soul as the form of the body; the way the body behaves and lives; something which cannot be separated from the body"
+]
+},
+{
+"k": "b",
+"t": "metaphysics of consciousness, including: substance dualism; materialism",
+"i": [
+"the idea that mind and body are distinct substances",
+"Descartes’ proposal of material and spiritual substances as a solution to the mind/soul and body problem",
+"the idea that mind and consciousness can be fully explained by physical or material interactions",
+"the rejection of a soul as a spiritual substance"
+]
+},
+{
+"k": "c",
+"t": "Discuss: materialist critiques of dualism, and dualist responses to materialism",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether the concept of ‘soul’ is best understood metaphorically or as a reality",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the idea that any discussion about the mind-body distinction is a category error",
+"i": []
+}
+],
+"page": 14,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"soul-mind-and-body"
+]
+}
+]
+},
+{
+"code": "1.2",
+"title": "The Existence of God",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "teleological-and-cosmological-arguments",
+"statements": [
+{
+"id": "1.2.1",
+"short": "Arguments based on observation",
+"text": "Arguments based on observation: the teleological argument; the cosmological argument; challenges to arguments from observation",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the teleological argument",
+"i": [
+"details of this argument including reference to: Aquinas’ Fifth Way Paley"
+]
+},
+{
+"k": "b",
+"t": "the cosmological argument",
+"i": [
+"details of this argument including reference to: Aquinas’ first three ways"
+]
+},
+{
+"k": "c",
+"t": "challenges to arguments from observation",
+"i": [
+"details of Hume’s criticisms of these arguments for the existence of God from natural religion",
+"the challenge of evolution"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether a posteriori or a priori is the more persuasive style of argument",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not teleological arguments can be defended against the challenge of ‘chance’",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether cosmological arguments simply jump to the conclusion of a transcendent creator, without sufficient explanation",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: whether or not there are logical fallacies in these arguments that cannot be overcome",
+"i": []
+}
+],
+"page": 15,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"teleological-and-cosmological-arguments"
+]
+},
+{
+"id": "1.2.2",
+"short": "Arguments based on reason",
+"text": "Arguments based on reason: the ontological argument",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the ontological argument",
+"i": [
+"details of this argument including reference to: Anselm Gaunilo’s criticisms Kant’s criticisms"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether a posteriori or a priori is the more persuasive style of argument",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not existence can be treated as a predicate",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not the ontological argument justifies belief",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not there are logical fallacies in this argument that cannot be overcome",
+"i": []
+}
+],
+"page": 16,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ontological-argument"
+]
+}
+]
+},
+{
+"code": "1.3",
+"title": "God and the World",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": false,
+"topic": "religious-experience",
+"statements": [
+{
+"id": "1.3.1",
+"short": "Religious experience",
+"text": "Religious experience: the nature and influence of religious experience, including: mystical experience; conversion experience; different ways in which individual religious experiences can be understood",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the nature and influence of religious experience, including: mystical experience; conversion experience",
+"i": [
+"examples of mystical and conversion experiences and views about these, including: views and main conclusions of William James"
+]
+},
+{
+"k": "b",
+"t": "different ways in which individual religious experiences can be understood",
+"i": [
+"as union with a greater power",
+"psychological effect such as illusion",
+"the product of a physiological effect"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether personal testimony or witness is enough to support the validity of religious experiences",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not corporate religious experiences might be considered more reliable or valid than individual experiences",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not religious experience provides a basis for belief in God or a greater power",
+"i": []
+}
+],
+"page": 17,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"religious-experience"
+]
+},
+{
+"id": "1.3.2",
+"short": "The problem of evil",
+"text": "The problem of evil: the problem of evil and suffering: different presentations; theodicies that propose some justification or reason for divine action or inaction in the face of evil",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the problem of evil and suffering: different presentations; theodicies that propose some justification or reason for divine action or inaction in the face of evil",
+"i": [
+"including its logical (the inconsistency between divine attributes and the presence of evil) and evidential (the evidence of so much terrible evil in the world) aspects",
+"Augustine’s use of original perfection and the Fall",
+"Hick’s reworking of the Irenaean theodicy which gives some purpose to natural evil in enabling human beings to reach divine likeness"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Augustine’s view of the origins of moral and natural evils is enough to spare God from blame for evils in the world",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not the need to create a ‘vale of soul-making’ can justify the existence or extent of evils",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: which of the logical or evidential aspects of the problem of evil pose the greater challenge to belief",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not it is possible to successfully defend monotheism in the face of evil",
+"i": []
+}
+],
+"page": 18,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"problem-of-evil"
+]
+}
+]
+},
+{
+"code": "1.4",
+"title": "Theological and Philosophical Developments",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": true,
+"topic": "nature-of-god",
+"statements": [
+{
+"id": "1.4.1",
+"short": "The nature or attributes of God",
+"text": "The nature or attributes of God: developments in the understanding of: omnipotence; omniscience; (omni)benevolence; eternity; free will",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "developments in the understanding of: omnipotence; omniscience; (omni)benevolence; eternity; free will",
+"i": [
+"divine power and self-imposed limitation",
+"divine knowledge and its interaction with temporal existence and free will",
+"divine benevolence and just judgement of human actions, including Boethius’s argument relating this to divine foreknowledge, eternity and free will",
+"divine eternity and divine action in time, including Anselm’s four-dimensionalist approach as an extension of Boethius’s view",
+"the extent to which human free will reasonably coexists with these attributes",
+"the above should be studied with reference to alternative possibilities presented by Boethius, Anselm and Swinburne"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not it is possible, or necessary, to resolve the apparent conflicts between divine attributes",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether Boethius, Anselm or Swinburne provides the most useful understanding of the relationship between divinity and time",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not any of these thinkers are successful in resolving the problems of divine knowledge, benevolence, justice, eternity and human free will",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether the attributes should be understood as subject to the limits of logical possibility or of divine self-limitation",
+"i": []
+}
+],
+"page": 19,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"nature-of-god"
+]
+}
+]
+},
+{
+"code": "1.5",
+"title": "Religious Language: Negative, Analogical or Symbolic",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": true,
+"topic": "religious-language",
+"statements": [
+{
+"id": "1.5.1",
+"short": "Religious language: Negative, Analogical or Symbolic",
+"text": "Religious language: Negative, Analogical or Symbolic: the apophatic way – the via negativa; cataphatic way – the via positiva; symbol",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the apophatic way – the via negativa",
+"i": [
+"the argument that theological language is best approached by negation"
+]
+},
+{
+"k": "b",
+"t": "cataphatic way – the via positiva",
+"i": [
+"the understanding of religious language in terms of analogy, with reference to: Aquinas’s analogy of attribution and analogy of proper proportion"
+]
+},
+{
+"k": "c",
+"t": "symbol",
+"i": [
+"understanding of the language of religious expression in terms of symbol, with reference to: Tillich’s view of theological language as almost entirely symbolic"
+]
+},
+{
+"k": "d",
+"t": "Discuss: comparison of the usefulness of the above approaches to religious language",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the apophatic way enables effective understanding of theological discussion",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not Aquinas’ analogical approaches support effective expression of language about God",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: whether or not religious discourse is comprehensible if religious language is understood as symbolic",
+"i": []
+}
+],
+"page": 20,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"religious-language"
+]
+}
+]
+},
+{
+"code": "1.6",
+"title": "Religious Language: Twentieth Century Perspectives",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Philosophy of religion",
+"theme": 1,
+"aLevelOnly": true,
+"topic": "religious-language-twentieth-century",
+"statements": [
+{
+"id": "1.6.1",
+"short": "Twentieth- century perspectives and philosophical comparisons",
+"text": "Twentieth- century perspectives and philosophical comparisons: logical positivism; Wittgenstein’s views on language games and forms of life; discussion about the factual quality of religious language in the falsification symposium",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "logical positivism",
+"i": [
+"the impact of the verification principle on the use of religious language, with reference to: Ayer’s approach to verification"
+]
+},
+{
+"k": "b",
+"t": "Wittgenstein’s views on language games and forms of life",
+"i": [
+"how language games may permit religious language to be deemed meaningful yet not cognitive"
+]
+},
+{
+"k": "c",
+"t": "discussion about the factual quality of religious language in the falsification symposium",
+"i": [
+"the varying arguments, with their associated parables, put forward in relation to theological language by: Flew, Hare and Mitchell in their contributions to the symposium"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether or not any version of the verification principle successfully renders religious language as meaningless",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not any participant in the falsification symposium presented a convincing approach to the understanding of religious language",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: a comparison of the ideas of Aquinas and Wittgenstein, including: whether a cognitive approach (such as Aquinas’s thinking on analogy) or a non-cognitive approach (such as the language games concept of Wittgenstein) present better ways of making sense of religious language the influence of non-cognitive approaches on the interpretation of religious texts how far Aquinas’ analogical view of theological language remains valuable in philosophy of religion",
+"i": []
+}
+],
+"page": 21,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"religious-language-twentieth-century"
+]
+}
+]
+},
+{
+"code": "2.1",
+"title": "Normative Ethical Theories: Religious Approaches",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "natural-law",
+"statements": [
+{
+"id": "2.1.1",
+"short": "Natural Law",
+"text": "Natural Law: Aquinas’ natural law, including: telos; the four tiers of law; the precepts",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Aquinas’ natural law, including: telos; the four tiers of law; the precepts",
+"i": [
+"origins of the significant concept of telos in Aristotle and its religious development in the writing of Aquinas",
+"what they are and how they are related: 1. Eternal Law: the principles by which God made and controls the universe and which are only fully known to God 2. Divine Law: the law of God revealed in the Bible, particularly in the Ten Commandments and the Sermon on the Mount 3. Natural Law: the moral law of God within human nature that is discoverable through the use of reason 4. Human Law: the laws of nations",
+"what they are and how they are related the key precept (do good, avoid evil) five primary precepts (preservation of life, ordering of society, worship of God, education of children, reproduction) secondary precepts"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not natural law provides a helpful method of moral decision-making",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not a judgement about something being good, bad, right or wrong can be based on its success or failure in achieving its telos",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not the universe as a whole is designed with a telos, or human nature has an orientation towards the good",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the doctrine of double effect can be used to justify an action, such as killing someone as an act of self-defence",
+"i": []
+}
+],
+"page": 23,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"natural-law"
+]
+},
+{
+"id": "2.1.2",
+"short": "Situation Ethics",
+"text": "Situation Ethics: Fletcher’s situation ethics, including: agape; the six propositions; the four working principles; conscience",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Fletcher’s situation ethics, including: agape; the six propositions; the four working principles; conscience",
+"i": [
+"origins of agape in the New Testament and its religious development in the writing of Fletcher",
+"what they are and how they give rise to the theory of situation ethics and its approach to moral decision-making: 1. Love is the only thing that is intrinsically good 2. Love is the ruling norm in ethical decision- making and replaces all laws 3. Love and justice are the same thing–justice is love that is distributed 4. Love wills the neighbour’s good regardless of whether the neighbour is liked or not 5. Love is the goal or end of the act and that justifies any means to achieve that goal 6. Love decides on each situation as it arises without a set of laws to guide it",
+"what they are and how they are intended to be applied: 1. pragmatism: it is based on experience rather than on theory 2. relativism: it is based on making the absolute laws of Christian ethics relative 3. positivism: it begins with belief in the reality and importance of love 4. personalism: persons, not laws or anything else, are at the centre of situation ethics",
+"what conscience is and what it is not according to Fletcher, i.e. a verb not a noun; a term that describes attempts to make decisions creatively"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not situation ethics provides a helpful method of moral decision-making",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not an ethical judgement about something being good, bad, right or wrong can be based on the extent to which, in any given situation, agape is best served",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether Fletcher’s understanding of agape is really religious or whether it means nothing more than wanting the best for the person involved in a given situation",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the rejection of absolute rules by situation ethics makes moral decision-making entirely individualistic and subjective",
+"i": []
+}
+],
+"page": 24,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"situation-ethics"
+]
+}
+]
+},
+{
+"code": "2.2",
+"title": "Normative Ethical Theories",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "kantian-ethics",
+"statements": [
+{
+"id": "2.2.1",
+"short": "Kantian Ethics",
+"text": "Kantian Ethics: Kantian ethics, including: duty; the hypothetical imperative; the categorical imperative and its three formulations; the three postulates",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Kantian ethics, including: duty; the hypothetical imperative; the categorical imperative and its three formulations; the three postulates",
+"i": [
+"origins of the concept of duty (acting morally according to the good regardless of consequences) in deontological and absolutist approaches to ethics",
+"what it is (a command to act to achieve a desired result) and why it is not the imperative of morality",
+"what it is (a command to act that is good in itself regardless of consequences) and why it is the imperative of morality based on: 1. Formula of the law of nature (whereby a maxim can be established as a universal law) 2. Formula of the end in itself (whereby people are treated as ends in themselves and not means to an end) 3. Formula of the kingdom of ends (whereby a society of rationality is established in which people treat each other as ends and not means)",
+"what they are and why in obeying a moral command they are being accepted: 1. Freedom 2. Immortality 3. God"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Kantian ethics provides a helpful method of moral decision-making",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not an ethical judgement about something being good, bad, right or wrong can be based on the extent to which duty is best served",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not Kantian ethics is too abstract to be applicable to practical moral decision-making",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not Kantian ethics is so reliant on reason that it unduly rejects the importance of other factors, such as sympathy, empathy and love in moral decision-making",
+"i": []
+}
+],
+"page": 26,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"kantian-ethics"
+]
+},
+{
+"id": "2.2.2",
+"short": "Utilitarianism",
+"text": "Utilitarianism: Utilitarianism, including: utility; the hedonic calculus; act utilitarianism; rule utilitarianism",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Utilitarianism, including: utility; the hedonic calculus; act utilitarianism; rule utilitarianism",
+"i": [
+"the use of the significant concept of utility (seeking the greatest balance of good over evil, or pleasure over pain) in teleological and relativist approaches to ethics",
+"what it is (calculating the benefit or harm of an act through its consequences) and its use as a measure of individual pleasure",
+"what it is (calculating the consequences of each situation on its own merits) and its use in promoting the greatest amount of good over evil, or pleasure over pain",
+"what it is (following accepted laws that lead to the greatest overall balance of good over evil, or pleasure over pain) and its use in promoting the common good"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not utilitarianism provides a helpful method of moral decision-making",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not an ethical judgement about something being good, bad, right or wrong can be based on the extent to which, in any given situation, utility is best served",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not it is possible to measure good or pleasure and then reach a moral decision",
+"i": []
+}
+],
+"page": 27,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"utilitarianism"
+]
+}
+]
+},
+{
+"code": "2.3",
+"title": "Applied Ethics",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": false,
+"topic": "euthanasia",
+"statements": [
+{
+"id": "2.3.1",
+"short": "Euthanasia",
+"text": "Euthanasia: Key ideas, including: sanctity of life; quality of life; voluntary euthanasia; non-voluntary euthanasia",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Key ideas, including: sanctity of life; quality of life; voluntary euthanasia; non-voluntary euthanasia",
+"i": [
+"the religious origins of this concept (that human life is made in God’s image and is therefore sacred in value)",
+"the secular origins of this significant concept (that human life has to possess certain attributes in order to have value)",
+"what it is (that a person’s life is ended at their request or with their consent) and its use in the case of incurable or terminal illness",
+"what it is (that a person’s life is ended without their consent but with the consent of someone representing their interests) and its use in the case of a patient who is in a persistent vegetative state"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the application of natural law and situation ethics to euthanasia",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not the religious concept of sanctity of life has any meaning in twenty- first century medical ethics",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not a person should or can have complete autonomy over their own life and decisions made about it",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not there is a moral difference between medical intervention to end a patient’s life and medical non-intervention to end a patient’s life",
+"i": []
+}
+],
+"page": 28,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"euthanasia"
+]
+},
+{
+"id": "2.3.2",
+"short": "Business Ethics",
+"text": "Business Ethics: Key ideas, including: corporate social responsibility; whistle-blowing; good ethics is good business; globalisation",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Key ideas, including: corporate social responsibility; whistle-blowing; good ethics is good business; globalisation",
+"i": [
+"what it is (that a business has responsibility towards the community and environment) and its application to stakeholders, such as employees, customers, the local community, the country as whole and governments",
+"what it is (that an employee discloses wrongdoing to the employer or the public) and its application to the contract between employee and employer",
+"what it is (that good business decisions are good ethical decisions) and its application to shareholders and profit-making",
+"what it is (that around the world economies, industries, markets, cultures and policy-making is integrated) and its impact on stakeholders"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the application of Kantian ethics and utilitarianism to business ethics",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not the concept of corporate social responsibility is nothing more than ‘hypocritical window-dressing’ covering the greed of a business intent on making profits",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not human beings can flourish in the context of capitalism and consumerism",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether globalisation encourages or discourages the pursuit of good ethics as the foundation of good business",
+"i": []
+}
+],
+"page": 29,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"business-ethics"
+]
+}
+]
+},
+{
+"code": "2.4",
+"title": "Ethical Language: Meta-ethics",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "meta-ethics",
+"statements": [
+{
+"id": "2.4.1",
+"short": "Meta-ethical theories",
+"text": "Meta-ethical theories: naturalism; intuitionism; emotivism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "naturalism",
+"i": [
+"what it is (the belief that values can be defined in terms of some natural property in the world) and its application to absolutism"
+]
+},
+{
+"k": "b",
+"t": "intuitionism",
+"i": [
+"what it is (the belief that basic moral truths are indefinable but self-evident) and its application to the term good"
+]
+},
+{
+"k": "c",
+"t": "emotivism",
+"i": [
+"what it is (the belief that ethical terms evince approval or disapproval) and its application to relativism"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether or not what is meant by the word ‘good’ is the defining question in the study of ethics",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not ethical terms such as good, bad, right and wrong: have an objective factual basis that makes them true or false in describing something reflect only what is in the mind of the person using such terms can be said to be meaningful or meaningless",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not, from a common sense approach, people just know within themselves what is good, bad, right and wrong",
+"i": []
+}
+],
+"page": 30,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"meta-ethics"
+]
+}
+]
+},
+{
+"code": "2.5",
+"title": "Significant Ideas",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "conscience",
+"statements": [
+{
+"id": "2.5.1",
+"short": "Conscience",
+"text": "Conscience: Aquinas’ theological approach; Freud’s psychological approach",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Aquinas’ theological approach",
+"i": [
+"details of this approach, including: ratio (reason placed in every person as a result of being created in the image of God) synderesis (inner principle directing a person towards good and away from evil) conscientia (a person’s reason making moral judgements). vincible ignorance (lack of knowledge for which a person is responsible) invincible ignorance (lack of knowledge for which a person is not responsible)"
+]
+},
+{
+"k": "b",
+"t": "Freud’s psychological approach",
+"i": [
+"details of this approach, including: psychosexual development (early childhood awareness of libido) id (instinctive impulses that seek satisfaction in pleasure) ego (mediates between the id and the demands of social interaction) super-ego (contradicts the id and working on internalised ideals from parents and society tries to make the ego behave morally)"
+]
+},
+{
+"k": "c",
+"t": "Discuss: comparison between Aquinas and Freud: on the concept of guilt on the presence or absence of God within the workings of the conscience and super-ego on the process of moral decision-making",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether conscience is linked to, or separate from, reason and the unconscious mind",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether conscience exists at all or is instead an umbrella term covering various factors involved in moral decision-making, such as culture, environment, genetic predisposition and education",
+"i": []
+}
+],
+"page": 31,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"conscience"
+]
+}
+]
+},
+{
+"code": "2.6",
+"title": "Developments in Ethical Thought",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Religion and ethics",
+"theme": 2,
+"aLevelOnly": true,
+"topic": "sexual-ethics",
+"statements": [
+{
+"id": "2.6.1",
+"short": "Sexual Ethics",
+"text": "Sexual Ethics: consideration of the following areas of sexual ethics: premarital and extramarital sex; homosexuality; the influence of developments in religious beliefs and practices on debates about the morality, legality and tolerability of these areas of sexual ethics; application of the following theories to these areas of sexual ethics: natural law; situation ethics; Kantian ethics; utilitarianism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "consideration of the following areas of sexual ethics: premarital and extramarital sex; homosexuality",
+"i": []
+},
+{
+"k": "b",
+"t": "the influence of developments in religious beliefs and practices on debates about the morality, legality and tolerability of these areas of sexual ethics",
+"i": [
+"traditional religious beliefs and practices (from any religious perspectives) regarding these areas of sexual ethics",
+"how these beliefs and practices have changed over time, including: key teachings influencing these beliefs and practices the ideas of religious figures and institutions",
+"the impact of secularism on these areas of sexual ethics"
+]
+},
+{
+"k": "c",
+"t": "application of the following theories to these areas of sexual ethics: natural law; situation ethics; Kantian ethics; utilitarianism",
+"i": [
+"how these theories might be used to make moral decisions in these areas of sexual ethics",
+"issues raised in the application of these theories"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether or not religious beliefs and practices concerning sex and relationships have a continuing role in the area of sexual ethics",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether choices in the area of sexual behaviour should be entirely private and personal, or whether they should be subject to societal norms and legislation",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether normative theories are useful in what they might say about sexual ethics",
+"i": []
+}
+],
+"page": 32,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"sexual-ethics"
+]
+}
+]
+},
+{
+"code": "3.1",
+"title": "Insight",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": false,
+"topic": "augustine-human-nature",
+"statements": [
+{
+"id": "3.1.1",
+"short": "Augustine’s Teaching on Human Nature",
+"text": "Augustine’s Teaching on Human Nature: Human relationships pre- and post-Fall; Original Sin and its effects on the will and human societies; God’s grace",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Human relationships pre- and post-Fall",
+"i": [
+"Augustine’s interpretation of Genesis 3 (the Fall) including: the state of perfection before the Fall and Adam and Eve’s relationship as friends lust and selfish desires after the Fall"
+]
+},
+{
+"k": "b",
+"t": "Original Sin and its effects on the will and human societies",
+"i": [
+"Augustine’s teaching that Original Sin is passed on through sexual intercourse and is the cause of: human selfishness and lack of free will lack of stability and corruption in all human societies"
+]
+},
+{
+"k": "c",
+"t": "God’s grace",
+"i": [
+"Augustine’s teaching that only God’s grace, his generous love, can overcome sin and the rebellious will to achieve the greatest good (summum bonum)"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether or not Augustine’s teaching on a historical Fall and Original Sin is wrong",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not Augustine is right that sin means that humans can never be morally good",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not Augustine’s view of human nature is pessimistic or optimistic",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: whether or not there is a distinctive human nature",
+"i": []
+}
+],
+"page": 35,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"augustine-human-nature"
+]
+},
+{
+"id": "3.1.2",
+"short": "Death and the Afterlife",
+"text": "Death and the Afterlife: Christian teaching on: heaven; hell; purgatory; election",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Christian teaching on: heaven; hell; purgatory; election",
+"i": [
+"different interpretions of heaven, hell and purgatory, including: heaven, hell and purgatory are actual places where a person may go after death and experience physical and emotional happiness, punishment or purification heaven, hell and purgatory are not places but spiritual states that a person experiences as part of their spiritual journey after death heaven, hell and purgatory are symbols of a person’s spiritual and moral life on Earth and not places or states after death",
+"different Christian views of who will be saved, including: limited election (that only a few Christians will be saved) unlimited election (that all people are called to salvation but not all are saved) universalist belief (that all people will be saved)",
+"the above to be studied with reference to the key ideas in Jesus’ parable on Final Judgement, ‘The Sheep and the Goats’ (Matthew 25:31–46)"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not God’s judgement takes place immediately after death or at the end of time",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not hell and heaven are eternal",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not heaven is the transformation and perfection of the whole of creation",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not purgatory is a state through which everyone goes",
+"i": []
+}
+],
+"page": 36,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"death-and-the-afterlife"
+]
+}
+]
+},
+{
+"code": "3.2",
+"title": "Foundations",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": false,
+"topic": "knowledge-of-gods-existence",
+"statements": [
+{
+"id": "3.2.1",
+"short": "Knowledge of God’s Existence",
+"text": "Knowledge of God’s Existence: Natural knowledge of God’s existence: as an innate human sense of the divine; as seen in the order of creation; Revealed knowledge of God’s existence: through faith and God’s grace; revealed knowledge of God in Jesus Christ",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Natural knowledge of God’s existence: as an innate human sense of the divine; as seen in the order of creation",
+"i": [
+"as all humans are made in God’s image they have an inbuilt capacity and desire to know God, including: human openness to beauty and goodness as aspects of God human intellectual ability to reflect on and recognise God’s existence",
+"what can be known of God can be seen in the apparent design and purpose of nature"
+]
+},
+{
+"k": "b",
+"t": "Revealed knowledge of God’s existence: through faith and God’s grace; revealed knowledge of God in Jesus Christ",
+"i": [
+"as humans are sinful and have finite minds, natural knowledge is not sufficient to gain full knowledge of God; knowledge of God is possible through: faith grace as God’s gift of knowledge of himself through the Holy Spirit",
+"full and perfect knowledge of God is revealed in the person of Jesus Christ and through: the life of the Church the Bible"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether or not God can be known through reason alone",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not faith is sufficient reason for belief in God’s existence",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the Fall has completely removed all natural human knowledge of God",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not natural knowledge of God is the same as revealed knowledge of God",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: whether or not belief in God’s existence is sufficient to put one’s trust in him",
+"i": []
+}
+],
+"page": 37,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"knowledge-of-gods-existence"
+]
+},
+{
+"id": "3.2.2",
+"short": "The person of Jesus Christ",
+"text": "The person of Jesus Christ: Jesus Christ’s authority as: the Son of God; a teacher of wisdom; a liberator",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Jesus Christ’s authority as: the Son of God; a teacher of wisdom; a liberator",
+"i": [
+"Jesus’ divinity as expressed in his: knowledge of God miracles resurrection With reference to Mark 6:47–52 and John 9:1–41",
+"Jesus’ moral teaching on: repentance and forgiveness inner purity and moral motivation With reference to Matthew 5:17–48 and Luke 15:11–32",
+"Jesus’ role as liberator of the marginalised and the poor, as expressed in his: challenge to political authority challenge to religious authority With reference to Mark 5:24–34 and Luke 10:25–37"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Jesus was only a teacher of wisdom",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not Jesus was more than a political liberator",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not Jesus’ relationship with God was very special or truly unique",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not Jesus thought he was divine",
+"i": []
+}
+],
+"page": 38,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"person-of-jesus-christ"
+]
+}
+]
+},
+{
+"code": "3.3",
+"title": "Living",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": false,
+"topic": "christian-moral-principles",
+"statements": [
+{
+"id": "3.3.1",
+"short": "Christian moral principles",
+"text": "Christian moral principles: The diversity of Christian moral reasoning and practices and sources of ethics, including: the Bible as the only authority for Christian ethical practices; Bible, Church and reason as the sources of Christian ethical practices; love (agape) as the only Christian ethical principle which governs Christian practices",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The diversity of Christian moral reasoning and practices and sources of ethics, including: the Bible as the only authority for Christian ethical practices; Bible, Church and reason as the sources of Christian ethical practices; love (agape) as the only Christian ethical principle which governs Christian practices",
+"i": [
+"as the Bible reveals God’s will, then only biblical ethical commands must be followed",
+"Christian ethics must be a combination of biblical teaching, Church teaching and human reason",
+"Jesus’ only command was to love and that human reason must decide how best to apply this"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Christian ethics are distinctive",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not Christian ethics are personal or communal",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not the principle of love is sufficient to live a good life",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the Bible is a comprehensive moral guide",
+"i": []
+}
+],
+"page": 39,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"christian-moral-principles"
+]
+},
+{
+"id": "3.3.2",
+"short": "Christian moral action",
+"text": "Christian moral action: The teaching and example of Dietrich Bonhoeffer on: duty to God and duty to the State; Church as community and source of spiritual discipline; the cost of discipleship",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The teaching and example of Dietrich Bonhoeffer on: duty to God and duty to the State; Church as community and source of spiritual discipline; the cost of discipleship",
+"i": [
+"Bonhoeffer’s teaching on the relationship of Church and State including: obedience, leadership and doing God’s will justification of civil disobedience",
+"Bonhoeffer’s role in the Confessing Church and his own religious community at Finkenwalde",
+"Bonhoeffer’s teaching on ethics as action, including: ‘costly grace’ sacrifice and suffering solidarity"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Christians should practise civil disobedience",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not it is possible always to know God’s will",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not Bonhoeffer puts too much emphasis on suffering",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not Bonhoeffer’s theology has relevance today",
+"i": []
+}
+],
+"page": 40,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"christian-moral-action-bonhoeffer"
+]
+}
+]
+},
+{
+"code": "3.4",
+"title": "Development",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "religious-pluralism-and-theology",
+"statements": [
+{
+"id": "3.4.1",
+"short": "Religious pluralism and theology",
+"text": "Religious pluralism and theology: The teaching of contemporary Christian theology of religion on: exclusivism; inclusivism; pluralism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The teaching of contemporary Christian theology of religion on: exclusivism; inclusivism; pluralism",
+"i": [
+"the view that only Christianity fully offers the means of salvation",
+"the view that although Christianity is the normative means of salvation, ‘anonymous’ Christians may also receive salvation",
+"the view that there are many ways to salvation, of which Christianity is one path"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not if Christ is the ‘truth’ there can be any other means of salvation",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not a loving God would ultimately deny any human being salvation",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not all good people will be saved",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not theological pluralism undermines central Christian beliefs",
+"i": []
+}
+],
+"page": 41,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"religious-pluralism-and-theology"
+]
+},
+{
+"id": "3.4.2",
+"short": "Religious pluralism and society",
+"text": "Religious pluralism and society: the development of contemporary multi-faith societies; Christian responses to, including: responses of Christian communities to inter-faith dialogue; the scriptural reasoning movement",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the development of contemporary multi-faith societies",
+"i": [
+"the reasons for this development, for example migration"
+]
+},
+{
+"k": "b",
+"t": "Christian responses to, including: responses of Christian communities to inter-faith dialogue; the scriptural reasoning movement",
+"i": [
+"how Christian communities have responded to the challenge of encounters with other faiths, for example: Catholic Church: Redemptoris Missio 55–57 Church of England: Sharing the Gospel of Salvation",
+"its methods and aims",
+"how the mutual study and interpretation of different religions’ sacred literature can help understanding of different and conflicting religious truth claims"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether or not inter-faith dialogue has contributed practically towards social cohesion",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not Christian communities should seek to convert people from other faiths",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not scriptural reasoning relativises religious beliefs",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not Christians should have a mission to those of no faith",
+"i": []
+}
+],
+"page": 42,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"religious-pluralism-and-society"
+]
+}
+]
+},
+{
+"code": "3.5",
+"title": "Society",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "gender-and-society",
+"statements": [
+{
+"id": "3.5.1",
+"short": "Gender and society",
+"text": "Gender and society: The effects of changing views of gender and gender roles on Christian thought and practice, including: Christian teaching on the roles of men and women in the family and society; Christian responses to contemporary secular views about the roles of men and women in the family and society",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The effects of changing views of gender and gender roles on Christian thought and practice, including: Christian teaching on the roles of men and women in the family and society; Christian responses to contemporary secular views about the roles of men and women in the family and society",
+"i": [
+"including reference to: Ephesians 5:22–33 Mulieris Dignitatem 18–19",
+"the ways in which Christians have adapted and challenged changing attitudes to family and gender, including issues of: motherhood/parenthood different types of family"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not official Christian teaching should resist current secular views of gender",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not secular views of gender equality have undermined Christian gender roles",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not motherhood is liberating or restricting",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not the idea of family is entirely culturally determined",
+"i": []
+}
+],
+"page": 43,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"gender-and-society"
+]
+},
+{
+"id": "3.5.2",
+"short": "Gender and theology",
+"text": "Gender and theology: The reinterpretation of God by feminist theologians, including: the teaching of Rosemary Radford Ruether and Mary Daly on gender and its implications for the Christian idea of God",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The reinterpretation of God by feminist theologians, including: the teaching of Rosemary Radford Ruether and Mary Daly on gender and its implications for the Christian idea of God",
+"i": [
+"Ruether’s discussion of the maleness of Christ and its implications for salvation including: Jesus’ challenge to the male warrior- messiah expectation God as the female wisdom principle Jesus as the incarnation of wisdom",
+"Daly’s claim that ‘if God is male then the male is God’ and its implications for Christianity, including: Christianity’s ‘Unholy Trinity’ of rape, genocide and war spirituality experienced through nature"
+]
+},
+{
+"k": "b",
+"t": "Discuss: a comparison of Ruether’s and Daly’s feminist theologies sexism and patriarchy in Christianity, as it has developed in the mainstream Churches whether Christianity can be changed or should be abandoned",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not Christianity is essentially sexist",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not a male saviour can save women",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not only women can develop a genuine spirituality",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not the Christian God can be presented in female terms",
+"i": []
+}
+],
+"page": 44,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"gender-and-theology"
+]
+}
+]
+},
+{
+"code": "3.6",
+"title": "Challenges",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in religious thought",
+"theme": 3,
+"aLevelOnly": true,
+"topic": "secularism",
+"statements": [
+{
+"id": "3.6.1",
+"short": "The Challenge of Secularism",
+"text": "The Challenge of Secularism: The rise of secularism and secularisation, and the views that: God is an illusion and the result of wish fulfilment; Christianity should play no part in public life",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The rise of secularism and secularisation, and the views that: God is an illusion and the result of wish fulfilment; Christianity should play no part in public life",
+"i": [
+"the views of Freud and Dawkins that society would be happier without Christianity as it is infantile, repressive and causes conflict",
+"the views of secular humanists that Christian belief is personal and should play no part in public life, including: education and schools government and the state"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not spiritual values are just human values",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not there is evidence that Christianity is a major cause of personal and social problems",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether secularism and secularisation are opportunities for Christianity to develop new ways of thinking and acting",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether Christianity is, or should be, a significant contributor to society’s culture and values",
+"i": []
+}
+],
+"page": 45,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"secularism"
+]
+},
+{
+"id": "3.6.2",
+"short": "Liberation Theology and Marx",
+"text": "Liberation Theology and Marx: The relationship of liberation theology and Marx, including: Marx’s teaching on alienation and exploitation; liberation theology’s use of Marx to analyse social sin; liberation theology’s teaching on the ‘preferential option for the poor’",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "The relationship of liberation theology and Marx, including: Marx’s teaching on alienation and exploitation; liberation theology’s use of Marx to analyse social sin; liberation theology’s teaching on the ‘preferential option for the poor’",
+"i": [
+"alienation occurs when humans are dehumanised and unable to live fulfilling lives",
+"exploitation occurs when humans are treated as objects and used as a means to an end",
+"liberation theology’s use of Marxist analysis to analyse the deeper or ‘structural’ causes of social sin that have resulted in poverty, violence and injustice, including: capitalism institutions (for example schools, churches, the state)",
+"the view that the Gospel demands that Christians must give priority to the poor and act in solidarity with them, including implications of this: placing right action (orthopraxis) before official Church teaching (orthodoxy)"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not Christian theology should engage with atheist secular ideologies",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether or not Christianity tackles social issues more effectively than than Marxism",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not liberation theology has engaged with Marxism fully enough",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not it is right for Christians to prioritise one group over another",
+"i": []
+}
+],
+"page": 46,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"liberation-theology-and-marx"
+]
+}
+]
+},
+{
+"code": "4.1",
+"title": "Foundations",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": false,
+"topic": "islam-prophecy-and-revelation",
+"statements": [
+{
+"id": "4.1.1",
+"short": "Prophecy and Revelation",
+"text": "Prophecy and Revelation: The Muslim view of prophecy (nubuwwa) and revelation (wahy); Key prophets of the Abrahamic tradition: Ibrahim (Abraham); Musa (Moses); Isa (Jesus); The Prophet Muhammad (pbuh)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The Muslim view of prophecy (nubuwwa) and revelation (wahy)",
+"i": [
+"the angel Jibril (Gabriel) as the medium of revelation",
+"the difference between a prophet (nabi) and a messenger (rasul)"
+]
+},
+{
+"k": "b",
+"t": "Key prophets of the Abrahamic tradition: Ibrahim (Abraham); Musa (Moses); Isa (Jesus); The Prophet Muhammad (pbuh)",
+"i": [
+"the study of these three prophets to include their significance in Muslim belief and practice as: carriers of revelation founding figures of Abrahamic religious traditions sources of moral example and inspiration for Muslims",
+"the significance of the Qur’an as the final revelation to humanity",
+"the status of the prophet Muhammad as ‘the seal of the prophets’ (khatam al-nabiyyin) in Qur’an 33:40",
+"the commemoration of the revelation of the Qur’an and the prophet Muhammad in everyday ritual and religious festivals"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the centrality and importance of belief in revelation and prophecy for Islam",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the relationship between the Islamic religious tradition and earlier Abrahamic faiths",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the roles of Muhammad as the final messenger to humanity, and the Qur’an as the foundational scripture of the Muslim community",
+"i": []
+}
+],
+"page": 49,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-prophecy-and-revelation"
+]
+},
+{
+"id": "4.1.2",
+"short": "Tradition",
+"text": "Tradition: Hadith and Sira as sources for the life of the Prophet Muhammad; The formation of the Sunni and Shi’a traditions, and their differing views on leadership and religious authority following the death of the prophet Muhammad",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Hadith and Sira as sources for the life of the Prophet Muhammad",
+"i": [
+"differences between Hadith and Sira in terms of composition and their approach to the transmission of prophetic reports",
+"the role of Hadith and Sira as sources of historical knowledge and religious wisdom",
+"Sahih al-Bukhari (Chapter 1) and Sira Ibn Hisham on the event of the first revelation to the Prophet Muhammad"
+]
+},
+{
+"k": "b",
+"t": "The formation of the Sunni and Shi’a traditions, and their differing views on leadership and religious authority following the death of the prophet Muhammad",
+"i": [
+"Shi’a tradition Shi’a accounts of the prophet’s designation of Ali as leader the infallible Imams as sources of wisdom and divine guidance the significance of revering the prophet’s family (ahl al-bayt)",
+"Sunni tradition Sunni accounts of Abu Bakr’s appointment through community consensus the early Muslim community (salaf) as sources of wisdom and transmission of prophetic guidance the significance of community consensus"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the significance of the prophet Muhammad’s life and death in the formation of the early Muslim community and different traditions within Islam",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how the different narratives of succession relate to and explain the the major differences between Sunnism and Shi’asm",
+"i": []
+}
+],
+"page": 50,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-tradition"
+]
+}
+]
+},
+{
+"code": "4.2",
+"title": "Insight",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": false,
+"topic": "islam-god-is-one",
+"statements": [
+{
+"id": "4.2.1",
+"short": "God is One",
+"text": "God is One: The existence and oneness of God, including: theological arguments in the Qur’an; interpretation of the anthropomorphic descriptions of God as in the Qur’an",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The existence and oneness of God, including: theological arguments in the Qur’an; interpretation of the anthropomorphic descriptions of God as in the Qur’an",
+"i": [
+"study to include: Qur’an 42:11 and 112:1–4 on divine transcendence the Kalam cosmological argument (3:190) and teleological argument (23:12–13) the argument that there cannot be two equally omnipotent powers (21:22)",
+"the approaches of: Mu’tazilism Ash’arism Hanbalism"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the significance of the belief in one God for Islam",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: evaluation of the arguments for the existence and oneness of God and the interpretations of descriptions of God in the Qur’an",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: a comparison and evaluation of the different interpretations of the anthropomorphic descriptions of God in the Qur’an",
+"i": []
+}
+],
+"page": 51,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-god-is-one"
+]
+},
+{
+"id": "4.2.2",
+"short": "Human Destiny",
+"text": "Human Destiny: Qur’anic teachings on the meaning of human existence; The afterlife; Divine will and human action",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Qur’anic teachings on the meaning of human existence",
+"i": [
+"the three main reasons for human existence given by the Qur’an: Adam’s creation and the knowledge of God worship of God moral tribulation"
+]
+},
+{
+"k": "b",
+"t": "The afterlife",
+"i": [
+"the reflection of divine justice and mercy in different phases of the afterlife: the Barzakh as the intermediary phase between death and resurrection the Day of Resurrection (yawm al-qiyama) heaven and hell as final destinations"
+]
+},
+{
+"k": "c",
+"t": "Divine will and human action",
+"i": [
+"two major theological approaches to the question of divine will and human action: Mu’tazilism Ash’arism",
+"Ghazali, discussion of divine will and human action in The Jerusalem Epistle, III (The Third Pillar of Faith) on human free will, divine justice and divine omnipotence"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the significance of the belief in the afterlife in the Islamic tradition",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the role of divine justice and mercy in Islamic eschatological teachings",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the strenths and weaknesses of different theological approaches to the idea of human free will and divine omnipotence in Islam",
+"i": []
+}
+],
+"page": 52,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-human-destiny"
+]
+}
+]
+},
+{
+"code": "4.3",
+"title": "Living",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": false,
+"topic": "islam-sharia",
+"statements": [
+{
+"id": "4.3.1",
+"short": "The Shari’a",
+"text": "The Shari’a: The Shari’a as an ideal; The Shari’a in practice, including: Islamic law (fiqh) as an interpretive effort (ijtihad); Ijtihad in practice",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The Shari’a as an ideal",
+"i": [
+"the meaning of ‘Shari’a’",
+"sources of Islamic law, including: scriptural (Qur’an, Sunna) non-scriptural (consensus of the community, analogical reasoning, custom)"
+]
+},
+{
+"k": "b",
+"t": "The Shari’a in practice, including: Islamic law (fiqh) as an interpretive effort (ijtihad); Ijtihad in practice",
+"i": [
+"the concept of ijtihad (human interpretative effort)",
+"the concepts of taqlid (following past scholarly authority) and ijtihad within the framework of the school of law (madhhab)",
+"the extension of the Qur’anic prohibition on alcohol to other drugs by means of analogical reasoning (qiyas)",
+"the Qur’anic prohibition on usury and banking institutions",
+"the role of scientific findings in the growing consensus on the prohibition on tobacco"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the centrality of the Shari’a and Islamic law in the daily practice of Muslims",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the difference between the Shari’a as an ideal and Islamic law in practice",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how the limits of human interpretation of the Shari’a may lead to tolerance of diversity within Muslim practice",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: Islamic law as an ongoing interpretive effort and its application to new problems in Muslim living",
+"i": []
+}
+],
+"page": 53,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-sharia"
+]
+},
+{
+"id": "4.3.2",
+"short": "Sufism",
+"text": "Sufism: Islamic spirituality; Sufism theory; practice",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Islamic spirituality",
+"i": [
+"the concept of ihsan (spiritual perfection) in the Gabriel hadith",
+"remembrance of God (dhikr)",
+"self-purification (tazkiyat al-nafs)"
+]
+},
+{
+"k": "b",
+"t": "Sufism theory; practice",
+"i": [
+"drunken Sufism: the concept of annihilation of the self (fana’) ecstatic utterances (shatahat)",
+"sober Sufism: the concept of persistence of self (baqa’) the description of spiritual states and stations",
+"the concept of ‘friendship of God’ (wilaya)",
+"the Sufi master-disciple relationship",
+"the Sufi path (tariqa)",
+"the spiritual journey according to Jalal al-Din al-Rumi’s Mathnavi/Masnavi, ‘Song of the Reed’"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the significance of spiritual perfection in the Islamic tradition",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the relationship between Sufism and the wider Islamic tradition",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the centrality of the idea of spiritual training in the Sufi tradition and the importance of the Sufi master",
+"i": []
+}
+],
+"page": 54,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"islam-sufism"
+]
+}
+]
+},
+{
+"code": "4.4",
+"title": "Development",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "islam-science-and-philosophy",
+"statements": [
+{
+"id": "4.4.1",
+"short": "Science and Philosophy",
+"text": "Science and Philosophy: the Islamic contribution to science; a comparison of the views of al-Ghazali and Ibn Rushd (Averroes) on the adoption of science and philosophy",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the Islamic contribution to science",
+"i": [
+"the Qur’an’s encouragement of scientific enquiry",
+"instances of contribution to science in the medieval period, for example in the areas of medicine, mathematics and astronomy"
+]
+},
+{
+"k": "b",
+"t": "a comparison of the views of al-Ghazali and Ibn Rushd (Averroes) on the adoption of science and philosophy",
+"i": [
+"study of Ghazali to include: Ghazali’s two crises and salvation through Sufism and religious experience assessment of the philosophers in al-Munqidh min al-Dalal (Deliverance from Error), III.2",
+"study of Ibn Rushd’s defence of Philosophy: argument for the necessity of philosophy according to the Shari’a refutation of Ghazali’s attack on philosophers three levels of religious knowledge (rhetorical, dialectical, demonstrative)"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the role of scientific learning in the medieval period and its contributions to modern science",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: religious arguments encouraging the study of science and philosophy",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the impact of science and philosophy on religious thought in Islam",
+"i": []
+}
+],
+"page": 55,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-science-and-philosophy"
+]
+},
+{
+"id": "4.4.2",
+"short": "Gender Equality",
+"text": "Gender Equality: spiritual equality of the genders according to the Shari’a and early Muslim tradition; Islamic law and cultural norms in relation to gender, including: traditional views; modern feminism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "spiritual equality of the genders according to the Shari’a and early Muslim tradition",
+"i": [
+"the Qur’anic view that men and women are spiritually equal",
+"the importance of women in early Islam"
+]
+},
+{
+"k": "b",
+"t": "Islamic law and cultural norms in relation to gender, including: traditional views; modern feminism",
+"i": [
+"the impact of different traditional cultural norms on religious practice, with respect to: family law the laws of modesty (awra)",
+"study to include the impact of feminism on: new feminist readings of the Qur’an different attitudes towards the hijab"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether or not there is gender equality in the Islamic tradition",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the degree to which Islamic practice is influenced by local cultural norms",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: evaluation of the new feminist interpretations of the Qur’an",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether the Muslim veil is a symbol of oppression or resistance",
+"i": []
+}
+],
+"page": 56,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-gender-equality"
+]
+}
+]
+},
+{
+"code": "4.5",
+"title": "Society",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "islam-tolerance",
+"statements": [
+{
+"id": "4.5.1",
+"short": "Tolerance",
+"text": "Tolerance: tolerance of non- Muslims according to the Qur’an; religious freedom in Muslim society: non-Muslim minorities; apostasy",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "tolerance of non- Muslims according to the Qur’an",
+"i": [
+"the idea of Islam as the final religion in Qur’an 3:19 Qur’an 2:256 on religious freedom the concept of ‘people of the Book’ (ahl al-kitab)"
+]
+},
+{
+"k": "b",
+"t": "religious freedom in Muslim society: non-Muslim minorities; apostasy",
+"i": [
+"the contract of dhimma in classical Islamic law the treatment of religious minorities in medieval Muslim society non-Muslim minorities and the concept of citizenship in modern Muslim states Ghazali’s Faysal al-tafriqa on the definition of apostasy according to Islamic law anti-apostasy laws in Islam and their contemporary interpretation"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the Islamic view of other religious traditions",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: Muslim tolerance towards non-Muslims in theory and in practice",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the impact of modernisation on traditional Muslim approaches to interreligious tolerance",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: comparison of traditional and contemporary Muslim views on apostasy",
+"i": []
+}
+],
+"page": 57,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-tolerance"
+]
+},
+{
+"id": "4.5.2",
+"short": "Justice and Liberation",
+"text": "Justice and Liberation: justice and liberation in the Qur’an and Sunna:; justice in Islamic law and ethics:; contemporary approaches to social liberation in Islam: Ali Shari’ati; Abdal Hakim Murad",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "justice and liberation in the Qur’an and Sunna:",
+"i": [
+"the commandment to uphold justice and perform al-amr bil-ma’ruf wal-nahy ‘an al-munkar (enjoining good and forbidding wrong)",
+"the commandment to perform lesser and greater Jihad",
+"the importance of mercy in the conduct of the Prophet Muhammad and early Muslims"
+]
+},
+{
+"k": "b",
+"t": "justice in Islamic law and ethics:",
+"i": [
+"qisas (retribution) and diya (restitution) in Islamic criminal law",
+"the concept of public interest (maslaha) in Islamic legal theory",
+"‘enjoining good and forbidding wrong’ as a communal responsibility (fard kifaya); the protection of individual rights in its enforcement"
+]
+},
+{
+"k": "c",
+"t": "contemporary approaches to social liberation in Islam: Ali Shari’ati; Abdal Hakim Murad",
+"i": [
+"influence of Marxist ideas; criticism of Sunnism and apolitical Shi’asm; involvement in the Iranian Revolition",
+"traditionalist Sufi approach; criticism of Islamist revivalism; call for return to ‘activism within’"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the role of justice, liberation and mercy in foundational Islamic teachings",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the ways in which individual rights and public interest are balanced in Islamic law and ethics",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: different contemporary Muslim views on the struggle for justice and liberation",
+"i": []
+}
+],
+"page": 58,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-justice-and-liberation"
+]
+}
+]
+},
+{
+"code": "4.6",
+"title": "Challenges",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Islamic thought",
+"theme": 4,
+"aLevelOnly": true,
+"topic": "islam-and-the-state",
+"statements": [
+{
+"id": "4.6.1",
+"short": "Islam and the State",
+"text": "Islam and the State: religion and the state in pre-modern Islam; secularisation and the state in modern Islam",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "religion and the state in pre-modern Islam",
+"i": [
+"Sunnism: the contractual nature of the state, the complimentary roles of the ruler and the Ulama",
+"Shi’asm: the Shi’a Imam as supreme authority, the role of the Ulama in the absence of the Imam"
+]
+},
+{
+"k": "b",
+"t": "secularisation and the state in modern Islam",
+"i": [
+"the identification of secularism with modernisation and social progress",
+"the adoption of Western legal codes in modern Muslim states",
+"opposition to secularisation in the Muslim world the identification of secularism with Western imperialism and moral decline the status of the Shari’a in modern Muslim states"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the degree to which state and religion are united according to the views of pre-modern Sunnism and Shi’asm",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: different reactions to secularism in the Muslim world",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the status of religion in the modern Muslim nation-state",
+"i": []
+}
+],
+"page": 59,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-and-the-state"
+]
+},
+{
+"id": "4.6.2",
+"short": "Islam in Europe",
+"text": "Islam in Europe: Islamic teachings on life as a religious minority; integration",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Islamic teachings on life as a religious minority",
+"i": [
+"migration: the concept of hijra (migration for religious freedom)",
+"religious conversion: the concept of da’wa (mission) in Islam",
+"consequences of practicing the Shari’a: respecting the ‘law of the land’ and the concept of ‘minority jurisprudence’"
+]
+},
+{
+"k": "b",
+"t": "integration",
+"i": [
+"multiculturalism and Muslim efforts to form a European Muslim identity ‘European Islam’ Mustafa Ceric’s Islam: A Declaration of European Muslims opponents to multiculturalism; the post- 9/11 era and the spread of Islamophobia in Europe"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the degree to which Islam sanctions life as a religious minority in non-Muslim lands",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the challenges to tolerance and peaceful coexistence between Muslim minorities and the majority non-Muslim population",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: different views on the integration of Muslim communities in European society",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the impact of 9/11 and its aftermath on perceptions of Islam in Europe",
+"i": []
+}
+],
+"page": 60,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"islam-in-europe"
+]
+}
+]
+},
+{
+"code": "5.1",
+"title": "Foundations",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": false,
+"topic": "judaism-oral-and-written-law",
+"statements": [
+{
+"id": "5.1.1",
+"short": "Jewish Oral and Written Law",
+"text": "Jewish Oral and Written Law: Introduction to Jewish oral and written sources; The Babylonian Talmud; Pirkei Avot chapter 1",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Introduction to Jewish oral and written sources",
+"i": [
+"Torah/Tanakh",
+"Talmud (mishnah and gemara)",
+"order of transmission of the oral tradition"
+]
+},
+{
+"k": "b",
+"t": "The Babylonian Talmud",
+"i": [
+"origins and transmission of the Babylonian Talmud",
+"the development of halakhah, including Shulkhan Arukh; the importance of the oral and written Torah for Jewish belief and life today"
+]
+},
+{
+"k": "c",
+"t": "Pirkei Avot chapter 1",
+"i": [
+"order and authority of oral transmission",
+"law and ethical principles within the text",
+"the nature and interpretation of Torah as shown through Pirkei Avot chapter 1"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the authority of written texts as the word of G-d and challenges to this claim",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the oral Torah as divine revelation and challenges to this claim",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: diversity of approach in Orthodox and Progressive communities to oral and written law",
+"i": []
+}
+],
+"page": 63,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-oral-and-written-law"
+]
+},
+{
+"id": "5.1.2",
+"short": "Covenant in the Torah",
+"text": "Covenant in the Torah: The Abrahamic Covenant (Genesis 12:1–3, 7; 15:1–21; 17:1–21); The Mosaic Covenant (Exodus 19:1–20:20)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The Abrahamic Covenant (Genesis 12:1–3, 7; 15:1–21; 17:1–21)",
+"i": [
+"the theme of land",
+"the theme of the Jews as a chosen people",
+"the form of covenants, for example comparison to Ancient Near Eastern parity and suzerainty treaties, speakers, requirements, witnesses, curses and blessings",
+"the sign of covenants, for example circumcision, ‘cutting of the covenant’",
+"exegesis; contemporary views as to the date, authorship and theological purpose of the text"
+]
+},
+{
+"k": "b",
+"t": "The Mosaic Covenant (Exodus 19:1–20:20)",
+"i": [
+"the theme of land",
+"the theme of the Jews as a chosen people",
+"the theme of the law",
+"the form of covenants, for example comparison to Ancient Near Eastern parity and suzerainty treaties, speakers, requirements, witnesses, curses and blessings",
+"the sign of covenants, for example sprinkling of blood, Law",
+"exegesis; contemporary views as to the date, authorship and theological purpose of the text"
+]
+},
+{
+"k": "c",
+"t": "Discuss: how the idea of covenant: is a particularly Jewish concept that has developed over the studied texts shows a developing relationship between G-d and the Jews",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how key themes within covenant are central to Jewish thought",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how contemporary scholarship views and understands the narrative text",
+"i": []
+}
+],
+"page": 64,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-covenant-in-the-torah"
+]
+}
+]
+},
+{
+"code": "5.2",
+"title": "Insight",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": false,
+"topic": "judaism-maimonides",
+"statements": [
+{
+"id": "5.2.1",
+"short": "Maimonides: Jewish Theologian and Philosopher",
+"text": "Maimonides: Jewish Theologian and Philosopher: Maimonides’ 13 Principles of Faith (Commentary on the Mishnah, Sanhedrin 10): Principles 1–5 (Conception of G-d); Principles 6–9 (Revelation); Principles 10–13 (G-d’s relationship with man)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Maimonides’ 13 Principles of Faith (Commentary on the Mishnah, Sanhedrin 10): Principles 1–5 (Conception of G-d); Principles 6–9 (Revelation); Principles 10–13 (G-d’s relationship with man)",
+"i": [
+"existence of G-d, G-d’s unity, incorporeality, eternity and the worship alone of G-d",
+"prophecy, Moses, Torah, immutability of Torah",
+"G-d’s knowledge of man, reward and punishment, messiah and resurrection of the dead",
+"for each of the 13 Principles of Faith learners should study: how these are rooted in the history of Biblical Judaism how they are developed in the thinking of Maimonides how they are developed by living Judaism"
+]
+},
+{
+"k": "b",
+"t": "Discuss: how the beliefs, teachings and ideas about the nature and existence of God are shown within the teachings of Maimonides",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: how beliefs, teachings and ideas about the self, death and afterlife are shown within the teachings of Maimonides",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how the 13 Principles were viewed by the contemporaries of Maimonides",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how the 13 Principles are viewed today by Orthodox and Progressive communities",
+"i": []
+}
+],
+"page": 65,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-maimonides"
+]
+},
+{
+"id": "5.2.2",
+"short": "Suffering and hope",
+"text": "Suffering and hope: Suffering (a study of Job 1–4, 38 and 42); Messianic Hope",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Suffering (a study of Job 1–4, 38 and 42)",
+"i": [
+"apparent hiddenness of G-d, nature of evil and suffering and concepts of morality presented within the book",
+"suffering as punishment",
+"undeserved suffering",
+"individual suffering: propensity of wickedness and suffering of the righteous"
+]
+},
+{
+"k": "b",
+"t": "Messianic Hope",
+"i": [
+"the nature and role of messiah and messianic hope",
+"the messiah in the Hebrew Bible (for example Micah 4)",
+"messiah in the teachings of Maimonides",
+"present-day Jewish positions on the messiah"
+]
+},
+{
+"k": "c",
+"t": "Discuss: how faith and trust in G-d is required to deal with the presence of suffering in the world",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the messianic hope and how this answers, or not, the question of suffering",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the contrast between the way in which Messianic hope is understood and interpreted by Orthodox and Progressive Jewish groups today",
+"i": []
+}
+],
+"page": 66,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-suffering-and-hope"
+]
+}
+]
+},
+{
+"code": "5.3",
+"title": "Living",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": false,
+"topic": "judaism-halakhah",
+"statements": [
+{
+"id": "5.3.1",
+"short": "Halakhah",
+"text": "Halakhah: Halakhah in relation to food, including: kashrut (general); meat, dairy, parve; shehitah; Halakhah in relation to business ethics, including: loans; deception; Halakhah in relation to sex, including: sex as mitzvoth; niddah; ‘prohibited’ sexual acts or relations",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Halakhah in relation to food, including: kashrut (general); meat, dairy, parve; shehitah",
+"i": [
+"scriptural origins and rationales for observance, for example holiness and self-discipline",
+"origins and development of practice, the ‘kosher kitchen’",
+"origins and development of practice, shohet and prohibition of trefah"
+]
+},
+{
+"k": "b",
+"t": "Halakhah in relation to business ethics, including: loans; deception",
+"i": [
+"origins and development of thought, charging of interest and usury",
+"verbal deception, monetary deception, accuracy in weights/measures, contemporary applications"
+]
+},
+{
+"k": "c",
+"t": "Halakhah in relation to sex, including: sex as mitzvoth; niddah; ‘prohibited’ sexual acts or relations",
+"i": [
+"sex within marriage, sex for procreation, sex as an act of pleasure",
+"origins and observance of practice including use of mikveh",
+"acts and relations that could be considered controversial or prohibited, including same-sex relationships"
+]
+},
+{
+"k": "d",
+"t": "Discuss: how halakhah has shaped the expression of Jewish religious identity",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the diversity of ethics and practice in the living community through a study of orthodox and progressive approaches to halakhah in relation to food, business ethics and sex",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the relevance of halakhah for the twenty-first century",
+"i": []
+}
+],
+"page": 67,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-halakhah"
+]
+},
+{
+"id": "5.3.2",
+"short": "Conversion",
+"text": "Conversion: The process of conversion to Judaism as outlined within the Shulkhan Arukh; Responses within modern Judaism to conversion",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "The process of conversion to Judaism as outlined within the Shulkhan Arukh",
+"i": [
+"circumcision",
+"questions to proselyte",
+"mikveh",
+"the differences and similarities between the male and female conversion processes"
+]
+},
+{
+"k": "b",
+"t": "Responses within modern Judaism to conversion",
+"i": [
+"patrilineal descent and ‘Jewishness’",
+"conversion and halakhah",
+"orthodox and progressive approaches to conversion"
+]
+},
+{
+"k": "c",
+"t": "Discuss: how Judaism can be seen as a non-missionising religion",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the diversity of practice in the living community through a study of orthodox and progressive approaches to conversion",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how conversion for a proselyte will shape and express religious identity",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the role of the community of believers in the conversion process",
+"i": []
+}
+],
+"page": 68,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"judaism-conversion"
+]
+}
+]
+},
+{
+"code": "5.4",
+"title": "Development",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": true,
+"topic": "judaism-haskalah-and-emancipation",
+"statements": [
+{
+"id": "5.4.1",
+"short": "The Jewish Haskalah and Jewish Emancipation",
+"text": "The Jewish Haskalah and Jewish Emancipation: the European enlightenment and the Jewish Haskalah, including: the origins of Haskalah: Moses Mendelssohn; the development of Haskalah; emancipation (Jews as citizens)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the European enlightenment and the Jewish Haskalah, including: the origins of Haskalah: Moses Mendelssohn; the development of Haskalah; emancipation (Jews as citizens)",
+"i": [
+"existence of G-d, truth and reason, defence of the Jewish religion, revealed Law, modernisation of Jewish life (i.e. translation, the Biur)",
+"Maskilim",
+"the creation of secular Jewish culture, emphasis on Jewish history and Jewish identity rather than religion",
+"the civil liberties and development of European Jewish-Christian relations that came with emancipation",
+"the impact of emancipation on Jewish communities",
+"the development of Jewish self-consciousness",
+"the development of Reform and Progressive Judaism"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the extent to which Mendelssohn and the Haskalah transformed Jewish life and thought",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: the challenge posed by the development of science and rational thought for the existence of G-d and the Jewish way of life",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: Jewish Haskalah in the context of European Christian enlightenment",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the development of pluralism and diversity within Judaism",
+"i": []
+}
+],
+"page": 69,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-haskalah-and-emancipation"
+]
+},
+{
+"id": "5.4.2",
+"short": "Zionism",
+"text": "Zionism: Political Zionism (Theodor Herzl); Cultural Zionism (Asher Ginzberg/Ahad Ha’am); Modern Zionism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Political Zionism (Theodor Herzl)",
+"i": [
+"key moments in the life and work of Herzl: World Zionist organisation, philosophy for a homeland, diplomatic negotiations, visit to the ‘Holy land’, Uganda programme"
+]
+},
+{
+"k": "b",
+"t": "Cultural Zionism (Asher Ginzberg/Ahad Ha’am)",
+"i": [
+"key moments in the life and work of Ginzberg: visits to the ‘Holy Land’, the call for the establishment of a permanent and authoritative centre for Jewish value, spirit and ethics, reviving Hebrew and Jewish culture"
+]
+},
+{
+"k": "c",
+"t": "Modern Zionism",
+"i": [
+"development of different Zionistic movements and schools of thought; Revisionist, Labour, Liberal",
+"Orthodox and Progressive Jewish responses to Zionism",
+"Jewish opposition to Zionism, for example Haredi, Neturei Karta",
+"non-Jewish support for, and opposition to, Zionism"
+]
+},
+{
+"k": "d",
+"t": "Discuss: how the continuing conflicts within, and towards, the Zionist movements have impacted upon Jewish identity and societal relations",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: if Zionism has done more damage than good",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: if Zionism is a ‘solution’ to anti-Semitism, and whether or not anti-Zionism is merely anti-Semitism",
+"i": []
+}
+],
+"page": 70,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-zionism"
+]
+}
+]
+},
+{
+"code": "5.5",
+"title": "Society",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": true,
+"topic": "judaism-israel-and-the-promised-land",
+"statements": [
+{
+"id": "5.5.1",
+"short": "State of Israel and the Biblical Promised Land",
+"text": "State of Israel and the Biblical Promised Land: the significance of the concept of the Land of Israel for Judaism; the State of Israel; differences between the Promised Land and the State of Israel",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the significance of the concept of the Land of Israel for Judaism",
+"i": [
+"the historical and covenantal context as the ‘Promised Land’",
+"the historical exile of Israel to Babylon in the sixth century BCE and the return to the Promised Land",
+"the dispersion of the Jewish people between 70 CE and 1948",
+"Zionism and the ‘Land’",
+"concepts related to the Land; stewardship, shemittah, the Year of Jubilees, the establishment of kibbutzim"
+]
+},
+{
+"k": "b",
+"t": "the State of Israel",
+"i": [
+"details of the creation and development of modern Israel, including the significance of: 1945–1948: Jewish-British conflict in Palestine, UN plan for partition 1948: Declaration of the State of Israel – Ben- Gurion, Scroll of Independence, the following migration of Jews into the State, Zionism conflict – Six Day War, Yom Kippur War, Palestinian intifada, recent conflict and political tensions"
+]
+},
+{
+"k": "c",
+"t": "differences between the Promised Land and the State of Israel",
+"i": [
+"religious and political responses to the present day State of Israel e.g Neturei Karta and Gush Emunim, Orthodox and Progressive views",
+"differences in the boundaries of the land"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the Land as a central tenant of Jewish thought from Biblical times onwards",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: tensions surrounding the establishment of a Jewish homeland",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: different viewpoints within Judaism, and within wider society, towards the importance and significance of the Land",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: the claims of Israelis’ and Palestinians’ regarding both the Land and the creation of a Jewish State",
+"i": []
+}
+],
+"page": 71,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-israel-and-the-promised-land"
+]
+},
+{
+"id": "5.5.2",
+"short": "Rethinking Women: Jewish Feminism",
+"text": "Rethinking Women: Jewish Feminism: an introduction to Jewish Feminism; rethinking women within Torah; rethinking women in marriage",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "an introduction to Jewish Feminism",
+"i": [
+"the rationale behind the development of Jewish feminism and Jewish feminist theology",
+"Orthodox and Progressive responses to feminism and women in leading roles in Judaism"
+]
+},
+{
+"k": "b",
+"t": "rethinking women within Torah",
+"i": [
+"to be studied with reference to Judith Plaskow, including: reshaping Jewish memory (Torah) to reclaim the Torah for women the discussion surrounding Sinai and the covenant"
+]
+},
+{
+"k": "c",
+"t": "rethinking women in marriage",
+"i": [
+"to be studied with reference to Rachel Adler, including: the nature of traditional Jewish marriage; agunah, notion of acquisition Adler’s Lovers Covenant or Brit Ahuvim; rethinking marriage as partnership, dissolving the Brit Ahuvim, the reconstruction and reconfiguration of the marriage tradition"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the responses, and tensions, within Judaism to changing views of gender",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the responses, and tensions, within Judaism to Jewish and secular forms of feminism",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the impact of Jewish feminism on Jewish and secular society",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: orthodox and Progressive responses to ‘rethinking’ women in Torah",
+"i": []
+},
+{
+"k": "h",
+"t": "Discuss: orthodox and Progressive responses to ‘rethinking’ women in marriage",
+"i": []
+}
+],
+"page": 72,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-rethinking-women"
+]
+}
+]
+},
+{
+"code": "5.6",
+"title": "Challenges",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Jewish thought",
+"theme": 5,
+"aLevelOnly": true,
+"topic": "judaism-post-holocaust-theology",
+"statements": [
+{
+"id": "5.6.1",
+"short": "Post-Holocaust theology",
+"text": "Post-Holocaust theology: the responses of theologians and thinkers to the Holocaust, including: the Refutation or ‘Death’ of G-d (Richard Rubenstein); the 614th Commandment (Emile Fackenheim); Churban (Ignaz Maybaum); Hidden G-d (Hester Panim) (Eliezer Berkovitz)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the responses of theologians and thinkers to the Holocaust, including: the Refutation or ‘Death’ of G-d (Richard Rubenstein); the 614th Commandment (Emile Fackenheim); Churban (Ignaz Maybaum); Hidden G-d (Hester Panim) (Eliezer Berkovitz)",
+"i": [
+"G-d and the death camps",
+"doubt of G-d",
+"G-d as the Ultimate Nothing/Nothingness and G-d",
+"religious duty",
+"Jews forbidden to hand Hitler a posthumous victory",
+"role of Hitler",
+"Holocaust and Sacrifice",
+"G-d’s providential plan",
+"remnant",
+"free will",
+"Hidden G-d (Hester Panim)",
+"Holocaust as a human and historical event",
+"‘Job’ and the modern Jew"
+]
+},
+{
+"k": "b",
+"t": "Discuss: a comparison of the ways in which the listed scholars addressed the issues raised by the Holocaust",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: the challenges posed by the Holocaust for the traditional view of the G-d of classical theism",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the philosophical and ethical consequences of the Holocaust for understanding the role of G-d and man in the world",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the physical consequences on world Jewry of the Holocaust and the increase of anti-Semitism post-Holocaust",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: Orthodox and Progressive responses to the Holocaust",
+"i": []
+}
+],
+"page": 73,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-post-holocaust-theology"
+]
+},
+{
+"id": "5.6.2",
+"short": "Chagall: art as resistance",
+"text": "Chagall: art as resistance: life of Chagall; the art of Chagall as a depiction of Jewish life, Jewish persecution and Jewish resistance, as depicted in: The Fiddler (1913); The Praying Jew (The Rabbi of Vitebsk) (1914); Solitude (1933); White Crucifixion (1938)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "life of Chagall",
+"i": [
+"the Nazi campaign against ‘art’ classification of degenerate ‘art’ and fate of those classed as degenerate artists Chagall as a degenerate artist the Entartete Kunst exhibit (1937) the escape of Chagall from the Nazi regime"
+]
+},
+{
+"k": "b",
+"t": "the art of Chagall as a depiction of Jewish life, Jewish persecution and Jewish resistance, as depicted in: The Fiddler (1913); The Praying Jew (The Rabbi of Vitebsk) (1914); Solitude (1933); White Crucifixion (1938)",
+"i": [
+"symbol and metaphor alluding to the Jewish world of those living within the Pale of Settlement, including: Jewish–Christian relations Shtetl life Hasidic Judaism role of music",
+"the ritual of prayer within Judaism and how this is shown through the use of the Tallit and Tefillin",
+"symbol and metaphor alluding to destruction and sacrifice in Jewish history, including: sacrifice (white heifer) Shtetl life (violin) eternal hope (angel) destruction (smoke)",
+"symbol and metaphor alluding to Jewish persecution, including: Jewish identity of Jesus (for example loincloth as tallit) devastation of pogroms anti-Jewish violence and persecution of Jews"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the role of art as a form of Jewish resistance during the Nazi regime and in the post-war period",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the art of Chagall as an act of resistance to: Jewish life in the Pale of Settlement destruction and persecution of Jews under the Nazi regime classification as a degenerate artist",
+"i": []
+}
+],
+"page": 74,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"judaism-chagall"
+]
+}
+]
+},
+{
+"code": "6.1",
+"title": "Foundations",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": false,
+"topic": "buddhism-the-buddha",
+"statements": [
+{
+"id": "6.1.1",
+"short": "The Buddha",
+"text": "The Buddha: Siddhartha’s life; the Buddha’s intellectual context",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "Siddhartha’s life",
+"i": [
+"Key details of Siddhartha’s life story and their significance to Buddhists and Buddhism: birth and hedonistic upbringing the four passing sights renunciation asceticism enlightenment teaching career"
+]
+},
+{
+"k": "b",
+"t": "the Buddha’s intellectual context",
+"i": [
+"the influence of Brahmanism and Sramana movements, including Jainism: the importance of Brahmanism in the Buddha’s contemporary culture; his criticisms of the Brahmins and their ideas; his use and adaptation of Brahmin ideas the Buddha’s experience of Sramana movements and teachers; his use and adaptation of their ideas"
+]
+},
+{
+"k": "c",
+"t": "Discuss: how the example of Siddhartha might be used in teaching and practice, including illustration of the Middle Way",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the limitations of the Buddha as an example to Buddhists; the importance of self-reliance and the idea of ehipassiko/ehipaśyika (‘come and try’), not blind faith and devotion",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the ways in which the cultural context affects the development of ideas",
+"i": []
+}
+],
+"page": 77,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-the-buddha"
+]
+},
+{
+"id": "6.1.2",
+"short": "Taking Refuge",
+"text": "Taking Refuge: the Three Refuges/ Jewels: Buddha; Dhamma/Dharma; Sangha/Samgha",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the Three Refuges/ Jewels: Buddha; Dhamma/Dharma; Sangha/Samgha",
+"i": [
+"the significance of the Refuges for Buddhists and how Buddhists ‘take refuge’",
+"the different understandings of Buddha, including both as the historical person of Siddhartha and as an ideal",
+"the meanings of the term dhamma/dharma, including as unmediated Truth or ultimate reality, and as the teachings of the Buddha",
+"the various meanings and significance of sangha/samgha, including as one’s spiritual community or close associates, the monastic Sangha and its relationship with the laity, and also all Buddhists past, present and future"
+]
+},
+{
+"k": "b",
+"t": "Discuss: their role in expressing Buddhist identity",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: different interpretations of what each means and how one takes refuge in them in practice",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: why these ideals are seen as the heart of Buddhism",
+"i": []
+}
+],
+"page": 78,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-taking-refuge"
+]
+}
+]
+},
+{
+"code": "6.2",
+"title": "Insight",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": false,
+"topic": "buddhism-samsara",
+"statements": [
+{
+"id": "6.2.1",
+"short": "Samsara",
+"text": "Samsara: samsara and the six realms of existence; how these relate to: punabbhava/punarbhava (rebirth); the three fires/poisons; kamma/karma; paticcasamuppada/ pratityasamutpada (dependent origination)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "samsara and the six realms of existence",
+"i": [
+"details of each of the six realms, including the nature of the realms and the beings within them, related karmic causes and significance of the human realm for liberation"
+]
+},
+{
+"k": "b",
+"t": "how these relate to: punabbhava/punarbhava (rebirth); the three fires/poisons; kamma/karma; paticcasamuppada/ pratityasamutpada (dependent origination)",
+"i": [
+"the nature of each of these teachings and their relationship to the wheel of samsara and the beings within it"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether samsara should be understood metaphorically, psychologically or literally",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how important samsara and the associated ideas are in Buddhist everyday practice",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: which actions cause kamma/karma and which do not; karmic seeds and fruits",
+"i": []
+}
+],
+"page": 79,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-samsara"
+]
+},
+{
+"id": "6.2.2",
+"short": "The Three Marks of Existence",
+"text": "The Three Marks of Existence: anicca/anitya (impermanence); dukkha/duhkha (suffering); anatta/anatman (no self)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "anicca/anitya (impermanence)",
+"i": [
+"the nature of anicca/anitya, including: both the gross and subtle/ momentary level how it links to both dukkha and anatta/anatman"
+]
+},
+{
+"k": "b",
+"t": "dukkha/duhkha (suffering)",
+"i": [
+"the nature of dukkha/duhkha, including: different translations and understandings of the term the three ‘categories’ of dukkha: ‘ordinary’ suffering, suffering arising from change and the suffering of conditioned experience the types of unavoidable suffering"
+]
+},
+{
+"k": "c",
+"t": "anatta/anatman (no self)",
+"i": [
+"the nature of anatta/anatman, including: the rejection of both eternalism and annihilationism the explanation offered by chariot analogy in The Questions of King Milinda (Book II, Chapter 1.1) the understanding of the five khandhas/skandhas"
+]
+},
+{
+"k": "d",
+"t": "Discuss: whether or not all of conditioned experience truly is subject to these marks",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether Buddhism is inherently pessimistic, optimistic or realistic about the human condition",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: whether or not any of the marks are more or less important than the others",
+"i": []
+}
+],
+"page": 80,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-the-three-marks-of-existence"
+]
+}
+]
+},
+{
+"code": "6.3",
+"title": "Living",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": false,
+"topic": "buddhism-four-noble-truths",
+"statements": [
+{
+"id": "6.3.1",
+"short": "Four Noble Truths",
+"text": "Four Noble Truths: the Four Noble Truths: dukkha/duhkha (suffering); tanha/trishna (craving); nibbana/nirvana; magga/marga (path)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the Four Noble Truths: dukkha/duhkha (suffering); tanha/trishna (craving); nibbana/nirvana; magga/marga (path)",
+"i": [
+"the Four Noble Truths as the foundation of Buddhist teaching, including: the doctor analogy: the illness, the cause of the illness, the truth that there is an end to the illness, and the prescription the outline given in the Deer Park Sermon (as recorded in Samyutta Nikaya 56.11) the path of disciples and arhats/arahants who follow the teachings",
+"dukkha/duhkha as it relates to the other three Truths and its role as the ‘sickness’ to be cured",
+"the different types of craving (craving for material pleasures, craving for existence, craving for non-existence) and how they lead to suffering",
+"tanha as one of the 12 nidanas (causes)",
+"nirvana as the goal of Buddhism, including: nirodha as the ‘cutting off’ of craving through detachment nibbana/nirvana-with-remainder and parinibbana/parinirvana nibbana/nirvana as un-conditioned existence which cannot be explained the issues raised by the 79th and 80th dilemmas of The Questions of King Milinda",
+"the (Noble) Eightfold Path and its goal, including: the eight stages and three sections (wisdom, ethics, meditation) the stages as inter-reliant, not linear the ninth and tenth ‘acquired’ stages of wisdom"
+]
+},
+{
+"k": "b",
+"t": "Discuss: whether or not the goal of Buddhism can be understood",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: whether the Buddhist idea of detachment is positive or negative",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether any of the Truths, or stages of the eightfold path, are more or less important than the others",
+"i": []
+}
+],
+"page": 81,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-four-noble-truths"
+]
+},
+{
+"id": "6.3.2",
+"short": "Meditation",
+"text": "Meditation: methods of meditation; the aims and results of meditation",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "methods of meditation",
+"i": [
+"the nature of samatha and vipassana/ vipaśyanā meditation their goals how they complement each other examples of practice",
+"the role of mindfulness in Buddhist practice",
+"the importance of personalised practice"
+]
+},
+{
+"k": "b",
+"t": "the aims and results of meditation",
+"i": [
+"meditation as a stage of the Eightfold Path",
+"the benefits and effects of meditation, including its use in secular, therapeutic contexts",
+"experiences of jhanas/dhyanas"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether or not meditation has to be a religious practice",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not meditation is the most important element of Buddhist practice",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not meditation encourages an unhealthily ‘inward looking’ approach to life",
+"i": []
+}
+],
+"page": 82,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"buddhism-meditation"
+]
+}
+]
+},
+{
+"code": "6.4",
+"title": "Development",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": true,
+"topic": "buddhism-mahayana",
+"statements": [
+{
+"id": "6.4.1",
+"short": "The Development of Mahayana Buddhism",
+"text": "The Development of Mahayana Buddhism: the development of Mahayana Buddhism; the bodhisattva ideal and its significance; the trikaya (three bodies of the Buddha)",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the development of Mahayana Buddhism",
+"i": [
+"a general introduction, including: possible reasons for its emergence the context of its emergence the idea of upaya (skilful means) and how this is applied to the original teachings of Siddhartha"
+]
+},
+{
+"k": "b",
+"t": "the bodhisattva ideal and its significance",
+"i": [
+"including: details of the bodhisattva vow and way the six paramitas (perfections) and their significance comparison with the Theravada arhat key bodhisattvas and what they represent, including: § Avalokiteśvara § Manjusri § Maitreya",
+"the above to be studied with reference to the following parables from the Lotus Sutra: the burning house (chapter 3) the magic city (chapter 7) the hidden gem (chapter 8)"
+]
+},
+{
+"k": "c",
+"t": "the trikaya (three bodies of the Buddha)",
+"i": [
+"understanding of the nature and significance of: the truth body the heavenly body the earthly body"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the differences and similarities between the bodhisattva and the arhat/arahant and their paths",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how the nature of the bodhisattva can be explained",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the implications, in terms of responses to other religious truth claims and diversity within Buddhism, of the idea of upaya (skilful means)",
+"i": []
+},
+{
+"k": "g",
+"t": "Discuss: the development in the understanding of ‘Buddha’ illustrated by the trikaya doctrine",
+"i": []
+}
+],
+"page": 83,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-mahayana"
+]
+},
+{
+"id": "6.4.2",
+"short": "Madhyamaka and Prajnaparamita",
+"text": "Madhyamaka and Prajnaparamita: Madhyamaka philosophy and prajnaparamita (perfection of wisdom); the following with reference to the ideas of Nagarjuna: sunyata/sunnata (emptiness); two truths; samsara and nirvana/nibbana",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Madhyamaka philosophy and prajnaparamita (perfection of wisdom)",
+"i": [
+"the role of Nagarjuna in the development of these ideas",
+"the importance of the Prajnaparamita Sutras, including the content and interpretation of the Heart Sutra"
+]
+},
+{
+"k": "b",
+"t": "the following with reference to the ideas of Nagarjuna: sunyata/sunnata (emptiness); two truths; samsara and nirvana/nibbana",
+"i": [
+"different interpretations of sunyata/sunnata and what it means for all things to be empty of svabhava/sabhava (own being)",
+"the distinction between relative and ultimate truths and why recognition of this distinction is important for liberation",
+"the claim that samsara and nirvana/nibbana should not be understood as different things"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the practical implications of these concepts for Buddhist life",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how far these teachings are separate from, and discontinuous with, the teachings of the historical Buddha",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: if words and teachings are merely conventions, whether or not they still have value",
+"i": []
+}
+],
+"page": 84,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-madhyamaka-and-prajnaparamita"
+]
+}
+]
+},
+{
+"code": "6.5",
+"title": "Society",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": true,
+"topic": "buddhism-in-the-far-east",
+"statements": [
+{
+"id": "6.5.1",
+"short": "Buddhism in the Far East",
+"text": "Buddhism in the Far East: Zen Buddhism; Pure Land Buddhism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Zen Buddhism",
+"i": [
+"the distinctive features of Zen Buddhism, including: zazen meditation, its importance and the attainment of satori (awakening) Zen attitudes to scripture and transmission of wisdom key features of and differences between the Rinzai and Soto schools"
+]
+},
+{
+"k": "b",
+"t": "Pure Land Buddhism",
+"i": [
+"the distinctive features of Pure Land Buddhism, including: the person and importance of Amitabha rebirth in a Pure Land the practice of chanting, its importance and purpose key features of and differences between Jōdo-shū and Jōdo Shinshū"
+]
+},
+{
+"k": "c",
+"t": "Discuss: whether Pure Land Buddhism is an ‘easy’ path",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: how and if Siddhartha’s original teachings can be seen in these two schools",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the implications of Zen’s rejection of theory, ritual and the use of language to express truth",
+"i": []
+}
+],
+"page": 85,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-in-the-far-east"
+]
+},
+{
+"id": "6.5.2",
+"short": "Buddhism in the West",
+"text": "Buddhism in the West: the spread of Buddhism to the West; Buddhism in popular culture; Western ‘inculturation’",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the spread of Buddhism to the West",
+"i": [
+"the main reasons for the spread of Buddhism, such as migration and the popularity of Buddhist ideas in modern western societies"
+]
+},
+{
+"k": "b",
+"t": "Buddhism in popular culture",
+"i": [
+"exploration of how Buddhism is portrayed in the West, including: media stereotypes and depiction of Buddhist role models, including portrayals of figures such as the Dalai Lama"
+]
+},
+{
+"k": "c",
+"t": "Western ‘inculturation’",
+"i": [
+"the ways in which Buddhism has changed and adapted on encountering Western science, ideas and culture, including: the ideas of Secular Buddhism, with reference to Stephen Batchelor the interplay of Christianity and Buddhism, the idea of ‘dual-belonging’, with reference to Paul Knitter"
+]
+},
+{
+"k": "d",
+"t": "Discuss: a comparison of the approaches and ideas of Stephen Batchelor and Paul Knitter, and the ways in which they have adopted and ‘Westernised’ Buddhist ideas",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: how the depiction of Buddhism in the Western media, including the fame of figures such as the Dalai Lama, shape (and possibly distort) Western understandings of Buddhism",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: comparison of how figures such as the Dalai Lama are viewed by Buddhists and non-Buddhists, and their significance to each group",
+"i": []
+}
+],
+"page": 86,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-in-the-west"
+]
+}
+]
+},
+{
+"code": "6.6",
+"title": "Challenges",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Buddhist thought",
+"theme": 6,
+"aLevelOnly": true,
+"topic": "buddhism-engaged-buddhism-and-activism",
+"statements": [
+{
+"id": "6.6.1",
+"short": "Engaged Buddhism and Activism",
+"text": "Engaged Buddhism and Activism: Engaged Buddhism; Buddhism and social activism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Engaged Buddhism",
+"i": [
+"the distinctive features of Engaged Buddhism, including: the meaning of the term ‘Engaged Buddhism’, and the origins and aims of this form of practice the significance and ideas of Thich Nhat Hanh, including the Fourteen Precepts"
+]
+},
+{
+"k": "b",
+"t": "Buddhism and social activism",
+"i": [
+"why a Buddhist may feel social activism is an important part of Buddhist practice",
+"examples of Buddhist activism in the following areas: environmental awareness and action opposition to oppression and injustice war and peace"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the role and focus of Buddhists in different societies and contexts",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: whether or not engaged practice should be central to the Buddhist path, and how this affects the stereotypical view of Buddhism as inward-looking",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: whether or not a Buddhist could ever accept the need for war",
+"i": []
+}
+],
+"page": 87,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-engaged-buddhism-and-activism"
+]
+},
+{
+"id": "6.6.2",
+"short": "Buddhism and Gender",
+"text": "Buddhism and Gender: Buddhist responses to the issue of gender equality, including: female attainment of awakening; the issue of female monasticism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Buddhist responses to the issue of gender equality, including: female attainment of awakening; the issue of female monasticism",
+"i": [
+"whether or not this is possible, both theoretically and realistically, including: the differing opinions of Theravada and Mahayana schools of Buddhism, with reference to The Dragon King’s/Sagara’s Daughter (Lotus Sutra, Chapter 11) the reasons for these differing ideas, including: their philosophical or ideological basis § the impact both of societal changes over time § and the differing cultural contexts Buddhism encountered during its spread across the world",
+"the controversy surrounding female ordination, including: the role, origins and controversies surrounding the gurudharma (specific monastic rules for women) the difficulty of ordaining women in the Theravadin tradition and the role of ‘eight precept women’ Mahayana female monastic traditions and lineage the differing status of female monastics (and ‘eight precept women’) in different societies, for example Thailand and Myanmar/Burma"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the role and aims of organisations such as the Sakyadhita (Daughters of the Buddha) International Association of Buddhist Women",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: why it is that the condition and treatment of women in Buddhism differs so widely across the world",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the significance of contrasting traditional and modern views on the capacity of women to achieve enlightenment",
+"i": []
+}
+],
+"page": 88,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"buddhism-and-gender"
+]
+}
+]
+},
+{
+"code": "7.1",
+"title": "Foundations",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": false,
+"topic": "hinduism-development-and-diversity",
+"statements": [
+{
+"id": "7.1.1",
+"short": "Development and Diversity",
+"text": "Development and Diversity: the Indus Valley civilisation and its connection with the origins of Hinduism; the significance of the Vedic period; the development of theistic traditions, including: Vaishnaivism; Shaivism; Shaktism",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the Indus Valley civilisation and its connection with the origins of Hinduism",
+"i": [
+"the lack of a clear starting point of Hinduism",
+"evidence of religion/religious practice in the Indus Valley"
+]
+},
+{
+"k": "b",
+"t": "the significance of the Vedic period",
+"i": [
+"the development of written texts: the Vedas",
+"the relationship of Vedic and modern deities"
+]
+},
+{
+"k": "c",
+"t": "the development of theistic traditions, including: Vaishnaivism; Shaivism; Shaktism",
+"i": [
+"Vishnu as the supreme deity, bhakti (devotion) and ritual worship, moral/ ethical values",
+"Shiva as the supreme deity, bhakti (devotion) and ritual worship, asceticism",
+"Devi/Shakti as the supreme principle, bhakti (devotion) and ritual worship (right-hand Shaktism), moral values and transgression (left-hand Shaktism/Tantra)"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the ways in which the Vedas influenced the development of Hinduism",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the importance of the Vedas for Hindus today",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the diversity of the different tradtitions and practices found within Hinduism: the focus on different deities, different world views and different paths to liberation.",
+"i": []
+}
+],
+"page": 91,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-development-and-diversity"
+]
+},
+{
+"id": "7.1.2",
+"short": "Wisdom and authority",
+"text": "Wisdom and authority: the mutliplicity of Hindu Scriptures; the importance and role of holy persons, including: ascetics or mendicants (Sadhus/Sadhvi); practitioners of Yoga (Yogis/Yoginis); teachers (Gurus or Swamis); renunciates (Sannyasi)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the mutliplicity of Hindu Scriptures",
+"i": [
+"the different status of shruti (heard) and smriti (remembered) texts",
+"the role and importance of smriti and shruti texts in Hindu life, including: the Vedas the Bhagavad Gita the Ramayana the Manusmriti"
+]
+},
+{
+"k": "b",
+"t": "the importance and role of holy persons, including: ascetics or mendicants (Sadhus/Sadhvi); practitioners of Yoga (Yogis/Yoginis); teachers (Gurus or Swamis); renunciates (Sannyasi)",
+"i": [
+"dedication to religious aims, distinctive appearance",
+"practitioner of physical, mental and/or spiritual disciplines; practices with the ultimate aim of achieving moksha (liberation)",
+"spiritual teachers, transmission of spiritual traditions, diksa (initiation) and sharing mantras; connection with ashramas (stages of life)",
+"renouncing the world, focus on liberation, connection with ashrama",
+"the fact that these are not mutually exclusive terms"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the importance of the Vedas and other written sources of wisdom and authority for Hindus",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the diversity of opinion on which texts are Shruti, including where there is general agreement (the Vedas, the Upanishads) and where there is difference (Vaishnava Samhitas, Saiva Agamas)",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the importance of holy people in Hindu society, the diversity of their practice and the role as sources of wisdom and authority",
+"i": []
+}
+],
+"page": 92,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-wisdom-and-authority"
+]
+}
+]
+},
+{
+"code": "7.2",
+"title": "Insight",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": false,
+"topic": "hinduism-brahman-and-the-self",
+"statements": [
+{
+"id": "7.2.1",
+"short": "Brahman and the Self",
+"text": "Brahman and the Self: ways of conceptualising Brahman and the existence of Brahman; the relationship of Brahman, atman (self) and samsara (cycle of birth, death and rebirth)",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "ways of conceptualising Brahman and the existence of Brahman",
+"i": [
+"being-consciousness-bliss (sat-chit-ananda) not this, not this (neti neti) that thou art (tat tvam asi) God-consciousness-no consciousness (sat-chit-achit)",
+"how these contribute to understanding the nature of Brahman and the relationship of Brahman and the self"
+]
+},
+{
+"k": "b",
+"t": "the relationship of Brahman, atman (self) and samsara (cycle of birth, death and rebirth)",
+"i": [
+"the meaning of these terms",
+"the concept of moksha",
+"the above to be taught with reference to: the Shandilya Vidya, Chandogya Upanishad VI.11–14, Katha Upanishad II Bhagavad Gita II.13–28"
+]
+},
+{
+"k": "c",
+"t": "Discuss: Brahman and the concept of God; considering Hinduism as monotheist, polytheist, henotheist, monist",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: moksha as the ultimate aim, in relation to samsara and karma; the diversity of paths to achieving moksha.",
+"i": []
+}
+],
+"page": 93,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-brahman-and-the-self"
+]
+},
+{
+"id": "7.2.2",
+"short": "Samsara and Karma",
+"text": "Samsara and Karma: the cycle of birth and death (samsara), including: liberation from samsara through surrender and grace; karma, samsara and liberation, including: aspects of karma; karma in relation to samsara",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "the cycle of birth and death (samsara), including: liberation from samsara through surrender and grace",
+"i": [
+"anugraha (grace) and prapatti (taking refuge)",
+"bhakti and liberation; monkey and cat analogies"
+]
+},
+{
+"k": "b",
+"t": "karma, samsara and liberation, including: aspects of karma; karma in relation to samsara",
+"i": [
+"accumulated karma",
+"fruit-bearing karma",
+"karma in the making",
+"achieving freedom from karma as the means to liberation, sakam karma and nikam karma",
+"the significance of human rebirth",
+"the above to be taught with reference to: Bhagavad Gita II.47–51 and IV.14–23 Chandogya Upanishad VII.4 Brihadaranyaka Upanishad IV.4.5–6"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the ways in which karma is played out over multiple lives",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the question of positive/good karma and its effect on rebirth",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: karma and questions of justice, free will and ethical behaviour",
+"i": []
+}
+],
+"page": 94,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-samsara-and-karma"
+]
+}
+]
+},
+{
+"code": "7.3",
+"title": "Living",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": false,
+"topic": "hinduism-dharma",
+"statements": [
+{
+"id": "7.3.1",
+"short": "The Concept of Dharma",
+"text": "The Concept of Dharma: dharma and adharma; dharma in the context of righteous living",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "dharma and adharma",
+"i": [
+"different translations/interpretations of the term ‘dharma’",
+"the concept of dharma and its importance for the world, human life and society",
+"the concept of adharma and the decay and restoration of dharma through the mhahyuga"
+]
+},
+{
+"k": "b",
+"t": "dharma in the context of righteous living",
+"i": [
+"the purusharthas (aims of life) including: their relationship to one another their relationship to varnasharamadharma",
+"virtue/merit (punya)",
+"the above to be taught with reference to: Bhagavad Gita IV 5–8 Mahabharata Shanti Parva 109.9.11 Karna Parva 69.58"
+]
+},
+{
+"k": "c",
+"t": "Discuss: dharma as a foundational principle of civilsation/culture (sanatana dharma)",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the role of the Hindu community in shaping interpretations of dharma",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the diversity of contexts in which the concept of dharma is applied, for example personal, societal and professional",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the relationship of dharma to ethical living",
+"i": []
+}
+],
+"page": 95,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-dharma"
+]
+},
+{
+"id": "7.3.2",
+"short": "Living in Accordance with Dharma",
+"text": "Living in Accordance with Dharma: varnashramadharma and righteous living according to traditional Hindu virtues; the virtues of: non-violence; detachment; self-restraint",
+"guidance": "",
+"level": "AS and A level",
+"points": [
+{
+"k": "a",
+"t": "varnashramadharma and righteous living according to traditional Hindu virtues",
+"i": [
+"the meaning of the term and the different concepts that make it up: varna (class), ashrama (stage of life) and dharma",
+"the relationship between varnashramadharma and other concepts relating to how to live: the purusharthas, karma and samsara"
+]
+},
+{
+"k": "b",
+"t": "the virtues of: non-violence; detachment; self-restraint",
+"i": [
+"details of these and their relationship with dharma and the other purusharthas.",
+"the above to be taught with reference to: Brihadaranyaka Upanishad, IV.4.5–6 the Purusha Sukta"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the difference between varna and jati and the impact of this on Hindu life and society",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: different Hindu virtues and their relationship with varna, ashrama and dharma",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the relationship between living virtuously and achieving liberation",
+"i": []
+}
+],
+"page": 96,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"hinduism-living-in-accordance-with-dharma"
+]
+}
+]
+},
+{
+"code": "7.4",
+"title": "Development",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": true,
+"topic": "hinduism-vedanta",
+"statements": [
+{
+"id": "7.4.1",
+"short": "Vedanta",
+"text": "Vedanta: the origins and focus of Vedanta; the significance of Vedanta for Hinduism; different schools of Vedanta: the Advaita Vedanta of Sankara; the Vishishtadvaita Vedanta of Ramanuja; the Dvaita Vedanta of Madhva",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "the origins and focus of Vedanta",
+"i": [
+"Vedanta as a school of philosophy; connection with the upanishads",
+"Vedanta as a school of philosophy concerned with the nature of Brahman"
+]
+},
+{
+"k": "b",
+"t": "the significance of Vedanta for Hinduism",
+"i": [
+"to include Vedanta’s status as the best- known form of Hindu philosophy outside India, including: Neo-Vedanta; the importance and teachings of Vivekananda"
+]
+},
+{
+"k": "c",
+"t": "different schools of Vedanta: the Advaita Vedanta of Sankara; the Vishishtadvaita Vedanta of Ramanuja; the Dvaita Vedanta of Madhva",
+"i": [
+"a comparison of the different schools and thinkers of Vedanta, their similarities and differences, including approaches to and understanding of: the relationship of Brahman and atman, and Brahman and the world bondage and liberation, ways in which liberation can be achieved"
+]
+},
+{
+"k": "d",
+"t": "Discuss: the relationship between Vedantic philosophy and other paths to liberation, such as bhakti yoga",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the diversity of Hindu schools of philosophy and the reasons why Vedanta is the best known",
+"i": []
+},
+{
+"k": "f",
+"t": "Discuss: the role of moral action in Vedanta",
+"i": []
+}
+],
+"page": 97,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-vedanta"
+]
+},
+{
+"id": "7.4.2",
+"short": "Hinduism as ‘Religion’",
+"text": "Hinduism as ‘Religion’: origins of the term ‘Hinduism’; criticisms of the concept of religion in relation to Hinduism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "origins of the term ‘Hinduism’",
+"i": [
+"to include: Neo-Hinduism Sadharana (universal) dharma and Sanatana (eternal) dharma"
+]
+},
+{
+"k": "b",
+"t": "criticisms of the concept of religion in relation to Hinduism",
+"i": [
+"whether ‘Hinduism’ exists as a single religion or a collection of different religions",
+"the different possible goals and practices of Hinduism, including: Hinduism as a path to liberation Hinduism as overcoming maya (delusion) Hinduism as uniting with Brahman Hinduism as a way of life/world view"
+]
+},
+{
+"k": "c",
+"t": "Discuss: the diversity of practices, beliefs and traditions that come under the title Hinduism",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the Judeo-Christian history of the term ‘religion’ and limitations of this Western concept as it is applied to Hinduism",
+"i": []
+},
+{
+"k": "e",
+"t": "Discuss: the academic divisions of ‘religion’, ‘philosophy’ and ‘ethics’ and their relevance in the context of Hinduism",
+"i": []
+}
+],
+"page": 98,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-as-religion"
+]
+}
+]
+},
+{
+"code": "7.5",
+"title": "Society",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": true,
+"topic": "hinduism-and-india",
+"statements": [
+{
+"id": "7.5.1",
+"short": "Hinduism and India",
+"text": "Hinduism and India: Hinduism and India, including: India as a holy land for Hindu traditions; Hindutva; diversity of religions in India and attitudes of Hindus towards these; religion and the law",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Hinduism and India, including: India as a holy land for Hindu traditions; Hindutva; diversity of religions in India and attitudes of Hindus towards these; religion and the law",
+"i": [
+"the relationship between Hinduism and Indian geography and history",
+"‘Hindu-ness’ as a cultural and political identity; the caste system (jati) and non-Hindus; secularism and secularisation in India",
+"India as a secular state, religious equality laws, the reality of religious diversity",
+"scheduled castes and family law"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the historic prohibition on travel outside of India for Brahmins, and the implications of this for Western understanding",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: possible tensions between religions that originated in India (and share the Hindu world view) and those that did not",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: Hindu attempts to reform Hinduism",
+"i": []
+}
+],
+"page": 99,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-and-india"
+]
+},
+{
+"id": "7.5.2",
+"short": "Hinduism and the West",
+"text": "Hinduism and the West: Western understandings of Hinduism and being a Hindu in the West, including; Hinduism outside India; practising traditional Hinduism outside India and in a non-Hindu society; influence of Vivekananda, Ramakrishna and Gandhi",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Western understandings of Hinduism and being a Hindu in the West, including; Hinduism outside India; practising traditional Hinduism outside India and in a non-Hindu society; influence of Vivekananda, Ramakrishna and Gandhi",
+"i": [
+"Hindu communities outside India and how these develop, for example due to migration",
+"non-Hindu perceptions of Hinduism and the impact of the portrayal of Hinduism in popular culture",
+"practising Hindu religion within different cultures, including: interreligious relationships responses to Western philosophy and science",
+"varna and ashrama in relation to society and social values (varnashramadharma)",
+"traditions affected by legal/cultural concerns, for example funeral traditions, festivals and pilgrimage",
+"social and political importance, work on Hindu reform, spiritual teachings"
+]
+},
+{
+"k": "b",
+"t": "Discuss: issues arising from stereotyping and overly simplistic understandings of Hinduism",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: the impact of Gandhi on the non-Hindu world, and Hindu attitudes to him as the best known representative of Hinduism",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: changes and reforms within Hinduism as a result of Western influences and contact with other religions",
+"i": []
+}
+],
+"page": 100,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-and-the-west"
+]
+}
+]
+},
+{
+"code": "7.6",
+"title": "Challenges",
+"main": "",
+"sectionGuidance": [],
+"paper": null,
+"option": null,
+"area": "Developments in Hindu thought",
+"theme": 7,
+"aLevelOnly": true,
+"topic": "hinduism-equality-and-discrimination",
+"statements": [
+{
+"id": "7.6.1",
+"short": "Hinduism, Equality and Discrimination",
+"text": "Hinduism, Equality and Discrimination: Hindu understandings of issues relating to equality and discrimination, including: dalits and the issue of untouchabilty; the traditional roles of men and women in Hinduism",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "Hindu understandings of issues relating to equality and discrimination, including: dalits and the issue of untouchabilty; the traditional roles of men and women in Hinduism",
+"i": [
+"to include: Brahminism and Hindu society, the difference between varna and jati (caste) the issue of dalit voices; whether they can speak for themselves or must rely on others to speak for them social issues arising from the concept of untouchability",
+"to include: stridharma and the importance of marriage and children sons and daughters; duties, dowries, traditional value placed on sons social issues arising from these views"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the relationships and interconnections between religious teaching and practice and social/cultural tradition",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: the ways in which social issues arise from religious and cultural traditions and the change in attitudes over time",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: the influence of cultural contexts, including Western culture, on Hinduism and Hindu beliefs about equality and discrimination.",
+"i": []
+}
+],
+"page": 101,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-equality-and-discrimination"
+]
+},
+{
+"id": "7.6.2",
+"short": "Hinduism and Social Reform",
+"text": "Hinduism and Social Reform: attempts at reform, including: feminism and womens’ movements; dalit movements and networks",
+"guidance": "",
+"level": "A level only",
+"points": [
+{
+"k": "a",
+"t": "attempts at reform, including: feminism and womens’ movements; dalit movements and networks",
+"i": [
+"culture-specific concerns, including sati and the rights of widows and daughters",
+"the education of women",
+"caste and the feminist movement",
+"religious and cultural attitudes towards the concept of untouchability",
+"dalit education",
+"Dalit Solidarity Networks"
+]
+},
+{
+"k": "b",
+"t": "Discuss: the issue of who speaks on behalf of discriminated minorities and how best to create change",
+"i": []
+},
+{
+"k": "c",
+"t": "Discuss: questions about whether or not entrenched social issues can be tackled through religious and other means, and what these means might be",
+"i": []
+},
+{
+"k": "d",
+"t": "Discuss: questions about what is part of religious teaching and what is a matter of interpretation, custom or wider culture",
+"i": []
+}
+],
+"page": 102,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"hinduism-and-social-reform"
+]
+}
+]
+}
+]

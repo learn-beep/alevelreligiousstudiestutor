@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allPapers, byId, topicByslug, OCR_MATERIALS } from '../../lib/data';
+export function getStaticPaths() {
+  return allPapers.map((p) => ({ params: { slug: p.slug }, props: { paper: p } }));
+}
+const { paper } = Astro.props;
+const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
+const level = paper.qual === 'AS' ? 'AS' : 'A-level';
+const sam = paper.kind !== 'exam';
+const when = sam ? 'Sample paper' : paper.series;
+const comp = `${paper.spec}/0${paper.paperNo}`;
+const title = `${when} ${level} ${paper.paper} (${comp})`;
+const al = paper.qual !== 'AS';
+const rubric = al
+  ? 'Answer three of the four questions. Each is a 40-mark essay: 16 marks for knowledge and understanding (AO1) and 24 for analysis and evaluation (AO2). 120 marks, 2 hours.'
+  : 'Answer two of the three questions. Each is a 30-mark essay: 15 marks for knowledge and understanding (AO1) and 15 for analysis and evaluation (AO2). 60 marks, 1 hour 15 minutes.';
+---
+<Base title={`OCR Religious Studies ${title}: questions, mark scheme and examiner's report by question`} description={`Every essay question in OCR Religious Studies ${title}, with its topic, the mark scheme, the levels of response and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+  <h1>{when}: {level} {paper.paper}</h1>
+  <p class="muted">{comp} · {paper.total} marks · {qs.length} questions · <a href={OCR_MATERIALS} rel="noopener">Paper, mark scheme and report on OCR's site</a>{sam ? " · OCR's sample assessment material; no examiners' report exists for it" : ''}</p>
+  <p>{rubric}</p>
+  <h2>Question by question</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Style</th><th>Title</th></tr></thead>
+    <tbody>{qs.map((q) => <tr>
+      <td><a href={`#${q.id}`}>{q.question}</a></td>
+      <td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name.split(':')[0] ?? t}</a></>)}</td>
+      <td>{q.marks}</td><td>{q.style}</td><td>{q.title}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <h2>The questions</h2>
+  <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.number}</a>)}</div>
+  {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
+</Base>

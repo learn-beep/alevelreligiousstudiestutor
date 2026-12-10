@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import { allQuestions, allPapers, FIRST_SERIES } from '../lib/data';
+---
+<Base title="About this site" context="about" description="Who runs alevelreligiousstudiestutor.com and where the questions, mark schemes and ratings come from.">
+  <h1>About this site</h1>
+  <p>alevelreligiousstudiestutor.com is run by {site.company}, an A-level tutoring business with a small team of specialist tutors. The site exists to give OCR Religious Studies students the past-paper material they actually use, sorted the way they revise, free and without sign-up; and to introduce students who want more help to a tutor.</p>
+  <h2>Where the material comes from</h2>
+  <ul>
+    <li><strong>Questions, mark schemes and examiner comments</strong> are from OCR's own published papers for every Religious Studies series from {FIRST_SERIES} to June 2025 (H573 A level and H173 AS): {allPapers.length} papers and {allQuestions.length} essay questions across the seven components. The 2018 to 2020 papers, which OCR no longer hosts, are OCR's own files taken from a past-paper archive online; every page credits OCR. Each question has been tagged to the specification content it assesses and its essay style.</li>
+    <li><strong>Difficulty ratings</strong> (easy, hard) are shown only where the examiners' report says how candidates found a question, for example that it was the least popular or the best answered. Most questions have no rating. OCR's reports do not print average marks, so treat the ratings as a guide.</li>
+    <li><strong>Topic tags</strong> were made by the site and have not yet been checked by a subject tutor; tell us if one looks wrong.</li>
+    <li><strong>Key-term cards</strong> are original, written for this site; nothing derived from OCR's material is generated automatically.</li>
+    <li><strong>Grade boundaries and exam dates</strong> are OCR's published figures; the pages say where each was taken from.</li>
+  </ul>
+  <h2>Who runs it</h2>
+  <p>The site is built and maintained by the same small team that runs <a href="https://www.alevelbiologytutor.com" rel="noopener">alevelbiologytutor.com</a>, <a href="https://www.mathsaleveltutor.com" rel="noopener">mathsaleveltutor.com</a>, <a href="https://www.alevelpsychologytutor.com" rel="noopener">alevelpsychologytutor.com</a>, <a href="https://www.alevelsociologytutor.com" rel="noopener">alevelsociologytutor.com</a> and <a href="https://www.economicsaleveltutor.com" rel="noopener">economicsaleveltutor.com</a>. Tutoring is described on the <a href="/tutors/">tutoring page</a>.</p>
+  <h2>Mistakes</h2>
+  <p>If you find one, tell us on the <a href="/report/">report a mistake</a> page; corrections usually go live the same week.</p>
+</Base>

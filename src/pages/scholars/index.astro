@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allQuestions, topicByslug, essayTitle, GROUPS, FIRST_SERIES } from '../../lib/data';
+const named = allQuestions.filter((q) => q.scholars?.length && !q.notCurrentSpec);
+const names = [...new Set(named.flatMap((q) => q.scholars))];
+const rows = names.map((n) => [n, named.filter((q) => q.scholars.includes(n)).sort((a, b) => b.year - a.year)]).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+const people = rows.filter(([n]) => !n.endsWith('(text)')), texts = rows.filter(([n]) => n.endsWith('(text)'));
+const since = FIRST_SERIES.split(' ')[1];
+const paper = (q) => `${q.level === 'AS' ? 'AS' : 'A level'} ${q.paper.replace('Developments in ', '')}`;
+---
+<Base title={`Scholars and texts named in OCR A-level Religious Studies questions since ${since}`} description={`Every OCR A-level and AS Religious Studies essay question since ${since} that names a scholar or a set text in the title, grouped by name: ${people.slice(0, 6).map(([n]) => n).join(', ')} and more.`} context="scholars" leadLine="Not sure which scholars to use where? A tutor can build that map with you.">
+  <h1>Scholars and texts named in the questions</h1>
+  <p>{named.length} of the {allQuestions.length} essay questions set since {FIRST_SERIES} name a thinker or a set text in the title itself. These are the ones OCR has asked about directly: if a named question comes up, you need that thinker's own argument in detail, not just a mention. Every other question still rewards scholarly views, but leaves the choice to you.</p>
+  <p class="muted">Counted from the wording of each question. A name appears here only if it is printed in the question.</p>
+  <h2>Scholars</h2>
+  {people.map(([n, qs]) => <><h3 id={n.toLowerCase().replace(/[^a-z]+/g, '-')}>{n} <span class="muted">({qs.length})</span></h3>
+    <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Title</th></tr></thead>
+    <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{paper(q)}</td><td><a href={`/questions/${q.topics[0]}/#${q.id}`}>{essayTitle(q)}</a></td></tr>)}</tbody></table></div></>)}
+  {texts.length > 0 && <><h2>Set texts</h2>
+  {texts.map(([n, qs]) => <><h3>{n.replace(' (text)', '')} <span class="muted">({qs.length})</span></h3>
+    <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Title</th></tr></thead>
+    <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{paper(q)}</td><td><a href={`/questions/${q.topics[0]}/#${q.id}`}>{essayTitle(q)}</a></td></tr>)}</tbody></table></div></>)}</>}
+</Base>

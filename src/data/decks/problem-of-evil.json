@@ -1,0 +1,42 @@
+{
+ "topic": "problem-of-evil",
+ "name": "The problem of evil",
+ "checked": false,
+ "terms": [
+  {
+   "term": "Logical problem of evil",
+   "definition": "The claim that the existence of evil is logically inconsistent with a God who is omnipotent and omnibenevolent.",
+   "examiner": "Set it out as the inconsistent triad. If successful it shows God cannot exist, not merely that God is unlikely."
+  },
+  {
+   "term": "Evidential problem of evil",
+   "definition": "The claim that the amount and kinds of evil in the world make the existence of God improbable.",
+   "examiner": "Weaker in form than the logical problem but harder to answer; use examples of intense or pointless suffering."
+  },
+  {
+   "term": "Moral and natural evil",
+   "definition": "Moral evil results from human choices; natural evil results from the workings of the natural world.",
+   "examiner": "Check that a theodicy deals with both. The free will defence is strongest on moral evil."
+  },
+  {
+   "term": "Theodicy",
+   "definition": "A justification of God in the face of evil: an attempt to show why a good and powerful God allows it.",
+   "examiner": "The specification names Augustine and Hick (drawing on Irenaeus). Know both in detail."
+  },
+  {
+   "term": "Privation of good",
+   "definition": "Augustine’s view that evil is not a thing God created but the absence or lack of good.",
+   "examiner": "Link it to the Fall: evil enters through the misuse of free will by angels and humans, and natural evil is its consequence."
+  },
+  {
+   "term": "Soul-making",
+   "definition": "Hick’s reworking of Irenaeus: the world is a place where humans grow from the image of God into God’s likeness through meeting challenges.",
+   "examiner": "Include epistemic distance and universal salvation, which Hick needs to make the suffering worthwhile."
+  },
+  {
+   "term": "Epistemic distance",
+   "definition": "The gap in knowledge between God and humans that leaves people free to choose a relationship with God.",
+   "examiner": "If God were obvious, Hick argues, our choices would not be free."
+  }
+ ]
+}

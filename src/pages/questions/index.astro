@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allTopics, allQuestions, groupInfo, GROUPS, FIRST_SERIES } from '../../lib/data';
+const since = FIRST_SERIES.split(' ')[1];
+---
+<Base title={`OCR A-level Religious Studies questions by topic (every paper since ${since})`} description={`Every OCR AS and A-level Religious Studies essay question since ${since} sorted into ${allTopics.length} topics across the seven papers, each with its mark scheme, levels of response and examiner comments.`} context="questions-index">
+  <h1>Questions by topic</h1>
+  <p>Every OCR AS (H173) and A-level (H573) Religious Studies question since {FIRST_SERIES}, {allQuestions.length} essays in all, sorted into topics by the specification content each one assesses. Each topic page shows every question with its mark scheme, OCR's levels of response and the examiner's comment, and filters by level, year and essay style.</p>
+  <p class="muted">Jump to: {GROUPS.map((g, i) => <>{i ? ' · ' : ''}<a href={`#c${i + 1}`}>{g[1]}</a></>)}</p>
+  {GROUPS.map((g, i) => (
+    <>
+      <h2 class="strand-head" id={`c${i + 1}`}>{g[0]} <span class="muted">(0{i + 1})</span></h2>
+      <p class="muted">{g[4]}</p>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.group === g[0]).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{t.aLevelOnly ? 'A level' : 'AS + A'}</span> {t.parts} question{t.parts === 1 ? '' : 's'}</span></a></li>)}
+      </ul>
+    </>
+  ))}
+  <h2>By essay style</h2>
+  <p>Or work on one kind of title across every topic: <a href="/questions/type/statement/">statements to discuss</a>, <a href="/questions/type/direct/">direct questions</a>, <a href="/questions/type/comparison/">comparisons</a>. See also <a href="/scholars/">questions that name a scholar or text</a>.</p>
+</Base>

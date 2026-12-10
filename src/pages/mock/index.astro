@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { GROUPS } from '../../lib/data';
+---
+<Base title="OCR A-level Religious Studies mock paper builder: timed papers from real questions" description="Build a timed mock from real OCR Religious Studies essay questions in the shape of any of the seven A-level or AS papers: a single essay or the whole paper. Play it on screen or print it with the mark schemes." context="mock" leadLine="Want a mock marked properly and gone through? Message us.">
+  <h1>Mock paper builder</h1>
+  <p>Builds a paper in the shape of the OCR exam from real questions. An A-level paper prints four 40-mark essays and you answer three in 2 hours (120 marks). An AS paper prints three 30-mark essays and you answer two in 1 hour 15 minutes (60 marks). Each question in a mock comes from a different topic, as on a real paper, and from different series where possible.</p>
+  <div class="panel" id="setup">
+    <h3>Level</h3>
+    <div class="chips" data-group="level"><button class="chip" type="button" data-v="A level" aria-pressed="true">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
+    <h3>Paper</h3>
+    <div class="chips" data-group="paper">{GROUPS.map((g, i) => <button class="chip" type="button" data-v={g[0]} aria-pressed={i === 0 ? 'true' : 'false'}>{g[0].replace('Developments in ', '')} (0{i + 1})</button>)}</div>
+    <h3>Length</h3>
+    <div class="chips" data-group="part"><button class="chip" type="button" data-v="full" aria-pressed="true">Full paper</button><button class="chip" type="button" data-v="one">One essay</button></div>
+    <p class="muted" id="shape"></p>
+    <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>
+  </div>
+  <div id="paper" hidden>
+    <div class="playbar"><span id="title"></span><span class="timer" id="timer"></span><span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start timer</button> <button class="btn" type="button" id="print"><Icon name="printer" />Print</button> <button class="btn" type="button" id="share"><Icon name="link" />Copy link</button></span></div>
+    <p class="muted" id="rubric"></p>
+    <div id="cards"></div>
+    <div class="btn-row"><button class="btn btn-accent" type="button" id="rebuild">Build another</button></div>
+  </div>
+  <script>
+    import { loadBank, card, shuffle, fmtTime } from '../../scripts/player.js';
+    const $ = (s) => document.querySelector(s);
+    const sel = { level: 'A level', paper: 'Philosophy of religion', part: 'full' };
+    let bank = null, timer = null, secs = 0;
+    const as = () => sel.level === 'AS';
+    function shape() { $('#shape').textContent = sel.part === 'one' ? (as() ? 'One 30-mark essay (37 minutes 30).' : 'One 40-mark essay (40 minutes).') : (as() ? 'Three 30-mark essays printed; answer two (60 marks, 1 hour 15 minutes).' : 'Four 40-mark essays printed; answer three (120 marks, 2 hours).'); }
+    document.querySelectorAll('[data-group]').forEach((g) => g.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { g.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', 'false')); b.setAttribute('aria-pressed', 'true'); sel[g.dataset.group] = b.dataset.v; shape(); })));
+    shape();
+    loadBank().then((b) => { bank = b; });
+    // n questions, each on a different topic and from a different series where possible
+    function pick(n) {
+      const pool = shuffle(bank.q.filter((q) => !q.old && q.c && q.l === sel.level && q.p === sel.paper));
+      const topics = new Set(), series = new Set(), out = [];
+      for (const strict of [true, false]) for (const q of pool) {
+        if (out.length >= n) break;
+        if (out.includes(q) || q.t.some((t) => topics.has(t)) || (strict && series.has(q.s))) continue;
+        out.push(q); q.t.forEach((t) => topics.add(t)); series.add(q.s);
+      }
+      return out;
+    }
+    $('#build').addEventListener('click', () => {
+      if (!bank) return;
+      const want = sel.part === 'one' ? 1 : as() ? 3 : 4;
+      const picked = pick(want);
+      if (picked.length < want) { $('#shape').textContent = 'OCR has not set enough questions at this level on this paper to build that; try the other level or one essay.'; return; }
+      $('#setup').hidden = true; $('#paper').hidden = false;
+      open(picked, `${as() ? 'AS' : 'A-level'} ${sel.paper}`);
+      location.hash = 'set=' + picked.map((q) => q.id).join(',');
+      window.scrollTo({ top: 0 });
+    });
+    function open(picked, label) {
+      const isAS = picked[0].l === 'AS', per = picked[0].m, full = picked.length === (isAS ? 3 : 4);
+      const answer = full ? (isAS ? 2 : 3) : picked.length;
+      $('#title').textContent = `${label}: ${picked.length} question${picked.length === 1 ? '' : 's'}, ${answer * per} marks`;
+      $('#rubric').textContent = full ? `Answer ${isAS ? 'two' : 'three'} of the ${isAS ? 'three' : 'four'} questions.` : '';
+      // A level: 120 marks in 2 hours (40 minutes an essay). AS: 60 marks in 1 hour 15 (37.5 minutes an essay).
+      secs = answer * (isAS ? 2250 : 2400); $('#timer').textContent = fmtTime(secs); if (timer) clearInterval(timer);
+      const holder = $('#cards'); holder.innerHTML = '';
+      picked.forEach((q, n) => { const c = card(q); c.querySelector('.meta strong').textContent = `Question ${n + 1} (from ${q.s} Q${q.n})`; holder.appendChild(c); });
+    }
+    $('#share').addEventListener('click', async () => { const url = location.href.split('#')[0] + location.hash; try { await navigator.clipboard.writeText(url); window.maltToast && window.maltToast('Link copied'); } catch { prompt('Copy this link', url); } });
+    loadBank().then(() => { const m = location.hash.match(/set=([^&]+)/); if (!m || !bank) return; const picked = m[1].split(',').map((id) => bank.q.find((q) => q.id === id)).filter(Boolean); if (!picked.length) return; $('#setup').hidden = true; $('#paper').hidden = false; open(picked, 'Shared mock'); });
+    $('#starttimer').addEventListener('click', () => { if (timer) clearInterval(timer); timer = setInterval(() => { secs--; $('#timer').textContent = fmtTime(Math.max(secs, 0)); if (secs <= 0) { clearInterval(timer); $('#timer').textContent = "Time's up"; } }, 1000); });
+    $('#print').addEventListener('click', () => { document.querySelectorAll('#cards img[data-src]').forEach((img) => { img.src = img.dataset.src; img.removeAttribute('data-src'); }); setTimeout(() => window.print(), 300); });
+    $('#rebuild').addEventListener('click', () => { if (timer) clearInterval(timer); $('#paper').hidden = true; $('#setup').hidden = false; window.scrollTo({ top: 0 }); });
+  </script>
+</Base>

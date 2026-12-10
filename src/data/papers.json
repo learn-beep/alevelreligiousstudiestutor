@@ -1,0 +1,2395 @@
+[
+{
+"id": "H173-01-JUN25",
+"bundle": "JUN25_H1731",
+"comp": "01",
+"series": "June 2025",
+"year": 2025,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2025-06\\H173_2025-06_P01_QP.pdf",
+"ms": "H173\\2025-06\\H173_2025-06_P01_MS.pdf",
+"er": "H173\\2025-06\\H173_2025-06_P01_ER.pdf"
+},
+"slug": "june-2025-h173-1",
+"questions": [
+"H173-01-JUN25-1",
+"H173-01-JUN25-2",
+"H173-01-JUN25-3"
+]
+},
+{
+"id": "H173-02-JUN25",
+"bundle": "JUN25_H1732",
+"comp": "02",
+"series": "June 2025",
+"year": 2025,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2025-06\\H173_2025-06_P02_QP.pdf",
+"ms": "H173\\2025-06\\H173_2025-06_P02_MS.pdf",
+"er": "H173\\2025-06\\H173_2025-06_P02_ER.pdf"
+},
+"slug": "june-2025-h173-2",
+"questions": [
+"H173-02-JUN25-1",
+"H173-02-JUN25-2",
+"H173-02-JUN25-3"
+]
+},
+{
+"id": "H173-03-JUN25",
+"bundle": "JUN25_H1733",
+"comp": "03",
+"series": "June 2025",
+"year": 2025,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2025-06\\H173_2025-06_P03_QP.pdf",
+"ms": "H173\\2025-06\\H173_2025-06_P03_MS.pdf",
+"er": "H173\\2025-06\\H173_2025-06_P03_ER.pdf"
+},
+"slug": "june-2025-h173-3",
+"questions": [
+"H173-03-JUN25-1",
+"H173-03-JUN25-2",
+"H173-03-JUN25-3"
+]
+},
+{
+"id": "H173-06-JUN25",
+"bundle": "JUN25_H1736",
+"comp": "06",
+"series": "June 2025",
+"year": 2025,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2025-06\\H173_2025-06_P06_QP.pdf",
+"ms": "H173\\2025-06\\H173_2025-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2025-h173-6",
+"questions": [
+"H173-06-JUN25-1",
+"H173-06-JUN25-2",
+"H173-06-JUN25-3"
+]
+},
+{
+"id": "H173-07-JUN25",
+"bundle": "JUN25_H1737",
+"comp": "07",
+"series": "June 2025",
+"year": 2025,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2025-06\\H173_2025-06_P07_QP.pdf",
+"ms": "H173\\2025-06\\H173_2025-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2025-h173-7",
+"questions": [
+"H173-07-JUN25-1",
+"H173-07-JUN25-2",
+"H173-07-JUN25-3"
+]
+},
+{
+"id": "H573-01-JUN25",
+"bundle": "JUN25_H5731",
+"comp": "01",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P01_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P01_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P01_ER.pdf"
+},
+"slug": "june-2025-h573-1",
+"questions": [
+"H573-01-JUN25-1",
+"H573-01-JUN25-2",
+"H573-01-JUN25-3",
+"H573-01-JUN25-4"
+]
+},
+{
+"id": "H573-02-JUN25",
+"bundle": "JUN25_H5732",
+"comp": "02",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P02_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P02_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P02_ER.pdf"
+},
+"slug": "june-2025-h573-2",
+"questions": [
+"H573-02-JUN25-1",
+"H573-02-JUN25-2",
+"H573-02-JUN25-3",
+"H573-02-JUN25-4"
+]
+},
+{
+"id": "H573-03-JUN25",
+"bundle": "JUN25_H5733",
+"comp": "03",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P03_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P03_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P03_ER.pdf"
+},
+"slug": "june-2025-h573-3",
+"questions": [
+"H573-03-JUN25-1",
+"H573-03-JUN25-2",
+"H573-03-JUN25-3",
+"H573-03-JUN25-4"
+]
+},
+{
+"id": "H573-04-JUN25",
+"bundle": "JUN25_H5734",
+"comp": "04",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P04_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P04_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P04_ER.pdf"
+},
+"slug": "june-2025-h573-4",
+"questions": [
+"H573-04-JUN25-1",
+"H573-04-JUN25-2",
+"H573-04-JUN25-3",
+"H573-04-JUN25-4"
+]
+},
+{
+"id": "H573-05-JUN25",
+"bundle": "JUN25_H5735",
+"comp": "05",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P05_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P05_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P05_ER.pdf"
+},
+"slug": "june-2025-h573-5",
+"questions": [
+"H573-05-JUN25-1",
+"H573-05-JUN25-2",
+"H573-05-JUN25-3",
+"H573-05-JUN25-4"
+]
+},
+{
+"id": "H573-06-JUN25",
+"bundle": "JUN25_H5736",
+"comp": "06",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P06_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P06_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P06_ER.pdf"
+},
+"slug": "june-2025-h573-6",
+"questions": [
+"H573-06-JUN25-1",
+"H573-06-JUN25-2",
+"H573-06-JUN25-3",
+"H573-06-JUN25-4"
+]
+},
+{
+"id": "H573-07-JUN25",
+"bundle": "JUN25_H5737",
+"comp": "07",
+"series": "June 2025",
+"year": 2025,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2025-06\\H573_2025-06_P07_QP.pdf",
+"ms": "H573\\2025-06\\H573_2025-06_P07_MS.pdf",
+"er": "H573\\2025-06\\H573_2025-06_P07_ER.pdf"
+},
+"slug": "june-2025-h573-7",
+"questions": [
+"H573-07-JUN25-1",
+"H573-07-JUN25-2",
+"H573-07-JUN25-3",
+"H573-07-JUN25-4"
+]
+},
+{
+"id": "H173-01-JUN24",
+"bundle": "JUN24_H1731",
+"comp": "01",
+"series": "June 2024",
+"year": 2024,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2024-06\\H173_2024-06_P01_QP.pdf",
+"ms": "H173\\2024-06\\H173_2024-06_P01_MS.pdf",
+"er": "H173\\2024-06\\H173_2024-06_P01_ER.pdf"
+},
+"slug": "june-2024-h173-1",
+"questions": [
+"H173-01-JUN24-1",
+"H173-01-JUN24-2",
+"H173-01-JUN24-3"
+]
+},
+{
+"id": "H173-02-JUN24",
+"bundle": "JUN24_H1732",
+"comp": "02",
+"series": "June 2024",
+"year": 2024,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2024-06\\H173_2024-06_P02_QP.pdf",
+"ms": "H173\\2024-06\\H173_2024-06_P02_MS.pdf",
+"er": "H173\\2024-06\\H173_2024-06_P02_ER.pdf"
+},
+"slug": "june-2024-h173-2",
+"questions": [
+"H173-02-JUN24-1",
+"H173-02-JUN24-2",
+"H173-02-JUN24-3"
+]
+},
+{
+"id": "H173-03-JUN24",
+"bundle": "JUN24_H1733",
+"comp": "03",
+"series": "June 2024",
+"year": 2024,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2024-06\\H173_2024-06_P03_QP.pdf",
+"ms": "H173\\2024-06\\H173_2024-06_P03_MS.pdf",
+"er": "H173\\2024-06\\H173_2024-06_P03_ER.pdf"
+},
+"slug": "june-2024-h173-3",
+"questions": [
+"H173-03-JUN24-1",
+"H173-03-JUN24-2",
+"H173-03-JUN24-3"
+]
+},
+{
+"id": "H173-06-JUN24",
+"bundle": "JUN24_H1736",
+"comp": "06",
+"series": "June 2024",
+"year": 2024,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2024-06\\H173_2024-06_P06_QP.pdf",
+"ms": "H173\\2024-06\\H173_2024-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2024-h173-6",
+"questions": [
+"H173-06-JUN24-1",
+"H173-06-JUN24-2",
+"H173-06-JUN24-3"
+]
+},
+{
+"id": "H173-07-JUN24",
+"bundle": "JUN24_H1737",
+"comp": "07",
+"series": "June 2024",
+"year": 2024,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2024-06\\H173_2024-06_P07_QP.pdf",
+"ms": "H173\\2024-06\\H173_2024-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2024-h173-7",
+"questions": [
+"H173-07-JUN24-1",
+"H173-07-JUN24-2",
+"H173-07-JUN24-3"
+]
+},
+{
+"id": "H573-01-JUN24",
+"bundle": "JUN24_H5731",
+"comp": "01",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P01_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P01_MS.pdf",
+"er": "H573\\2024-06\\H573_2024-06_P01_ER.pdf"
+},
+"slug": "june-2024-h573-1",
+"questions": [
+"H573-01-JUN24-1",
+"H573-01-JUN24-2",
+"H573-01-JUN24-3",
+"H573-01-JUN24-4"
+]
+},
+{
+"id": "H573-02-JUN24",
+"bundle": "JUN24_H5732",
+"comp": "02",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P02_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P02_MS.pdf",
+"er": "H573\\2024-06\\H573_2024-06_P02_ER.pdf"
+},
+"slug": "june-2024-h573-2",
+"questions": [
+"H573-02-JUN24-1",
+"H573-02-JUN24-2",
+"H573-02-JUN24-3",
+"H573-02-JUN24-4"
+]
+},
+{
+"id": "H573-03-JUN24",
+"bundle": "JUN24_H5733",
+"comp": "03",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P03_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P03_MS.pdf",
+"er": "H573\\2024-06\\H573_2024-06_P03_ER.pdf"
+},
+"slug": "june-2024-h573-3",
+"questions": [
+"H573-03-JUN24-1",
+"H573-03-JUN24-2",
+"H573-03-JUN24-3",
+"H573-03-JUN24-4"
+]
+},
+{
+"id": "H573-04-JUN24",
+"bundle": "JUN24_H5734",
+"comp": "04",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P04_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P04_MS.pdf",
+"er": "H573\\2024-06\\H573_2024-06_P04_ER.pdf"
+},
+"slug": "june-2024-h573-4",
+"questions": [
+"H573-04-JUN24-1",
+"H573-04-JUN24-2",
+"H573-04-JUN24-3",
+"H573-04-JUN24-4"
+]
+},
+{
+"id": "H573-05-JUN24",
+"bundle": "JUN24_H5735",
+"comp": "05",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P05_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P05_MS.pdf",
+"er": null
+},
+"slug": "june-2024-h573-5",
+"questions": [
+"H573-05-JUN24-1",
+"H573-05-JUN24-2",
+"H573-05-JUN24-3",
+"H573-05-JUN24-4"
+]
+},
+{
+"id": "H573-06-JUN24",
+"bundle": "JUN24_H5736",
+"comp": "06",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P06_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P06_MS.pdf",
+"er": "H573\\2024-06\\H573_2024-06_P06_ER.pdf"
+},
+"slug": "june-2024-h573-6",
+"questions": [
+"H573-06-JUN24-1",
+"H573-06-JUN24-2",
+"H573-06-JUN24-3",
+"H573-06-JUN24-4"
+]
+},
+{
+"id": "H573-07-JUN24",
+"bundle": "JUN24_H5737",
+"comp": "07",
+"series": "June 2024",
+"year": 2024,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2024-06\\H573_2024-06_P07_QP.pdf",
+"ms": "H573\\2024-06\\H573_2024-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2024-h573-7",
+"questions": [
+"H573-07-JUN24-1",
+"H573-07-JUN24-2",
+"H573-07-JUN24-3",
+"H573-07-JUN24-4"
+]
+},
+{
+"id": "H173-01-JUN23",
+"bundle": "JUN23_H1731",
+"comp": "01",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P01_QP.pdf",
+"ms": "H173\\2023-06\\H173_2023-06_P01_MS.pdf",
+"er": "H173\\2023-06\\H173_2023-06_P01_ER.pdf"
+},
+"slug": "june-2023-h173-1",
+"questions": [
+"H173-01-JUN23-1",
+"H173-01-JUN23-2",
+"H173-01-JUN23-3"
+]
+},
+{
+"id": "H173-02-JUN23",
+"bundle": "JUN23_H1732",
+"comp": "02",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P02_QP.pdf",
+"ms": "H173\\2023-06\\H173_2023-06_P02_MS.pdf",
+"er": "H173\\2023-06\\H173_2023-06_P02_ER.pdf"
+},
+"slug": "june-2023-h173-2",
+"questions": [
+"H173-02-JUN23-1",
+"H173-02-JUN23-2",
+"H173-02-JUN23-3"
+]
+},
+{
+"id": "H173-03-JUN23",
+"bundle": "JUN23_H1733",
+"comp": "03",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P03_QP.pdf",
+"ms": "H173\\2023-06\\H173_2023-06_P03_MS.pdf",
+"er": "H173\\2023-06\\H173_2023-06_P03_ER.pdf"
+},
+"slug": "june-2023-h173-3",
+"questions": [
+"H173-03-JUN23-1",
+"H173-03-JUN23-2",
+"H173-03-JUN23-3"
+]
+},
+{
+"id": "H173-04-JUN23",
+"bundle": "JUN23_H1734",
+"comp": "04",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P04_QP.pdf",
+"ms": "H173\\2023-06\\H173_2023-06_P04_MS.pdf",
+"er": null
+},
+"slug": "june-2023-h173-4",
+"questions": [
+"H173-04-JUN23-1",
+"H173-04-JUN23-2",
+"H173-04-JUN23-3"
+]
+},
+{
+"id": "H173-06-JUN23",
+"bundle": "JUN23_H1736",
+"comp": "06",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P06_QP.pdf",
+"ms": null,
+"er": null
+},
+"slug": "june-2023-h173-6",
+"questions": [
+"H173-06-JUN23-1",
+"H173-06-JUN23-2",
+"H173-06-JUN23-3"
+]
+},
+{
+"id": "H173-07-JUN23",
+"bundle": "JUN23_H1737",
+"comp": "07",
+"series": "June 2023",
+"year": 2023,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2023-06\\H173_2023-06_P07_QP.pdf",
+"ms": "H173\\2023-06\\H173_2023-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2023-h173-7",
+"questions": [
+"H173-07-JUN23-1",
+"H173-07-JUN23-2",
+"H173-07-JUN23-3"
+]
+},
+{
+"id": "H573-01-JUN23",
+"bundle": "JUN23_H5731",
+"comp": "01",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P01_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P01_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P01_ER.pdf"
+},
+"slug": "june-2023-h573-1",
+"questions": [
+"H573-01-JUN23-1",
+"H573-01-JUN23-2",
+"H573-01-JUN23-3",
+"H573-01-JUN23-4"
+]
+},
+{
+"id": "H573-02-JUN23",
+"bundle": "JUN23_H5732",
+"comp": "02",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P02_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P02_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P02_ER.pdf"
+},
+"slug": "june-2023-h573-2",
+"questions": [
+"H573-02-JUN23-1",
+"H573-02-JUN23-2",
+"H573-02-JUN23-3",
+"H573-02-JUN23-4"
+]
+},
+{
+"id": "H573-03-JUN23",
+"bundle": "JUN23_H5733",
+"comp": "03",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P03_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P03_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P03_ER.pdf"
+},
+"slug": "june-2023-h573-3",
+"questions": [
+"H573-03-JUN23-1",
+"H573-03-JUN23-2",
+"H573-03-JUN23-3",
+"H573-03-JUN23-4"
+]
+},
+{
+"id": "H573-04-JUN23",
+"bundle": "JUN23_H5734",
+"comp": "04",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P04_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P04_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P04_ER.pdf"
+},
+"slug": "june-2023-h573-4",
+"questions": [
+"H573-04-JUN23-1",
+"H573-04-JUN23-2",
+"H573-04-JUN23-3",
+"H573-04-JUN23-4"
+]
+},
+{
+"id": "H573-05-JUN23",
+"bundle": "JUN23_H5735",
+"comp": "05",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P05_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P05_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P05_ER.pdf"
+},
+"slug": "june-2023-h573-5",
+"questions": [
+"H573-05-JUN23-1",
+"H573-05-JUN23-2",
+"H573-05-JUN23-3",
+"H573-05-JUN23-4"
+]
+},
+{
+"id": "H573-06-JUN23",
+"bundle": "JUN23_H5736",
+"comp": "06",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P06_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P06_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P06_ER.pdf"
+},
+"slug": "june-2023-h573-6",
+"questions": [
+"H573-06-JUN23-1",
+"H573-06-JUN23-2",
+"H573-06-JUN23-3",
+"H573-06-JUN23-4"
+]
+},
+{
+"id": "H573-07-JUN23",
+"bundle": "JUN23_H5737",
+"comp": "07",
+"series": "June 2023",
+"year": 2023,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2023-06\\H573_2023-06_P07_QP.pdf",
+"ms": "H573\\2023-06\\H573_2023-06_P07_MS.pdf",
+"er": "H573\\2023-06\\H573_2023-06_P07_ER.pdf"
+},
+"slug": "june-2023-h573-7",
+"questions": [
+"H573-07-JUN23-1",
+"H573-07-JUN23-2",
+"H573-07-JUN23-3",
+"H573-07-JUN23-4"
+]
+},
+{
+"id": "H173-01-JUN22",
+"bundle": "JUN22_H1731",
+"comp": "01",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P01_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P01_MS.pdf",
+"er": "H173\\2022-06\\H173_2022-06_P01_ER.pdf"
+},
+"slug": "june-2022-h173-1",
+"questions": [
+"H173-01-JUN22-1",
+"H173-01-JUN22-2",
+"H173-01-JUN22-3"
+]
+},
+{
+"id": "H173-02-JUN22",
+"bundle": "JUN22_H1732",
+"comp": "02",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P02_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P02_MS.pdf",
+"er": "H173\\2022-06\\H173_2022-06_P02_ER.pdf"
+},
+"slug": "june-2022-h173-2",
+"questions": [
+"H173-02-JUN22-1",
+"H173-02-JUN22-2",
+"H173-02-JUN22-3"
+]
+},
+{
+"id": "H173-03-JUN22",
+"bundle": "JUN22_H1733",
+"comp": "03",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P03_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P03_MS.pdf",
+"er": "H173\\2022-06\\H173_2022-06_P03_ER.pdf"
+},
+"slug": "june-2022-h173-3",
+"questions": [
+"H173-03-JUN22-1",
+"H173-03-JUN22-2",
+"H173-03-JUN22-3"
+]
+},
+{
+"id": "H173-04-JUN22",
+"bundle": "JUN22_H1734",
+"comp": "04",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P04_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P04_MS.pdf",
+"er": null
+},
+"slug": "june-2022-h173-4",
+"questions": [
+"H173-04-JUN22-1",
+"H173-04-JUN22-2",
+"H173-04-JUN22-3"
+]
+},
+{
+"id": "H173-06-JUN22",
+"bundle": "JUN22_H1736",
+"comp": "06",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P06_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2022-h173-6",
+"questions": [
+"H173-06-JUN22-1",
+"H173-06-JUN22-2",
+"H173-06-JUN22-3"
+]
+},
+{
+"id": "H173-07-JUN22",
+"bundle": "JUN22_H1737",
+"comp": "07",
+"series": "June 2022",
+"year": 2022,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2022-06\\H173_2022-06_P07_QP.pdf",
+"ms": "H173\\2022-06\\H173_2022-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2022-h173-7",
+"questions": [
+"H173-07-JUN22-1",
+"H173-07-JUN22-2",
+"H173-07-JUN22-3"
+]
+},
+{
+"id": "H573-01-JUN22",
+"bundle": "JUN22_H5731",
+"comp": "01",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P01_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P01_MS.pdf",
+"er": "H573\\2022-06\\H573_2022-06_P01_ER.pdf"
+},
+"slug": "june-2022-h573-1",
+"questions": [
+"H573-01-JUN22-1",
+"H573-01-JUN22-2",
+"H573-01-JUN22-3",
+"H573-01-JUN22-4"
+]
+},
+{
+"id": "H573-02-JUN22",
+"bundle": "JUN22_H5732",
+"comp": "02",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P02_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P02_MS.pdf",
+"er": "H573\\2022-06\\H573_2022-06_P02_ER.pdf"
+},
+"slug": "june-2022-h573-2",
+"questions": [
+"H573-02-JUN22-1",
+"H573-02-JUN22-2",
+"H573-02-JUN22-3",
+"H573-02-JUN22-4"
+]
+},
+{
+"id": "H573-03-JUN22",
+"bundle": "JUN22_H5733",
+"comp": "03",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P03_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P03_MS.pdf",
+"er": "H573\\2022-06\\H573_2022-06_P03_ER.pdf"
+},
+"slug": "june-2022-h573-3",
+"questions": [
+"H573-03-JUN22-1",
+"H573-03-JUN22-2",
+"H573-03-JUN22-3",
+"H573-03-JUN22-4"
+]
+},
+{
+"id": "H573-04-JUN22",
+"bundle": "JUN22_H5734",
+"comp": "04",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P04_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P04_MS.pdf",
+"er": "H573\\2022-06\\H573_2022-06_P04_ER.pdf"
+},
+"slug": "june-2022-h573-4",
+"questions": [
+"H573-04-JUN22-1",
+"H573-04-JUN22-2",
+"H573-04-JUN22-3",
+"H573-04-JUN22-4"
+]
+},
+{
+"id": "H573-05-JUN22",
+"bundle": "JUN22_H5735",
+"comp": "05",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P05_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P05_MS.pdf",
+"er": null
+},
+"slug": "june-2022-h573-5",
+"questions": [
+"H573-05-JUN22-1",
+"H573-05-JUN22-2",
+"H573-05-JUN22-3",
+"H573-05-JUN22-4"
+]
+},
+{
+"id": "H573-06-JUN22",
+"bundle": "JUN22_H5736",
+"comp": "06",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P06_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P06_MS.pdf",
+"er": "H573\\2022-06\\H573_2022-06_P06_ER.pdf"
+},
+"slug": "june-2022-h573-6",
+"questions": [
+"H573-06-JUN22-1",
+"H573-06-JUN22-2",
+"H573-06-JUN22-3",
+"H573-06-JUN22-4"
+]
+},
+{
+"id": "H573-07-JUN22",
+"bundle": "JUN22_H5737",
+"comp": "07",
+"series": "June 2022",
+"year": 2022,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2022-06\\H573_2022-06_P07_QP.pdf",
+"ms": "H573\\2022-06\\H573_2022-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2022-h573-7",
+"questions": [
+"H573-07-JUN22-1",
+"H573-07-JUN22-2",
+"H573-07-JUN22-3",
+"H573-07-JUN22-4"
+]
+},
+{
+"id": "H573-01-NOV21",
+"bundle": "NOV21_H5731",
+"comp": "01",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P01_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P01_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-1",
+"questions": [
+"H573-01-NOV21-1",
+"H573-01-NOV21-2",
+"H573-01-NOV21-3",
+"H573-01-NOV21-4"
+]
+},
+{
+"id": "H573-02-NOV21",
+"bundle": "NOV21_H5732",
+"comp": "02",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P02_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P02_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-2",
+"questions": [
+"H573-02-NOV21-1",
+"H573-02-NOV21-2",
+"H573-02-NOV21-3",
+"H573-02-NOV21-4"
+]
+},
+{
+"id": "H573-03-NOV21",
+"bundle": "NOV21_H5733",
+"comp": "03",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P03_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P03_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-3",
+"questions": [
+"H573-03-NOV21-1",
+"H573-03-NOV21-2",
+"H573-03-NOV21-3",
+"H573-03-NOV21-4"
+]
+},
+{
+"id": "H573-04-NOV21",
+"bundle": "NOV21_H5734",
+"comp": "04",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P04_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P04_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-4",
+"questions": [
+"H573-04-NOV21-1",
+"H573-04-NOV21-2",
+"H573-04-NOV21-3",
+"H573-04-NOV21-4"
+]
+},
+{
+"id": "H573-05-NOV21",
+"bundle": "NOV21_H5735",
+"comp": "05",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P05_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P05_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-5",
+"questions": [
+"H573-05-NOV21-1",
+"H573-05-NOV21-2",
+"H573-05-NOV21-3",
+"H573-05-NOV21-4"
+]
+},
+{
+"id": "H573-06-NOV21",
+"bundle": "NOV21_H5736",
+"comp": "06",
+"series": "November 2021",
+"year": 2021,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2021-11\\H573_2021-11_P06_QP.pdf",
+"ms": "H573\\2021-11\\H573_2021-11_P06_MS.pdf",
+"er": null
+},
+"slug": "november-2021-h573-6",
+"questions": [
+"H573-06-NOV21-1",
+"H573-06-NOV21-2",
+"H573-06-NOV21-3",
+"H573-06-NOV21-4"
+]
+},
+{
+"id": "H173-01-OCT20",
+"bundle": "OCT20_H1731",
+"comp": "01",
+"series": "October 2020",
+"year": 2020,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2020-10\\H173_2020-10_P01_QP.pdf",
+"ms": "H173\\2020-10\\H173_2020-10_P01_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h173-1",
+"questions": [
+"H173-01-OCT20-1",
+"H173-01-OCT20-2",
+"H173-01-OCT20-3"
+]
+},
+{
+"id": "H173-02-OCT20",
+"bundle": "OCT20_H1732",
+"comp": "02",
+"series": "October 2020",
+"year": 2020,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2020-10\\H173_2020-10_P02_QP.pdf",
+"ms": "H173\\2020-10\\H173_2020-10_P02_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h173-2",
+"questions": [
+"H173-02-OCT20-1",
+"H173-02-OCT20-2",
+"H173-02-OCT20-3"
+]
+},
+{
+"id": "H173-03-OCT20",
+"bundle": "OCT20_H1733",
+"comp": "03",
+"series": "October 2020",
+"year": 2020,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2020-10\\H173_2020-10_P03_QP.pdf",
+"ms": "H173\\2020-10\\H173_2020-10_P03_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h173-3",
+"questions": [
+"H173-03-OCT20-1",
+"H173-03-OCT20-2",
+"H173-03-OCT20-3"
+]
+},
+{
+"id": "H173-04-OCT20",
+"bundle": "OCT20_H1734",
+"comp": "04",
+"series": "October 2020",
+"year": 2020,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2020-10\\H173_2020-10_P04_QP.pdf",
+"ms": "H173\\2020-10\\H173_2020-10_P04_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h173-4",
+"questions": [
+"H173-04-OCT20-1",
+"H173-04-OCT20-2",
+"H173-04-OCT20-3"
+]
+},
+{
+"id": "H573-01-OCT20",
+"bundle": "OCT20_H5731",
+"comp": "01",
+"series": "October 2020",
+"year": 2020,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2020-10\\H573_2020-10_P01_QP.pdf",
+"ms": "H573\\2020-10\\H573_2020-10_P01_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h573-1",
+"questions": [
+"H573-01-OCT20-1",
+"H573-01-OCT20-2",
+"H573-01-OCT20-3",
+"H573-01-OCT20-4"
+]
+},
+{
+"id": "H573-02-OCT20",
+"bundle": "OCT20_H5732",
+"comp": "02",
+"series": "October 2020",
+"year": 2020,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2020-10\\H573_2020-10_P02_QP.pdf",
+"ms": "H573\\2020-10\\H573_2020-10_P02_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h573-2",
+"questions": [
+"H573-02-OCT20-1",
+"H573-02-OCT20-2",
+"H573-02-OCT20-3",
+"H573-02-OCT20-4"
+]
+},
+{
+"id": "H573-03-OCT20",
+"bundle": "OCT20_H5733",
+"comp": "03",
+"series": "October 2020",
+"year": 2020,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2020-10\\H573_2020-10_P03_QP.pdf",
+"ms": "H573\\2020-10\\H573_2020-10_P03_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h573-3",
+"questions": [
+"H573-03-OCT20-1",
+"H573-03-OCT20-2",
+"H573-03-OCT20-3",
+"H573-03-OCT20-4"
+]
+},
+{
+"id": "H573-04-OCT20",
+"bundle": "OCT20_H5734",
+"comp": "04",
+"series": "October 2020",
+"year": 2020,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2020-10\\H573_2020-10_P04_QP.pdf",
+"ms": "H573\\2020-10\\H573_2020-10_P04_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h573-4",
+"questions": [
+"H573-04-OCT20-1",
+"H573-04-OCT20-2",
+"H573-04-OCT20-3",
+"H573-04-OCT20-4"
+]
+},
+{
+"id": "H573-06-OCT20",
+"bundle": "OCT20_H5736",
+"comp": "06",
+"series": "October 2020",
+"year": 2020,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2020-10\\H573_2020-10_P06_QP.pdf",
+"ms": "H573\\2020-10\\H573_2020-10_P06_MS.pdf",
+"er": null
+},
+"slug": "october-2020-h573-6",
+"questions": [
+"H573-06-OCT20-1",
+"H573-06-OCT20-2",
+"H573-06-OCT20-3",
+"H573-06-OCT20-4"
+]
+},
+{
+"id": "H173-01-JUN19",
+"bundle": "JUN19_H1731",
+"comp": "01",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P01_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P01_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-1",
+"questions": [
+"H173-01-JUN19-1",
+"H173-01-JUN19-2",
+"H173-01-JUN19-3"
+]
+},
+{
+"id": "H173-02-JUN19",
+"bundle": "JUN19_H1732",
+"comp": "02",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P02_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P02_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-2",
+"questions": [
+"H173-02-JUN19-1",
+"H173-02-JUN19-2",
+"H173-02-JUN19-3"
+]
+},
+{
+"id": "H173-03-JUN19",
+"bundle": "JUN19_H1733",
+"comp": "03",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P03_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P03_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-3",
+"questions": [
+"H173-03-JUN19-1",
+"H173-03-JUN19-2",
+"H173-03-JUN19-3"
+]
+},
+{
+"id": "H173-04-JUN19",
+"bundle": "JUN19_H1734",
+"comp": "04",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P04_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P04_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-4",
+"questions": [
+"H173-04-JUN19-1",
+"H173-04-JUN19-2",
+"H173-04-JUN19-3"
+]
+},
+{
+"id": "H173-05-JUN19",
+"bundle": "JUN19_H1735",
+"comp": "05",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P05_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P05_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-5",
+"questions": [
+"H173-05-JUN19-1",
+"H173-05-JUN19-2",
+"H173-05-JUN19-3"
+]
+},
+{
+"id": "H173-06-JUN19",
+"bundle": "JUN19_H1736",
+"comp": "06",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P06_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-6",
+"questions": [
+"H173-06-JUN19-1",
+"H173-06-JUN19-2",
+"H173-06-JUN19-3"
+]
+},
+{
+"id": "H173-07-JUN19",
+"bundle": "JUN19_H1737",
+"comp": "07",
+"series": "June 2019",
+"year": 2019,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2019-06\\H173_2019-06_P07_QP.pdf",
+"ms": "H173\\2019-06\\H173_2019-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h173-7",
+"questions": [
+"H173-07-JUN19-1",
+"H173-07-JUN19-2",
+"H173-07-JUN19-3"
+]
+},
+{
+"id": "H573-01-JUN19",
+"bundle": "JUN19_H5731",
+"comp": "01",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P01_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P01_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-1",
+"questions": [
+"H573-01-JUN19-1",
+"H573-01-JUN19-2",
+"H573-01-JUN19-3",
+"H573-01-JUN19-4"
+]
+},
+{
+"id": "H573-02-JUN19",
+"bundle": "JUN19_H5732",
+"comp": "02",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P02_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P02_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-2",
+"questions": [
+"H573-02-JUN19-1",
+"H573-02-JUN19-2",
+"H573-02-JUN19-3",
+"H573-02-JUN19-4"
+]
+},
+{
+"id": "H573-03-JUN19",
+"bundle": "JUN19_H5733",
+"comp": "03",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P03_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P03_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-3",
+"questions": [
+"H573-03-JUN19-1",
+"H573-03-JUN19-2",
+"H573-03-JUN19-3",
+"H573-03-JUN19-4"
+]
+},
+{
+"id": "H573-04-JUN19",
+"bundle": "JUN19_H5734",
+"comp": "04",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P04_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P04_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-4",
+"questions": [
+"H573-04-JUN19-1",
+"H573-04-JUN19-2",
+"H573-04-JUN19-3",
+"H573-04-JUN19-4"
+]
+},
+{
+"id": "H573-05-JUN19",
+"bundle": "JUN19_H5735",
+"comp": "05",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P05_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P05_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-5",
+"questions": [
+"H573-05-JUN19-1",
+"H573-05-JUN19-2",
+"H573-05-JUN19-3",
+"H573-05-JUN19-4"
+]
+},
+{
+"id": "H573-06-JUN19",
+"bundle": "JUN19_H5736",
+"comp": "06",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P06_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-6",
+"questions": [
+"H573-06-JUN19-1",
+"H573-06-JUN19-2",
+"H573-06-JUN19-3",
+"H573-06-JUN19-4"
+]
+},
+{
+"id": "H573-07-JUN19",
+"bundle": "JUN19_H5737",
+"comp": "07",
+"series": "June 2019",
+"year": 2019,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2019-06\\H573_2019-06_P07_QP.pdf",
+"ms": "H573\\2019-06\\H573_2019-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2019-h573-7",
+"questions": [
+"H573-07-JUN19-1",
+"H573-07-JUN19-2",
+"H573-07-JUN19-3",
+"H573-07-JUN19-4"
+]
+},
+{
+"id": "H173-01-JUN18",
+"bundle": "JUN18_H1731",
+"comp": "01",
+"series": "June 2018",
+"year": 2018,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2018-06\\H173_2018-06_P01_QP.pdf",
+"ms": "H173\\2018-06\\H173_2018-06_P01_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h173-1",
+"questions": [
+"H173-01-JUN18-1",
+"H173-01-JUN18-2",
+"H173-01-JUN18-3"
+]
+},
+{
+"id": "H173-02-JUN18",
+"bundle": "JUN18_H1732",
+"comp": "02",
+"series": "June 2018",
+"year": 2018,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2018-06\\H173_2018-06_P02_QP.pdf",
+"ms": "H173\\2018-06\\H173_2018-06_P02_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h173-2",
+"questions": [
+"H173-02-JUN18-1",
+"H173-02-JUN18-2",
+"H173-02-JUN18-3"
+]
+},
+{
+"id": "H173-03-JUN18",
+"bundle": "JUN18_H1733",
+"comp": "03",
+"series": "June 2018",
+"year": 2018,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2018-06\\H173_2018-06_P03_QP.pdf",
+"ms": "H173\\2018-06\\H173_2018-06_P03_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h173-3",
+"questions": [
+"H173-03-JUN18-1",
+"H173-03-JUN18-2",
+"H173-03-JUN18-3"
+]
+},
+{
+"id": "H173-06-JUN18",
+"bundle": "JUN18_H1736",
+"comp": "06",
+"series": "June 2018",
+"year": 2018,
+"qual": "AS",
+"spec": "H173",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 60,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H173\\2018-06\\H173_2018-06_P06_QP.pdf",
+"ms": "H173\\2018-06\\H173_2018-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h173-6",
+"questions": [
+"H173-06-JUN18-1",
+"H173-06-JUN18-2",
+"H173-06-JUN18-3"
+]
+},
+{
+"id": "H573-01-JUN18",
+"bundle": "JUN18_H5731",
+"comp": "01",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "1",
+"paper": "Philosophy of religion",
+"name": "Philosophy of religion",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P01_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P01_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-1",
+"questions": [
+"H573-01-JUN18-1",
+"H573-01-JUN18-2",
+"H573-01-JUN18-3",
+"H573-01-JUN18-4"
+]
+},
+{
+"id": "H573-02-JUN18",
+"bundle": "JUN18_H5732",
+"comp": "02",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "2",
+"paper": "Religion and ethics",
+"name": "Religion and ethics",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P02_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P02_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-2",
+"questions": [
+"H573-02-JUN18-1",
+"H573-02-JUN18-2",
+"H573-02-JUN18-3",
+"H573-02-JUN18-4"
+]
+},
+{
+"id": "H573-03-JUN18",
+"bundle": "JUN18_H5733",
+"comp": "03",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "3",
+"paper": "Developments in Christian thought",
+"name": "Developments in Christian thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P03_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P03_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-3",
+"questions": [
+"H573-03-JUN18-1",
+"H573-03-JUN18-2",
+"H573-03-JUN18-3",
+"H573-03-JUN18-4"
+]
+},
+{
+"id": "H573-04-JUN18",
+"bundle": "JUN18_H5734",
+"comp": "04",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "4",
+"paper": "Developments in Islamic thought",
+"name": "Developments in Islamic thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P04_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P04_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-4",
+"questions": [
+"H573-04-JUN18-1",
+"H573-04-JUN18-2",
+"H573-04-JUN18-3",
+"H573-04-JUN18-4"
+]
+},
+{
+"id": "H573-05-JUN18",
+"bundle": "JUN18_H5735",
+"comp": "05",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "5",
+"paper": "Developments in Jewish thought",
+"name": "Developments in Jewish thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P05_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P05_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-5",
+"questions": [
+"H573-05-JUN18-1",
+"H573-05-JUN18-2",
+"H573-05-JUN18-3",
+"H573-05-JUN18-4"
+]
+},
+{
+"id": "H573-06-JUN18",
+"bundle": "JUN18_H5736",
+"comp": "06",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "6",
+"paper": "Developments in Buddhist thought",
+"name": "Developments in Buddhist thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P06_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P06_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-6",
+"questions": [
+"H573-06-JUN18-1",
+"H573-06-JUN18-2",
+"H573-06-JUN18-3",
+"H573-06-JUN18-4"
+]
+},
+{
+"id": "H573-07-JUN18",
+"bundle": "JUN18_H5737",
+"comp": "07",
+"series": "June 2018",
+"year": 2018,
+"qual": "A level",
+"spec": "H573",
+"paperNo": "7",
+"paper": "Developments in Hindu thought",
+"name": "Developments in Hindu thought",
+"total": 120,
+"source": null,
+"kind": "exam",
+"files": {
+"qp": "H573\\2018-06\\H573_2018-06_P07_QP.pdf",
+"ms": "H573\\2018-06\\H573_2018-06_P07_MS.pdf",
+"er": null
+},
+"slug": "june-2018-h573-7",
+"questions": [
+"H573-07-JUN18-1",
+"H573-07-JUN18-2",
+"H573-07-JUN18-3",
+"H573-07-JUN18-4"
+]
+}
+]

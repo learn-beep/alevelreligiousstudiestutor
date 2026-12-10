@@ -1,0 +1,37 @@
+{
+ "topic": "ancient-philosophical-influences",
+ "name": "Ancient philosophical influences",
+ "checked": false,
+ "terms": [
+  {
+   "term": "The Forms",
+   "definition": "For Plato, the eternal, unchanging and perfect realities of which things in the physical world are imperfect copies.",
+   "examiner": "Explain why Plato thinks true knowledge is of the Forms: the physical world changes, so it yields only opinion."
+  },
+  {
+   "term": "Form of the Good",
+   "definition": "The highest Form, the source of the other Forms and of our ability to know them.",
+   "examiner": "In the analogy of the cave it is the sun. Compare it with Aristotle’s Prime Mover when a comparison is asked for."
+  },
+  {
+   "term": "Analogy of the cave",
+   "definition": "Plato’s story of prisoners who take shadows for reality, and the one who escapes into the sunlight and returns.",
+   "examiner": "Do not just retell it. Say what each element stands for and what the analogy is meant to show about knowledge."
+  },
+  {
+   "term": "Rationalism and empiricism",
+   "definition": "Rationalism: knowledge comes chiefly from reason (Plato). Empiricism: knowledge comes from sense experience (Aristotle).",
+   "examiner": "This contrast is one of the specification’s discussion points: be ready to judge which gives a better account of reality."
+  },
+  {
+   "term": "The four causes",
+   "definition": "Aristotle’s four kinds of explanation: material (what it is made of), formal (its structure), efficient (what brought it about) and final (its purpose).",
+   "examiner": "Use one example all the way through, such as a statue, and stress that the final cause matters most to Aristotle."
+  },
+  {
+   "term": "Prime Mover",
+   "definition": "Aristotle’s unchanging, eternal cause of all change, which moves other things by being the object of desire.",
+   "examiner": "It is not a creator and does not act on the world: it draws things towards itself as a final cause."
+  }
+ ]
+}
