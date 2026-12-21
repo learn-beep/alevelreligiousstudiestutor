@@ -1,4 +1,5 @@
 ---
+import { groupIcon } from '../../lib/icons.js';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
@@ -25,7 +26,7 @@ const points = Object.fromEntries(spec.flatMap((s) => s.statements).map((st) => 
 const short = topic.name.split(':')[0];
 ---
 <Base title={`${short}: OCR A-level Religious Studies past-paper questions`} description={`Every OCR A-level and AS Religious Studies essay question on ${short.toLowerCase()} since ${since} (${current.length} question${current.length === 1 ? '' : 's'}), with the mark schemes, levels of response and examiner comments.`} context={`topic:${topic.slug}`}>
-  <div class="topic-head"><h1>{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
+  <div class="topic-head"><h1><Icon name={groupIcon(topic.group)} class="ico h1-ico" />{topic.name} <span class={`badge badge-${gi.badge}`}>{gi.short}</span></h1><Motif kind={gi.motif} /></div>
   <div class="where">
     <dl>
       <dt>Where it is examined</dt><dd>{gi.where}</dd>
@@ -38,17 +39,17 @@ const short = topic.name.split(':')[0];
 
   {deck && <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms cards ({deck.terms.length})</a></div>}
 
-  <h2>Specification content</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Specification content</h2>
   {topic.statements.map((id) => <>
     <p><strong>{id}</strong> {topic.statementText[id]}{topic.asStatements?.includes(id) ? <span class="pill pill-easy" style="margin-left:.4rem">AS and A level</span> : <span class="pill pill-medium" style="margin-left:.4rem">A level only</span>}</p>
     {points[id]?.length > 0 && <ul class="spec-list">{points[id].map((p) => <li>{p.t}{p.i?.length > 0 && <ul>{p.i.map((x) => <li>{x}</li>)}</ul>}</li>)}</ul>}
   </>)}
 
-  {essays.length > 0 && <><h2>Every essay title set on this topic</h2>
+  {essays.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Every essay title set on this topic</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Level</th><th>Q</th><th>Marks</th><th>Title</th></tr></thead>
   <tbody>{essays.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS' : 'A level'}</td><td><a href={`#${q.id}`}>{q.question}</a></td><td>{q.marks}</td><td>{essayTitle(q)}</td></tr>)}</tbody></table></div></>}
 
-  <h2>Past-paper questions</h2>
+  <h2 class="h-ico"><Icon name="file" />Past-paper questions</h2>
   {current.length === 0 ? <p>OCR has not yet set a question that is mainly on this topic in the papers published since {since}. It is still on the specification, and its content is drawn on in other questions: see the other <a href="/questions/">{gi.area.toLowerCase()} topics</a>.</p> : <>
   <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a></p>
   <div class="filterbar"><div class="chips" role="group" aria-label="Filter">

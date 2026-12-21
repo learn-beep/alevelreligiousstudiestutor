@@ -1,4 +1,6 @@
 ---
+import { groupIcon } from '../../lib/icons.js';
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allTopics, allQuestions, groupInfo, GROUPS, FIRST_SERIES } from '../../lib/data';
 const since = FIRST_SERIES.split(' ')[1];
@@ -9,13 +11,13 @@ const since = FIRST_SERIES.split(' ')[1];
   <p class="muted">Jump to: {GROUPS.map((g, i) => <>{i ? ' · ' : ''}<a href={`#c${i + 1}`}>{g[1]}</a></>)}</p>
   {GROUPS.map((g, i) => (
     <>
-      <h2 class="strand-head" id={`c${i + 1}`}>{g[0]} <span class="muted">(0{i + 1})</span></h2>
+      <h2 class="strand-head h-ico" id={`c${i + 1}`}><Icon name={groupIcon(g[0])} />{g[0]} <span class="muted">(0{i + 1})</span></h2>
       <p class="muted">{g[4]}</p>
       <ul class="topic-list">
         {allTopics.filter((t) => t.group === g[0]).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={`badge badge-${groupInfo(t.group).badge}`}>{t.aLevelOnly ? 'A level' : 'AS + A'}</span> {t.parts} question{t.parts === 1 ? '' : 's'}</span></a></li>)}
       </ul>
     </>
   ))}
-  <h2>By essay style</h2>
+  <h2 class="h-ico"><Icon name="book" />By essay style</h2>
   <p>Or work on one kind of title across every topic: <a href="/questions/type/statement/">statements to discuss</a>, <a href="/questions/type/direct/">direct questions</a>, <a href="/questions/type/comparison/">comparisons</a>. See also <a href="/scholars/">questions that name a scholar or text</a>.</p>
 </Base>

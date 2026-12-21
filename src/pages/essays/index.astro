@@ -13,7 +13,7 @@ const since = FIRST_SERIES.split(' ')[1];
   <h1>Every essay title, and a timed practice tool</h1>
   <p>{n40} forty-mark A-level essays and {n30} thirty-mark AS essays, grouped by paper and topic with the series each appeared in. Pick one to write under timed conditions (40 minutes at A level, about 37 at AS: the exam's pace), then open the mark scheme with its indicative content and levels of response and award yourself a level.</p>
   <p class="muted">Every essay is marked on two grids. At A level: 16 marks for knowledge and understanding (AO1) and 24 for analysis and evaluation (AO2), six levels each. At AS: 15 marks for each, five levels each.</p>
-  <h2>Timed essay</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed essay</h2>
   <div class="panel">
     <div class="chips" data-group="paper"><button class="chip" type="button" data-v="" aria-pressed="true">Any paper</button>{GROUPS.map((g) => <button class="chip" type="button" data-v={g[0]}>{g[1]}</button>)}</div>
     <div class="chips" data-group="marks"><button class="chip" type="button" data-v="" aria-pressed="true">Either level</button><button class="chip" type="button" data-v="40">A level (40 marks)</button><button class="chip" type="button" data-v="30">AS (30 marks)</button></div>
@@ -22,11 +22,11 @@ const since = FIRST_SERIES.split(' ')[1];
   <div id="play" hidden>
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">40:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
-    <div class="panel"><h3>Award yourself a level</h3><div class="markrow" id="levels"><span>Level:</span>{[1, 2, 3, 4, 5, 6].map((l) => <button class="chip" type="button" data-level={l}>{l}</button>)}</div><p class="muted" id="levelnote"></p></div>
+    <div class="panel"><h3 class="h-ico"><Icon name="check" />Award yourself a level</h3><div class="markrow" id="levels"><span>Level:</span>{[1, 2, 3, 4, 5, 6].map((l) => <button class="chip" type="button" data-level={l}>{l}</button>)}</div><p class="muted" id="levelnote"></p></div>
   </div>
-  <h2>All titles by paper and topic</h2>
+  <h2 class="h-ico"><Icon name="book" />All titles by paper and topic</h2>
   <p class="muted">Jump to: {GROUPS.map((g, i) => <>{i ? ' · ' : ''}<a href={`#c${i + 1}`}>{g[1]}</a></>)}</p>
-  {byGroup.map(([g, list], i) => <><h2 class="strand-head" id={`c${i + 1}`}>{g[0]}</h2>
+  {byGroup.map(([g, list], i) => <><h2 class="strand-head h-ico" id={`c${i + 1}`}><Icon name="pen" />{g[0]}</h2>
   {list.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Level</th><th>Marks</th><th>Title</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS' : 'A level'} Q{q.number}</td><td>{q.marks}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{title(q)}</a></td></tr>)}</tbody></table></div></>)}</>)}

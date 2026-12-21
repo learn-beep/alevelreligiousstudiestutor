@@ -7,11 +7,11 @@ import { GROUPS } from '../../lib/data';
   <h1>Mock paper builder</h1>
   <p>Builds a paper in the shape of the OCR exam from real questions. An A-level paper prints four 40-mark essays and you answer three in 2 hours (120 marks). An AS paper prints three 30-mark essays and you answer two in 1 hour 15 minutes (60 marks). Each question in a mock comes from a different topic, as on a real paper, and from different series where possible.</p>
   <div class="panel" id="setup">
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="A level" aria-pressed="true">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="paper">{GROUPS.map((g, i) => <button class="chip" type="button" data-v={g[0]} aria-pressed={i === 0 ? 'true' : 'false'}>{g[0].replace('Developments in ', '')} (0{i + 1})</button>)}</div>
-    <h3>Length</h3>
+    <h3 class="h-ico"><Icon name="timer" />Length</h3>
     <div class="chips" data-group="part"><button class="chip" type="button" data-v="full" aria-pressed="true">Full paper</button><button class="chip" type="button" data-v="one">One essay</button></div>
     <p class="muted" id="shape"></p>
     <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>

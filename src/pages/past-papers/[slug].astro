@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import { allPapers, byId, topicByslug, OCR_MATERIALS } from '../../lib/data';
@@ -21,7 +22,7 @@ const rubric = al
   <h1>{when}: {level} {paper.paper}</h1>
   <p class="muted">{comp} · {paper.total} marks · {qs.length} questions · <a href={OCR_MATERIALS} rel="noopener">Paper, mark scheme and report on OCR's site</a>{sam ? " · OCR's sample assessment material; no examiners' report exists for it" : ''}</p>
   <p>{rubric}</p>
-  <h2>Question by question</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Question by question</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Style</th><th>Title</th></tr></thead>
     <tbody>{qs.map((q) => <tr>
@@ -30,7 +31,7 @@ const rubric = al
       <td>{q.marks}</td><td>{q.style}</td><td>{q.title}</td>
     </tr>)}</tbody>
   </table></div>
-  <h2>The questions</h2>
+  <h2 class="h-ico"><Icon name="pen" />The questions</h2>
   <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.number}</a>)}</div>
   {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
 </Base>
