@@ -15,14 +15,6 @@ const n = (g) => allTopics.filter((t) => t.group === g).reduce((x, t) => x + 1, 
 <Base title="OCR A-level Religious Studies: every past essay question by topic, with mark schemes" context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial lesson.">
   <h1>OCR A-level Religious Studies, one topic at a time</h1>
   <p>{allQuestions.length} essay questions from {allPapers.length} OCR Religious Studies papers, {FIRST_SERIES} to {latest}, sorted by topic, with the mark scheme, OCR's levels of response and the examiner's comment one tap away. Free, no sign-up.</p>
-  <p class="muted">OCR A Level H573 and AS Level H173: Philosophy of religion, Religion and ethics, and Developments in Christian, Islamic, Jewish, Buddhist and Hindu thought. The June 2026 papers will be added when OCR publishes them.</p>
-
-  <div class="progress-box" id="progress" hidden>
-    <strong>Your progress</strong>
-    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
-    <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
-  </div>
-
   <nav class="tool-strip" aria-label="Key tools">
     <a href="/practice/"><Icon name="target" />Practice</a>
     <a href="/past-papers/"><Icon name="file" />Past papers</a>
@@ -30,6 +22,13 @@ const n = (g) => allTopics.filter((t) => t.group === g).reduce((x, t) => x + 1, 
     <a href="/scholars/"><Icon name="users" />Scholars</a>
     <a href="/mock/"><Icon name="timer" />Mock</a>
   </nav>
+  <p class="muted">OCR A Level H573 and AS Level H173: Philosophy of religion, Religion and ethics, and Developments in Christian, Islamic, Jewish, Buddhist and Hindu thought. The June 2026 papers will be added when OCR publishes them.</p>
+
+  <div class="progress-box" id="progress" hidden>
+    <strong>Your progress</strong>
+    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
+    <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
+  </div>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. natural law, problem of evil, Bonhoeffer" autocomplete="off" />
