@@ -1,12 +1,14 @@
 ---
 import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
+import TutorLd from '../../components/TutorLd.astro';
 import tutors from '../../data/tutors.json';
 const tutor = tutors[0];
 const title = tutor ? `OCR A-level Religious Studies tutor: ${tutor.name}, online one-to-one` : 'OCR A-level Religious Studies tutor: online one-to-one lessons';
 const desc = tutor ? tutor.bio[0] : 'Online one-to-one A-level Religious Studies tutoring for the OCR specification. Paid trial lesson, no packages, lesson by lesson.';
 ---
 <Base title={title} description={desc} context="tutors" leadLine="Tell us the year group, target grade, the religious thought paper you study and your availability, and we will arrange a trial lesson.">
+  <TutorLd />
   {tutor ? <>
     <div class="tutor-head">
       {tutor.photo && <img class="tutor-photo" src={tutor.photo} alt={tutor.name} width="160" height="160" />}
